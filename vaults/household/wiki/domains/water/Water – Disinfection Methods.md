@@ -21,6 +21,8 @@ related:
   - "[[Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)]]"
   - "[[Water Source – Survival Water Purification (Jiyani)]]"
   - "[[Medical Hub]]"
+  - "[[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]"
+  - "[[Water Source – When Technology Fails (Stein, 2000)]]"
 source_urls:
   - "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
   - "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods"
@@ -61,6 +63,11 @@ Use bleach labeled for disinfection/sanitization, stored at room temperature les
 5. Improve taste by pouring between clean containers and letting it stand a few hours.
 6. Use treated water for drinking, cooking, prepared drinks, washing dishes and brushing teeth (EPA).
 
+## Field practice and Cryptosporidium (second pass)
+
+- **Army canteen method:** fill with the cleanest water available; 1 iodine tablet per one-quart canteen of clear water (2 if very cold or cloudy; double for two-quart canteens), or dissolve a chlorine ampule in half a canteen cup of water and add one capful of that solution per one-quart canteen; loosen the cap and let treated water wash the threads; **wait at least 30 minutes** before drinking (library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf p.12–14, p.18). Bulk water (Lyster bags) is held at a measured chlorine residual — 5 ppm for raw-water supplies, rechecked after 10 minutes (same, p.67–68). See [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]].
+- **Cryptosporidium:** chlorine and iodine do not reliably kill *Cryptosporidium* cysts (Stein reports they survive a 24-hour soak in undiluted bleach); boiling does, and most backcountry filters remove protozoan cysts. Where viruses are also a concern, chemically pretreat, then filter (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.84–88; practitioner, consistent with EPA's "boil first" ordering). See [[Water Source – When Technology Fails (Stein, 2000)]].
+
 ## When to suspect chemical contamination
 
 Fuel odor, sheen, dark color, floodwater from industrial or agricultural areas: disinfection will not help; use stored or bottled water ([[Water – Emergency Water Storage and Rotation]]). Distillation removes many chemicals ([[Water – Solar Disinfection (SODIS) and Distillation]]).
@@ -73,6 +80,9 @@ Fuel odor, sheen, dark color, floodwater from industrial or agricultural areas: 
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Safe Water School Training Manual.pdf p.34, p.38 — boiling as a visual indicator; WHO 1-minute rolling boil.
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Water for Life - Community Water Security.pdf p.42 — Hesperian: boil 1 full minute (see [[Water Source – Hesperian Water for Life (2005)]]).
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Survival Water Purification.pdf p.3, p.6 — legacy survival methods (see [[Water Source – Survival Water Purification (Jiyani)]]).
+- library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf p.12–14, p.18, p.67–68 — U.S. Army IN0487 *Infantry Field Hygiene* (1995): canteen iodine/chlorine treatment, 30-minute wait, chlorine residuals (see [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.84–91 — Stein, *When Technology Fails* (2000): pathogens, boiling, filters, chlorine/iodine dose table (see [[Water Source – When Technology Fails (Stein, 2000)]] and conflicts).
+- library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Purification Of Water On A Small Scale.pdf — IRC *Purification of Water on a Small Scale* (Technical Paper 3, 1970s; poor scan quality).
 
 ## Current official guidance
 
@@ -87,3 +97,5 @@ Fuel odor, sheen, dark color, floodwater from industrial or agricultural areas: 
 - **EPA 2006 library copy:** 8 drops per gallon for 4–6% bleach (library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Emergency Disinfection of Drinking Water.pdf p.2). Superseded by the 6%/8.25% table. **Outdated** (minor).
 - **Boil 10 minutes** (library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Survival Water Purification.pdf p.3; UGA Extension https://www.fcs.uga.edu/extension/preparing-an-emergency-food-supply-storing-water-supplies); **+5 minutes** (library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Purifying Drinking Water.pdf p.2). EPA: 1 minute, 3 above 5,000 ft. **Outdated** — wastes fuel, not dangerous.
 - "Add 1 minute per 1,000 m of altitude" (library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Water Treatment.pdf p.16) vs. EPA's flat 3 minutes above 1,000 m. **Contested**, minor; use EPA.
+- *When Technology Fails* (2000): "4 drops of standard liquid chlorine bleach (5% concentration) per quart" (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.89) ≈ 16 drops/gallon — double EPA's current 8 drops (6%) per gallon. **Outdated.**
+- Same book cites CDC as saying 3 minutes of boiling "above 6,000 feet" (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.86); current EPA threshold is 5,000 ft (1,000 m). **Outdated**, minor.

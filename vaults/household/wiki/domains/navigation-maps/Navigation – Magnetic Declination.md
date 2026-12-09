@@ -52,6 +52,8 @@ USGS maps show three norths: true, grid (UTM) and magnetic. The diagram in the m
 
 - FM 3-25.26 (2001) — `library: Knowledge Libraries/Military Manuals/Military Skills Manuals (15)/Map Reading And Land Navigation.pdf` p.73 (G-M angle), p.74 (drawing the declination diagram), p.78 (conversion caution). PDF page numbers.
 
+- Townsend, *The Backpacker's Handbook* (2005) — `library: Survival Library (disorganized)/Books/Survival/Bushcraft/Townsend, Chris - The Backpacker's Handbook (3rd Edition).pdf` p.375: a civilian explanation of declination (variation, east vs west, near zero along a line through parts of the Midwest and Carolinas). See [[The Backpacker's Handbook (Townsend, 2005)]].
+
 ## Current official guidance
 
 - [USGS – What is declination?](https://www.usgs.gov/faqs/what-declination)

@@ -21,6 +21,8 @@ related:
   - "[[Planning – Kids, Older Adults and Access and Functional Needs]]"
   - "[[Water Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
   - "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
@@ -75,6 +77,12 @@ Waterproof everything (heavy trash-compactor bag as a liner works). Keep the bag
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.1–2 — TruePrepper bug-out-bag checklist (minimum / suggested / consider).
 - library: `Knowledge Libraries/00 Checklists/Document.docx` (docx, no pages) — urban bug-out essay: plan to reach safety in ≤3 days on foot; need-to-have list of 17 items; 2 L water/person, ~1,000 kcal/day bars, $100–$300 cash.
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.1–5 — FEMA kit categories.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.14 — the 3-day evacuation kit should be "Portable so that a woman or child could carry it", with food, shelter/bedding, water purification, first aid, sanitation, light and spare keys.
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA__Preparing_Makes_Sense, Get Ready Now__Brochure (2011).pdf` p.2 (FEMA *Preparing Makes Sense*, 2011) — keep two kits: a full one at home and "a lightweight smaller version you can take with you"; one gallon of water per person per day for three days.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.19–28 — detailed kit lists, incl. special-needs items on p.26.
 
 ## Current official guidance
 

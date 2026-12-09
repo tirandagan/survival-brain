@@ -34,6 +34,7 @@ source_urls:
 - **Avoid**: flash-flood channels, dry streambeds, rockfall and avalanche slopes, and loose rocks or dead limbs overhead (p.68, p.82).
 - **Avoid low ground** at night: "Low areas collect the heavy cold air at night and are therefore colder than the surrounding high ground" (p.82).
 - Check for ticks, ants and poison ivy. In thunderstorms, stay off ridges and away from isolated tall trees ([NWS](https://www.weather.gov/safety/lightning-tips)).
+- Townsend's *Backpacker's Handbook*: dead trees can fall "on a calm day", and open areas and terrain above timberline are no place to camp in summer thunderstorms (p.223; [[The Backpacker's Handbook (Townsend, 2005)]]).
 - "A common error in making a shelter is to make it too large" (p.67).
 
 ## Shelter types, quickest first

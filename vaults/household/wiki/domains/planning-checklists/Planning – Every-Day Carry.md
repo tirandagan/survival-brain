@@ -58,6 +58,16 @@ Bandana/shemagh, compact poncho, lighter, duct tape wrap, paper map of your comm
 - library: `Knowledge Libraries/00 Checklists/Every-Day-Carry-Checklist-TruePrepper.pdf` p.1 — TruePrepper EDC checklist (minimum / suggested / consider-adding tiers).
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.1–5 — "Work" column of FEMA kit lists.
 
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Urban Preparation Kit Part I On Body Kit.pdf` (Urban Preparation Kit Part I: On-Body Kit, outdoors-magazine.com, 2004):
+  - p.2 — the "concentric ring" approach: on-body kit → coat/shoulder bag → desk kit → car kit → home kit, each ring larger and more specialized.
+  - p.4 — priorities after a workplace disaster: get out of the building, help coworkers, find family and get home, then help the community.
+  - p.6 — paper contact sheets.
+  - p.12, p.17 — cash and coins, daily meds in a pill fob, thin gloves for debris.
+  - p.19 — a paper city map for detours around damaged or blocked routes.
+  - Practitioner; the author's ham-radio and knife choices are personal (see [[Communications Hub]], [[Security Hub]]).
+
 ## Current official guidance
 
 - https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html

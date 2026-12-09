@@ -20,6 +20,8 @@ related:
   - "[[Planning – Household Emergency Plan Worksheet]]"
   - "[[Scenarios Hub]]"
   - "[[Communications Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
 source_urls:
   - "https://www.weather.gov/safety/hurricane-plan"
   - "https://www.cdc.gov/earthquakes/safety/index.html"
@@ -65,7 +67,17 @@ source_urls:
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.5 (printed p.199) — "Documents and Keys" list incl. "Emergency contact list and phone numbers" and "Map of the area and phone numbers of places you could go" (FEMA *Are You Ready?*, Appendix B).
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.2 — lists "Family Emergency Plan" as a bug-out-bag document.
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Emergency Plan.pdf` p.2 — out-of-state "family contact"; meeting places; at least three days of supplies (one gallon per person per day); p.3 — neighbours helping neighbours.
-- Extracted, not yet reviewed for page refs: library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Emergency Handbook.pdf`; not yet extracted: library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA_Emergency_Plan_REV_6_0 (2011).pdf`.
+- library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Emergency Handbook.pdf` (Manitoba EMO *Family Emergency Handbook*) p.2 — escape plan: draw each floor, mark kits, shutoffs and "at least two escape routes from each room", and a meeting place outside; p.7 — review the guidelines at the beginning of each season; p.26 — emergency checklist.
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA_Emergency_Plan_REV_6_0 (2011).pdf` p.2 (FEMA family emergency plan card, 2011) — fill-in card with emergency contact, out-of-town contact and 911 reminder.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf` (BC *Individual & Neighbourhood All-Hazard Emergency Preparedness Workbook*) p.7 — assign roles (who gathers pets, who does first aid); p.8 — out-of-area phone contact; p.11 — choose an out-of-area contact at least 100 miles (160 km) away; p.12 — floor plan with two exits per room; p.14–18 — fill-in household, insurance and medical information forms.
+- library: `Survival Library (disorganized)/Books/Survival/Survival/Extension Agent's Handbook for Emergency Preparation and Response.doc` (Texas Agricultural Extension Service; .doc, no page numbers) — four-step family plan (do your homework, create the plan, make a checklist, practise); meeting places inside, outside the home and outside the neighbourhood; two ways out of each room; out-of-state contact.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.13–16 — family plan checklist (first aid/CPR or CERT, floor plan with shutoffs, tips for elderly/disabled members and pets); p.17–18 fill-in contact forms. See [[Source – It's A Disaster (Liebsch)]].
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.7 (four steps to a plan), p.8–11 (household and per-person phone sheets), p.22–24 (evacuation rules, blank house-plan worksheet, action-plan checklist). See [[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]].
+- library: `Knowledge Libraries/Communications/Sample Comms Plans/Personal-Emergency-Communications-Plan-Final.pdf` p.13 — designate two or three meeting places away from home and have everyone visit them and the routes there.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf` p.9 — set up a **message drop**: a secure spot outside the home where separated family members leave notes for each other.
 
 ## Current official guidance
 

@@ -38,6 +38,12 @@ source_urls:
 
 **Seek professional care when available.** Any first-aid content here bridges the gap to medical care. It does not replace it. See the [[Medical Hub]].
 
+## Second pass: a text copy was found
+
+The library also holds **FM 21-76 / MCRP 3-02F *Survival*** as an extractable text PDF (572 pp) at `library: Survival Library (disorganized)/Books/Survival/Survival/Survival - MCRP 3-02F FM 21-76.pdf`. That closes the scan gap. Chapter start pages (PDF): 1 Introduction p.4 · 4 Basic survival medicine p.20 · 5 Shelters p.48 · 6 Water p.67 · 7 Firecraft p.81 · 8 Food procurement p.92 · 9–11 Plants and animals p.126–152 · 15 Cold weather p.187 · 18 Direction finding p.252 · 19 Signaling p.259.
+
+**It is older and more dangerous than FM 3-05.70 on snakebite** (p.40–41). It adds removing venom "by squeezing", and a note to incise each fang mark and apply suction ("mouth suction only as a last resort") if care is over an hour away. FM 3-05.70 later dropped the incision and says "Do not squeeze". Current USFS guidance rejects cutting, suction and tourniquets ([USFS](https://www.fs.usda.gov/visit/know-before-you-go/snakes)). The "tree torch" signal appears here too (p.260). Seek professional care when available.
+
 ## Current official guidance
 
 - [APD active FMs](https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx) (FM 21-76 not listed), [APD ATP 3-50.21](https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1005316)

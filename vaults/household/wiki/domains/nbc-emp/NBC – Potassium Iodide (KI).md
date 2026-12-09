@@ -51,6 +51,7 @@ source_urls:
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf ch.13 p.173–185 (Kearny's KI chapter, 1987 — see conflicts)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Potassium Iodide.pdf p.1–10 (vendor FAQ, c. 2002 — background, see conflicts)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/ABCs Of Nuclear Survival.pdf p.46–47 (KI section — see conflicts)
+- library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Pharmaceuticals⁄www.nlm.nih.gov⁄medlineplus⁄druginfo⁄/potassiumiodidesystemic202472.html (old MedlinePlus KI monograph — outdated availability statement)
 
 ## Current official guidance
 
@@ -64,6 +65,10 @@ source_urls:
 - Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/ABCs Of Nuclear Survival.pdf p.47 says KI is "best used three days prior to exposure" and that home-mixed solutions from chemical-supply KI are as effective as tablets — **dangerous**; FDA: not a preventative, take only on official instruction, only FDA-approved products.
 - Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/What to Do if Nuclear War is Imminent.pdf p.5 recommends painting tincture of iodine on the skin when tablets are unavailable — **dangerous / folklore**; FDA and CDC describe only KI as the thyroid blocker, and nothing supports topical iodine as a substitute.
 - Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf p.182–183 describes making and storing your own saturated KI solution from bulk crystals for prophylaxis — **outdated** (pre-dates FDA's 2001 guidance and current approved products).
+
+## Second pass – older drug monograph in the library
+
+- A MedlinePlus/USP drug-information page saved in the library describes potassium iodide as protecting the thyroid from radioactive iodine, and says KI was "not commercially available in the U.S." except to government and public health organizations (library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Pharmaceuticals⁄www.nlm.nih.gov⁄medlineplus⁄druginfo⁄/potassiumiodidesystemic202472.html). That is **outdated**: FDA now lists approved non-prescription KI tablets (FDA KI FAQ). The household rule is unchanged — use FDA-approved products, **only when officials instruct**.
 
 ## Related
 

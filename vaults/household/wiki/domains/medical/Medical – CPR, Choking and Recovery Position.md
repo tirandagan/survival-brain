@@ -79,6 +79,12 @@ For someone breathing but unresponsive with no suspected spinal injury (MedlineP
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Wound Care/First Aid and Management of Minor Injuries.pdf p.1 (PDF page)` — expedition resuscitation overview (practitioner).
 - `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Emergency Medicine, First Aid⁄/Vital Signs and Resuscitation.pdf` — clinical reference in the T1M set (not yet extracted; older resuscitation standards).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Cardiopulmonary Resuscitation (CPR) - MD0532.pdf p.46, p.59, p.64–65 (PDF pages)` — Army CPR subcourse (Edition 101; cites 1989 statistics): carotid pulse checks, 15:2 at 80–100/min, 1½–2 in depth, 5:1 two-rescuer CPR — all superseded.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Medical Reference⁄/000013.htm and 000049.htm` — Offline MedlinePlus snapshot (updated 02/09/2000): adult CPR "15 times" then 2 breaths; choking = Heimlich/abdominal thrusts only. Superseded by current MedlinePlus pages.
+
 ## Current official guidance
 
 - MedlinePlus, CPR – adult and child after onset of puberty: https://medlineplus.gov/ency/article/000013.htm
@@ -98,6 +104,8 @@ For someone breathing but unresponsive with no suspected spinal injury (MedlineP
 | Choking: abdominal thrusts only; unconscious or large person — astride, push on belly | Where There Is No Doctor p.126 PDF / book p.79 | AHA 2025 / MedlinePlus: 5 back blows + 5 abdominal thrusts; unresponsive → CPR | outdated |
 | Breathing stopped: finger-sweep, then mouth-to-mouth every 5 seconds, with no chest compressions | Where There Is No Doctor p.127 PDF / book p.80 | MedlinePlus: unresponsive and not breathing normally → chest compressions 100–120/min with 30:2 breaths; AED | outdated |
 | "ABCs" — airway and breathing first | Medical Emergencies.pdf p.2 | Compressions-first CPR; control life-threatening bleeding first in trauma (MedlinePlus; Stop the Bleed) | outdated |
+| 15 compressions : 2 breaths at 80–100/min, 1½–2 in deep; 5:1 for two rescuers; rescuer checks carotid pulse | US Army Medical Course MD0532 p.59, p.64–65, p.46 | MedlinePlus: 30:2, 100–120/min, about 2 in; lay rescuers do not check a pulse | outdated |
+| Adult CPR: 15 compressions then 2 breaths; choking: abdominal thrusts (Heimlich) only | Offline MedlinePlus snapshot 000013.htm / 000049.htm (2000) | Current MedlinePlus CPR (30:2) and choking (5 back blows + 5 abdominal thrusts, AHA 2025) | outdated |
 
 ## Related
 

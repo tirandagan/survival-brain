@@ -59,7 +59,7 @@ source_urls:
 |---|---|---|---|
 | **FM 3-05.70 Survival** (17 May 2002; supersedes FM 21-76, 1992) | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM3-05-70 Survival May 2002.pdf` | Superseded by ATP 3-50.21 *Survival* (2018) per APD (the supersession link is inferred; APD's record has a blank "supersedes" field) | ★★★ The core survival reference. Its snakebite procedure is outdated. See [[FM 3-05.70 Survival (2002)]]. |
 | *Survival Manual.pdf* | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/Survival Manual.pdf` | **Duplicate** of FM 3-05.70 (identical extracted text) | Skip |
-| **FM 21-76 Survival** (1992), full | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM-21-76-US-Army-Survival-Manual.pdf` | Superseded by FM 3-05.70 (stated in FM 3-05.70 front matter) | Scanned, no text. See [[FM 21-76 US Army Survival Manual]]. |
+| **FM 21-76 Survival** (1992), full | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM-21-76-US-Army-Survival-Manual.pdf` | Superseded by FM 3-05.70 (stated in FM 3-05.70 front matter) | Scanned, no text. **A text copy exists** as `Survival Library (disorganized)/Books/Survival/Survival/Survival - MCRP 3-02F FM 21-76.pdf`. See [[FM 21-76 US Army Survival Manual]]. |
 | "FM21-76 ... (Abbrv)" = actually **FM 21-76-1** *Survival, Evasion, and Recovery* (June 1999) | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM21-76 US Army Survival MAnual (Abbrv).pdf` | A pocket SER guide. A second copy is *Survival Evasion Recovery.pdf* (same publication, different file). Superseded by FM 3-50.3. | ★★ Compact pocket guide |
 | **FM 3-50.3** SER multiservice (20 Mar 2007) | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM3-50-3 Survival.pdf` | Distribution-restricted (DOD) | ★ Evasion-focused |
 | **AFH 10-644** SERE Operations (27 Mar 2017) | `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/Survival Evasion Resistance Escape - USAF.pdf` | "No releasability restrictions"; supersedes the 21 Mar 2017 edition | ★★★ The newest and most detailed survival text (644 pp). See [[AFH 10-644 SERE Operations (2017)]]. |
@@ -91,9 +91,17 @@ source_urls:
 - *The Bear Went Over the Mountain* and the USMC *Close Quarters Combat Manual* each appear in both `Military Manuals/Military Operations (21)/` and `Survival Library (disorganized)/Books/.../War & military/`.
 - USMC *Summer Survival Course* also appears at `Survival Library (disorganized)/Books/Survival/Survival/US Marine Corps MWTC Summer Survival Course Handbook - MSVX.02.01.pdf`.
 
-## Not yet extracted (catalog only, T2)
+## "War & military" books folder (T2, now extracted)
 
-`Survival Library (disorganized)/Books/.../War & military/` holds the *SAS Survival Handbook* (2009 PDF and 2014 EPUB), *SAS Urban Survival Handbook*, the *US Army Ranger Handbook*, *FM 21-150* (combatives), Hurth's *Combat Tracking Guide* (EPUB), Davies's *SAS Tracking Handbook*, Dartnell's *The Knowledge*, and others. These were still queued for extraction when this index was written. A copy of the *SAS Survival Handbook* is already extracted under `Knowledge Libraries/Survival Skills, Books/` (see [[Bushcraft Hub]]).
+`Survival Library (disorganized)/Books/⁄pdf⁄Books⁄War &amp; military⁄/` holds:
+- **SAS Urban Survival Handbook** (2018 ed.), used for security. See [[SAS Urban Survival Handbook (Wiseman & Mann, 2018 ed.)]].
+- **Davies, *SAS Tracking Handbook*** (2014), used for bushcraft. See [[SAS Tracking Handbook (Davies, 2014)]].
+- **SAS Survival Handbook** (2009 PDF, 2014 EPUB): duplicates of the copy in `Knowledge Libraries/Survival Skills, Books/`.
+- Hurth's *Combat Tracking Guide*, the *US Army Ranger Handbook* and FM 21-150 *Combatives*: tactical or combat material, not summarized.
+- Dartnell, *The Knowledge*: rebuilding-civilization overview, a candidate for the [[Homesteading Hub]].
+- Histories (*French Foreign Legion*, *Aquarium*, *The Bear Went Over the Mountain*).
+
+The full FM 21-76 now has a text copy: see [[FM 21-76 US Army Survival Manual]].
 
 ## Excluded (outside the lawful defensive scope)
 

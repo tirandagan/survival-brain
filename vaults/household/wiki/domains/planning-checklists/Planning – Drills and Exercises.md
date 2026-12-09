@@ -19,6 +19,7 @@ related:
   - "[[Planning – Household Emergency Plan Worksheet]]"
   - "[[Planning – Kids, Older Adults and Access and Functional Needs]]"
   - "[[Scenarios Hub]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
 source_urls:
   - "https://www.cdc.gov/earthquakes/safety/index.html"
   - "https://www.ready.gov/earthquakes"
@@ -54,6 +55,12 @@ source_urls:
 ## Library sources
 
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.3 — fire extinguisher, whistle, radio — items to verify during drills.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf` p.7 — practise the family plan "until everyone is sure of their role" and keep it current by practising **every six months**; p.9 — show helpers how to operate medical equipment and practise together; p.10 — children recover faster when practised and comfortable with their role.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.29 and p.34 — practise earthquake and fire drills **from different rooms** so everyone knows the way out from wherever they are; p.24 — a yes/no action-plan checklist to review after drills.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Hurricane & Severe Weather/FEMA Facts on Hurricanes.pdf` p.4 — community version: stage a simulated evacuation.
 
 ## Current official guidance
 

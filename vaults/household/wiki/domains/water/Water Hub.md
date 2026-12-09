@@ -27,6 +27,8 @@ related:
   - "[[Food Hub]]"
   - "[[Homesteading Hub]]"
   - "[[Medical Hub]]"
+  - "[[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]"
+  - "[[Water Source – When Technology Fails (Stein, 2000)]]"
 source_urls:
   - "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
   - "https://deq.utah.gov/ddw/emergency-water-storage"
@@ -68,7 +70,7 @@ Checklists: [[Water – Storage and Treatment Checklist]] · [[Water – Boil-Wa
 
 Guides: [[Water – Emergency Water Storage and Rotation]] · [[Water – Disinfection Methods]] · [[Water – Filtration and Clarification]] · [[Water – Solar Disinfection (SODIS) and Distillation]] · [[Water – Finding Water at Home and Outdoors]] · [[Water – Private Wells, Testing and Flood Recovery]] · [[Water – Rainwater Catchment and Cisterns]] · [[Water – Pumps and Moving Water Without Power]]
 
-Source notes: [[Water Source – EPA Emergency Disinfection of Drinking Water (2006 Library Copy)]] · [[Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)]] · [[Water Source – Texas Manual on Rainwater Harvesting (TWDB, 3rd Edition)]] · [[Water Source – Hesperian Water for Life (2005)]] · [[Water Source – Survival Water Purification (Jiyani)]]
+Source notes: [[Water Source – EPA Emergency Disinfection of Drinking Water (2006 Library Copy)]] · [[Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)]] · [[Water Source – Texas Manual on Rainwater Harvesting (TWDB, 3rd Edition)]] · [[Water Source – Hesperian Water for Life (2005)]] · [[Water Source – Survival Water Purification (Jiyani)]] · [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]] · [[Water Source – When Technology Fails (Stein, 2000)]]
 
 ## Best books in the library
 
@@ -85,6 +87,9 @@ Source notes: [[Water Source – EPA Emergency Disinfection of Drinking Water (2
 | An Inexpensive, Do-It-Yourself Water Well | `Knowledge Libraries/Survival Skills, Books/Water (50)/Water Storage (13)/An Inexpensive, Do It Yourself Water Well.pdf` | Driven sand-point wells |
 | Hydraulic Ram Pumps / Build a Hand Pump | `Knowledge Libraries/Survival Skills, Books/Water (50)/Water Pumps (8)/` | Moving water without power |
 | Survival Water Purification (Jiyani) | `Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Survival Water Purification.pdf` | Wilderness lore — use with caution (see [[Water Source – Survival Water Purification (Jiyani)]]) |
+| US Army IN0487 Infantry Field Hygiene (1995) | `Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf` | Canteen iodine/chlorine treatment, chlorine residuals (see [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]) |
+| When Technology Fails (Stein, 2000) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf` | Clear chapter on pathogens, filters, halogen treatment; dated doses (see [[Water Source – When Technology Fails (Stein, 2000)]]) |
+| Safe Use of Household Greywater (NMSU M-106, 1996) | `Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Safe Use of Household Grey Water.pdf` | Greywater reuse and simple treatment |
 
 Note for the librarian: the library's water collection (`Knowledge Libraries/Survival Skills, Books/Water (50)/`) is catalogued under the `bushcraft-wilderness` domain; the catalog's `water` domain holds only three items.
 

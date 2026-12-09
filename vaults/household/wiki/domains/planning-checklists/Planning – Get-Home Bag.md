@@ -60,6 +60,10 @@ Otherwise: tell your out-of-area contact your route and ETA, travel in daylight 
 - library: `Knowledge Libraries/00 Checklists/Every-Day-Carry-Checklist-TruePrepper.pdf` p.1 — base items shared with EDC.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.1–2 — scaled-down bug-out items.
 
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Urban Preparation Kit Part I On Body Kit.pdf` p.4 — the workplace sequence: get out of the building, help coworkers, find out about family and get home if possible. p.19 — a paper city map for detours when bridges or streets are blocked.
+
 ## Current official guidance
 
 - https://www.weather.gov/safety/winter-during

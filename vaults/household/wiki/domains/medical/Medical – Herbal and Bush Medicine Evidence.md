@@ -84,6 +84,14 @@ The library's WHO monographs are a good model: each plant lists "Uses supported 
 - `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/Henkel, Alice - American Medicinal Leaves & Herbs (1911).pdf` — 1911 botanical list; historical, traditional use only.
 - WHO Monographs Vol 1 failed text extraction (gap).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/Ramawat, K.G. - Herbal Drugs, Ethnomedicine to Modern Medicine (2009).pdf p.10, p.12 (PDF pages)` — Springer academic text (2009): chapters on individual herbal drugs with safety sections and a review of safety and efficacy of phytomedicines in cancer — the most rigorous herbal book in the library after the WHO monographs.
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/(article) Survival Podcast - Medicinal Plant ID and Use Guide.pdf p.1 (PDF page)` — Practitioner guide to "basic traditional plant uses" of common North American plants — traditional use only.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Pharmaceuticals⁄Herbal⁄` — Hundreds of one-page herb text files (folk uses, undated, unsourced) plus an "herbdata" HTML set — folklore-level; do not treat as evidence.
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/Wolfe, Frankie Avalon - The Complete Idiot's Guide to Herbal Remedies (1999).pdf` — text extraction is garbled (font encoding) — not usable for citation in this pass.
+
 ## Current official guidance
 
 - NCCIH, Herbs at a Glance: https://www.nccih.nih.gov/health/herbsataglance

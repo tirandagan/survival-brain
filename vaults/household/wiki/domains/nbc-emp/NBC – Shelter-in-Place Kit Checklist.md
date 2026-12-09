@@ -20,6 +20,8 @@ related:
   - "[[Food Hub]]"
   - "[[Medical Hub]]"
   - "[[Communications Hub]]"
+  - "[[Source – Chemical Emergency (National Disaster Education Coalition)]]"
+  - "[[Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022)]]"
 source_urls:
   - "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
   - "https://www.ready.gov/chemical"
@@ -54,3 +56,10 @@ source_urls:
 - [ ] Every 6 months: water, batteries, medications, food dates
 
 Sources: CDC shelter in place (https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html); Ready.gov chemical (https://www.ready.gov/chemical); HHS REMM (https://remm.hhs.gov/nuclearexplosion.htm); library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/ABCs Of Nuclear Survival.pdf p.20–41; Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf ch.16 p.220–222.
+
+## Second pass – two different rooms
+
+- [ ] **Chemical release:** above-ground interior room, not the basement (library: Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf p.9)
+- [ ] **Fallout:** basement corner or center of a large building; cars are not shelter (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.75)
+- [ ] Damp cloths ready for mouth and nose while gathering the family (library: Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf p.8)
+

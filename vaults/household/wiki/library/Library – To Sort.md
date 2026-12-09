@@ -20,7 +20,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 ---
 # Library – To Sort
 
-**Collection:** `To Sort` · **files:** 501 · **size:** 226.6 MB · **tiers:** T2-hit 501 · **text extracted:** 0 (at generation time)
+**Collection:** `To Sort` · **files:** 501 · **size:** 226.6 MB · **tiers:** T2-hit 501 · **text extracted:** 487 (at generation time)
 
 ## Tier
 - Triage tier: survival-relevant titles extracted.
@@ -45,10 +45,10 @@ html 486, pdf 4, jpg 4, png 3, zip 1, (none) 1, css 1, ds_store 1
 
 | Title | Type | Size | Text | Library path |
 |---|---|---|---|---|
-| AryanSunMythstheOriginofReligions 10012651 | pdf | 4.2 MB | — | `Survival Library (disorganized)/To Sort/Books/AryanSunMythstheOriginofReligions_10012651.pdf` |
-| BORREGOdermund | pdf | 1.1 MB | — | `Survival Library (disorganized)/To Sort/Books/BORREGOdermund.pdf` |
-| Lawrence William Lyons - The Language Crystal The Complete Solution to Civilization's Olde | pdf | 195.4 MB | — | `Survival Library (disorganized)/To Sort/Books/Lawrence William Lyons - The Language Crystal The Complete Solution to Civilization's Oldest Puzzle .pdf` |
-| ThePassingoftheGreatRace 10056133 | pdf | 4.2 MB | — | `Survival Library (disorganized)/To Sort/Books/ThePassingoftheGreatRace_10056133.pdf` |
+| AryanSunMythstheOriginofReligions 10012651 | pdf | 4.2 MB | ok | `Survival Library (disorganized)/To Sort/Books/AryanSunMythstheOriginofReligions_10012651.pdf` |
+| BORREGOdermund | pdf | 1.1 MB | ok | `Survival Library (disorganized)/To Sort/Books/BORREGOdermund.pdf` |
+| Lawrence William Lyons - The Language Crystal The Complete Solution to Civilization's Olde | pdf | 195.4 MB | empty-or-scanned | `Survival Library (disorganized)/To Sort/Books/Lawrence William Lyons - The Language Crystal The Complete Solution to Civilization's Oldest Puzzle .pdf` |
+| ThePassingoftheGreatRace 10056133 | pdf | 4.2 MB | ok | `Survival Library (disorganized)/To Sort/Books/ThePassingoftheGreatRace_10056133.pdf` |
 
 ## Related
 [[Library Map]] · [[Index]] · [[Bushcraft Hub]] · [[Homesteading Hub]]

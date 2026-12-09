@@ -35,6 +35,9 @@ related:
   - "[[Shelter Hub]]"
   - "[[Security Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – Pandemic Influenza Citizen's Guide (2007)]]"
+  - "[[Source – Bosnia Siege Survivor Accounts (SHTF School)]]"
+  - "[[Source – Top Ten Myths of Emergency and Disaster Preparedness]]"
 source_urls:
   - "https://www.ready.gov/power-outages"
   - "https://www.ready.gov/winter-weather"
@@ -81,15 +84,20 @@ Printable: [[Scenario – Alert Levels and Trigger Quick Card]].
 | Title | Library path | Why it is useful |
 |---|---|---|
 | FEMA Planning Guidance for Response to a Nuclear Detonation (May 2022) | `Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf` | current federal nuclear response planning (extracted; see source note) |
-| Risks & Hazards: A State-by-State Guide (FEMA 196) | `Survival Library (disorganized)/Books/Survival/Survival/Risks & hazards - A State by State Guide - FEMA196.pdf` | which hazards apply where you live (dated; not yet extracted) |
+| Risks & Hazards: A State-by-State Guide (FEMA 196) | `Survival Library (disorganized)/Books/Survival/Survival/Risks & hazards - A State by State Guide - FEMA196.pdf` | which hazards apply where you live — scanned: only 1 of 134 pages has text |
 | FEMA *Are You Ready?* App. B | `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` | official supply lists (extracted) |
 | HELP! The Power is Out | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/HELP! The Power is Out.pdf` | outage food-safety handout (extracted, 3 pp) |
 | Montana Winter Survival Manual | `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Montana Winter Survival Manual.pdf` | winter driving and stranded-car survival (extracted; see source note) |
 | Earthquake Preparedness | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Earthquake/Earthquake Preparedness.pdf` | home earthquake prep (extracted; doorway advice outdated) |
 | Flood Preparation | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Floods/Flood Preparation.pdf` | Canadian flood prep incl. home wrap barrier (extracted) |
 | Wildfire | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/Wildfire.pdf` | multi-agency wildfire prep (extracted; see source note) |
-| Chemical, Biological, Radiological Incident Handbook | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Chemical, Biological, Radiological Incident Handbook.pdf` | CBR incident recognition (not yet extracted) |
-| Nuclear War Survival Skills (Kearny) | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf` | classic fallout-shelter manual; 1987 era — check against current guidance (not yet extracted) |
+| Chemical, Biological, Radiological Incident Handbook | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Chemical, Biological, Radiological Incident Handbook.pdf` | CBR incident recognition (extracted; NBC-EMP worker's scope) |
+| Nuclear War Survival Skills (Kearny) | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf` | classic fallout-shelter manual; 1987 era — check against current guidance (extracted; NBC-EMP worker's scope) |
+| Pandemic Influenza Citizen's Guide (2007) | `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf` | household pandemic planning ([[Source – Pandemic Influenza Citizen's Guide (2007)]]) |
+| Chemical Emergency (NDEC) | `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` | hazmat symptoms, upwind/uphill, sheltering; routine sealing now outdated |
+| LA Fire Department Emergency Preparedness | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf` | earthquake home prep, message drop, water-heater strapping; sidewalk-doorway advice outdated |
+| SHTF School / One Year in Hell (Bosnia accounts) | `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/SHTF School Introduction.pdf` | long grid-down reality check; unverified ([[Source – Bosnia Siege Survivor Accounts (SHTF School)]]) |
+| Top Ten Myths of Emergency and Disaster Preparedness | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Top Ten Myths Of Emergency And Disaster Preparedness.pdf` | myth check ([[Source – Top Ten Myths of Emergency and Disaster Preparedness]]) |
 | TruePrepper nuclear kit checklist | `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` | nuclear kit completeness check (extracted p.5) |
 
 ## Source notes
@@ -99,6 +107,12 @@ Printable: [[Scenario – Alert Levels and Trigger Quick Card]].
 - [[Source – Winter Power Failures Self-Help Advice]]
 - [[Source – Wildfire (National Disaster Education Coalition)]]
 - [[Source – BC Earthquake Preparedness Before, During and After]]
+
+### Added in second pass
+
+- [[Source – Pandemic Influenza Citizen's Guide (2007)]]
+- [[Source – Bosnia Siege Survivor Accounts (SHTF School)]]
+- [[Source – Top Ten Myths of Emergency and Disaster Preparedness]]
 
 ## Current official guidance
 

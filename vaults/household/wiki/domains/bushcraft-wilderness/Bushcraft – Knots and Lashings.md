@@ -62,6 +62,7 @@ source_urls:
 - FM 3-05.70 Appendix G "Ropes and Knots" — `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM3-05-70 Survival May 2002.pdf` p.640–649 (terminology, lashings p.641, square knot and round turn p.643, Prusik p.645). See [[FM 3-05.70 Survival (2002)]].
 - *Basic Book of Knots and Lashings* — `library: Knowledge Libraries/Survival Skills, Books/Knots/Basic Book Of Knots And Lashings.pdf` (39 pp). See [[Basic Book of Knots and Lashings]].
 - FM 5-125 ch.2 *Knots, Splices, Attachments, and Ladders* — `library: Knowledge Libraries/Survival Skills, Books/Knots/Knots Splices Attachments.pdf` p.31 (splice strength).
+- FM 3-97.61 *Military Mountaineering* ch.4 "Rope Management and Knots" — `library: Knowledge Libraries/Military Manuals/Military Skills Manuals (15)/Military Mountaineering.pdf` from p.103, and anchors from p.137. The most rigorous knot treatment in the library. See [[Military Mountaineering (FM 3-97.61)]].
 - *Pioneering Knots and Lashings*, *Handbook of Knots & Splices*, *Knots, Splices and Rope Work*, *Sea Scout Knots*, *Tying Farm Knots* — `library: Knowledge Libraries/Survival Skills, Books/Knots/`.
 - *Knots: An Illustrated Practical Guide* and *Ropes Knots Ladders Lashings Anchorages*: **scanned, no text**. Not used.
 

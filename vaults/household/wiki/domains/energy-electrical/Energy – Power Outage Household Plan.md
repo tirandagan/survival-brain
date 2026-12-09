@@ -62,6 +62,9 @@ Library authors who lived through week-long rural outages list the same cascade:
 - library: Knowledge Libraries/Alternative Energy/Generators (12)/Choosing a Backup Generator.pdf p.1–5 (outage cascade, portable vs standby, maintenance tips)
 - library: Knowledge Libraries/Alternative Energy/Alternative Energy (8)/How Emergency Power Systems Work.pdf p.1–7 (options and goals, inverter vs generator, hookup)
 - library: Knowledge Libraries/Alternative Energy/Generators (12)/Emergency Power Options.pdf p.1–4 (sizing, safety tips)
+- library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.136 (generators as short-term power)
+- library: Knowledge Libraries/Alternative Energy/Refrigeration (2)/How To Create an Energy Efficient Refrigerator.pdf p.1 (0.1 kWh/day refrigerator)
+- library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.172 (regional outages after a detonation)
 
 ## Current official guidance
 
@@ -72,6 +75,12 @@ Library authors who lived through week-long rural outages list the same cascade:
 ## Conflicts with legacy guidance
 
 - None material for the plan itself; see [[Energy – Fuel Storage and Rotation]] for a library disagreement on gasoline shelf life.
+
+## Second pass – generators are a bridge, not a long-term plan
+
+- A prepper author warns that a gasoline generator only lasts as long as its fuel, is loud enough to advertise that you have power, and shouldn't be treated as a long-term solution. Pair it with batteries, solar and low-power habits (library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.136).
+- **Refrigeration is the biggest routine load.** One library article describes a converted chest-style refrigerator using about 0.1 kWh/day, 10–20× less than typical fridges; that kind of design makes solar-only refrigeration realistic (library: Knowledge Libraries/Alternative Energy/Refrigeration (2)/How To Create an Energy Efficient Refrigerator.pdf p.1). For outages, a chest freezer kept closed holds temperature far longer than an upright.
+- **Nuclear-event outages:** FEMA expects regional outages after a detonation even where nothing is damaged, and recommends generator plus UPS backup (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.172) — see [[NBC – EMP and Geomagnetic Storms – Facts vs Myths]].
 
 ## Related
 

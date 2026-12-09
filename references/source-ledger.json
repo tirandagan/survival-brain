@@ -442,6 +442,31 @@
       "id": "S018"
     },
     {
+      "title": "New Jersey State Hazard Mitigation Plan 2024 – Section 4.12 Wildfire",
+      "url": "https://nj.gov/njoem/mitigation/pdf/2024-mit/SHMP_FEMA_V2_PDF/17_Section_4_12_Wildfire.pdf",
+      "publisher": "New Jersey Office of Emergency Management",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "shelter-construction"
+      ],
+      "claims": [
+        "The Pine Barrens community is one of the most hazardous wildland fuel types in the nation",
+        "An illegal campfire in Wharton State Forest led to a wildfire that burned 15,000 acres",
+        "Most wildfires are ignited by human activity"
+      ],
+      "notes": [
+        "Bushcraft – Fire Making and Campfire Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S019"
+    },
+    {
       "title": "47 CFR 95.1705 GMRS individual licences and family operation",
       "url": "https://www.law.cornell.edu/cfr/text/47/95.1705",
       "publisher": "FCC (47 CFR via Cornell LII)",
@@ -463,7 +488,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S019"
+      "id": "S020"
     },
     {
       "title": "47 CFR 95.1767 GMRS transmitting power limits",
@@ -485,7 +510,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S020"
+      "id": "S021"
     },
     {
       "title": "47 CFR 95.2763 MURS channel frequencies",
@@ -507,7 +532,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S021"
+      "id": "S022"
     },
     {
       "title": "47 CFR 95.563 FRS channels",
@@ -530,7 +555,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S022"
+      "id": "S023"
     },
     {
       "title": "47 CFR 95.567 FRS transmit power limit",
@@ -552,7 +577,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S023"
+      "id": "S024"
     },
     {
       "title": "47 CFR 95.587 FRS additional requirements",
@@ -574,7 +599,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S024"
+      "id": "S025"
     },
     {
       "title": "47 CFR 95.963 CB channel frequencies",
@@ -597,7 +622,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S025"
+      "id": "S026"
     },
     {
       "title": "47 CFR 97.113 Prohibited transmissions",
@@ -621,7 +646,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S026"
+      "id": "S027"
     },
     {
       "title": "47 CFR 97.119 Station identification",
@@ -644,7 +669,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S027"
+      "id": "S028"
     },
     {
       "title": "47 CFR Part 97 - Amateur Radio Service (eCFR)",
@@ -666,7 +691,7 @@
       "workers": [
         "orchestrator"
       ],
-      "id": "S028"
+      "id": "S029"
     },
     {
       "title": "Getting Licensed (ARRL)",
@@ -690,7 +715,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S029"
+      "id": "S030"
     },
     {
       "title": "Meshtastic FAQ",
@@ -714,7 +739,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S030"
+      "id": "S031"
     },
     {
       "title": "Meshtastic LilyGo T-Beam device page",
@@ -739,7 +764,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S031"
+      "id": "S032"
     },
     {
       "title": "Meshtastic LoRa configuration",
@@ -764,7 +789,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S032"
+      "id": "S033"
     },
     {
       "title": "Meshtastic channel configuration",
@@ -786,7 +811,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S033"
+      "id": "S034"
     },
     {
       "title": "Meshtastic user configuration (licensed operator)",
@@ -808,7 +833,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S034"
+      "id": "S035"
     },
     {
       "title": "Multi-Use Radio Service (MURS)",
@@ -830,7 +855,7 @@
       "workers": [
         "orchestrator"
       ],
-      "id": "S035"
+      "id": "S036"
     },
     {
       "title": "NOAA Weather Radio All Hazards",
@@ -855,7 +880,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S036"
+      "id": "S037"
     },
     {
       "title": "NOAA Weather Radio brochure (NOAA/PA 94062)",
@@ -878,7 +903,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S037"
+      "id": "S038"
     },
     {
       "title": "Using NWR SAME",
@@ -902,7 +927,31 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S038"
+      "id": "S039"
+    },
+    {
+      "title": "Burn Wise – Best Wood-Burning Practices (EPA)",
+      "url": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical"
+      ],
+      "claims": [
+        "Burn only dry, split wood seasoned at least six months, below 20% moisture; store outdoors off the ground with only the top covered",
+        "Never start a fire with gasoline, kerosene or charcoal starter"
+      ],
+      "notes": [
+        "Energy – Heating Without Grid Power",
+        "Source – A Guide to Residential Wood Heating (NRCan, 2002)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S040"
     },
     {
       "title": "Safety Alert: Portable Generator Hazards (CPSC 5123, 2021)",
@@ -931,7 +980,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S039"
+      "id": "S041"
     },
     {
       "title": "What to Know About Portable Generators (CPSC 468, 2022)",
@@ -959,7 +1008,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S040"
+      "id": "S042"
     },
     {
       "title": "When the Power Goes Out, Keep Your Generator Outside (CDC fact sheet)",
@@ -985,7 +1034,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S041"
+      "id": "S043"
     },
     {
       "title": "Lightning Myths (NWS)",
@@ -1008,7 +1057,43 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S042"
+      "id": "S044"
+    },
+    {
+      "title": "Carbon Monoxide's Impact on Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+      "publisher": "US EPA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical",
+        "food",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Never use a generator inside a home or garage, even with doors and windows open (CPSC)",
+        "Unvented kerosene and gas space heaters are CO sources; keep combustion appliances properly adjusted",
+        "Never use a portable generator inside homes, garages, crawlspaces or sheds; CO can linger for hours after shutdown",
+        "Unvented kerosene and gas space heaters and gas ranges are indoor CO sources; prefer vented heaters and proper kerosene fuel",
+        "CO symptoms include headache, dizziness, confusion, nausea and flu-like symptoms that clear after leaving home",
+        "Never use a portable generator in homes, garages, crawlspaces or sheds",
+        "Unvented kerosene/gas heaters and gas stoves are CO sources"
+      ],
+      "notes": [
+        "Energy – Generator Safety and Carbon Monoxide",
+        "Energy – Heating Without Grid Power",
+        "Food – Cooking Without Power",
+        "Shelter – Cold-Weather Home Sheltering",
+        "Shelter – Emergency Repairs After a Storm"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-grid",
+        "sv-sustain"
+      ],
+      "id": "S045"
     },
     {
       "title": "Electric Power Transmission – space weather impacts (SWPC)",
@@ -1036,7 +1121,7 @@
         "sv-grid",
         "sv-plan"
       ],
-      "id": "S043"
+      "id": "S046"
     },
     {
       "title": "MSU Extension P4173 (PDF)",
@@ -1058,7 +1143,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S044"
+      "id": "S047"
     },
     {
       "title": "MSU Extension — Forgotten Foods: Introduction to Wild Edible Plants",
@@ -1080,7 +1165,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S045"
+      "id": "S048"
     },
     {
       "title": "NCHFP — Curing and Smoking",
@@ -1104,7 +1189,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S046"
+      "id": "S049"
     },
     {
       "title": "NCHFP — Drying",
@@ -1127,7 +1212,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S047"
+      "id": "S050"
     },
     {
       "title": "NCHFP — Jerky",
@@ -1154,7 +1239,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S048"
+      "id": "S051"
     },
     {
       "title": "NCHFP — Sauerkraut",
@@ -1177,7 +1262,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S049"
+      "id": "S052"
     },
     {
       "title": "Power Outages: Key Tips for Consumers About Food Safety",
@@ -1200,7 +1285,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S050"
+      "id": "S053"
     },
     {
       "title": "UAF Extension — Vegetable Storage in Root Cellars",
@@ -1222,7 +1307,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S051"
+      "id": "S054"
     },
     {
       "title": "USDA Complete Guide to Home Canning — Guide 1 Principles (2015)",
@@ -1256,7 +1341,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S052"
+      "id": "S055"
     },
     {
       "title": "USDA Complete Guide to Home Canning — Introduction (2015)",
@@ -1279,7 +1364,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S053"
+      "id": "S056"
     },
     {
       "title": "USDA Complete Guide — Guide 3 Tomatoes (2015)",
@@ -1302,7 +1387,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S054"
+      "id": "S057"
     },
     {
       "title": "USDA Complete Guide — Guide 4 Vegetables (2015)",
@@ -1326,7 +1411,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S055"
+      "id": "S058"
     },
     {
       "title": "USDA Complete Guide — Guide 5 Poultry, Red Meats, Seafood (2015)",
@@ -1349,7 +1434,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S056"
+      "id": "S059"
     },
     {
       "title": "USDA Complete Guide — Guide 6 Fermented Foods and Pickles (2015)",
@@ -1373,7 +1458,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S057"
+      "id": "S060"
     },
     {
       "title": "USDA Estimated Calorie Needs per Day",
@@ -1399,7 +1484,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S058"
+      "id": "S061"
     },
     {
       "title": "USU Extension — Food Storage Packaging",
@@ -1417,6 +1502,7 @@
         "Removing oxygen increases botulism risk for moist foods"
       ],
       "notes": [
+        "Food Source – Hagan Prudent Food Storage FAQ (1998)",
         "Food – Dehydrating Fruits, Vegetables and Jerky",
         "Food – Packaging Dry Goods for Long-Term Storage",
         "Food – Shelf Life and Rotation"
@@ -1424,7 +1510,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S059"
+      "id": "S062"
     },
     {
       "title": "University of Arkansas Extension — Getting Started with Long-Term Food Storage",
@@ -1448,7 +1534,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S060"
+      "id": "S063"
     },
     {
       "title": "University of Missouri Extension MP562 — Storing Fruits and Vegetables",
@@ -1470,36 +1556,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S061"
-    },
-    {
-      "title": "Carbon Monoxide's Impact on Indoor Air Quality",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
-      "publisher": "US EPA",
-      "source_type": "official",
-      "retrieved": "2026-12-09",
-      "refresh_due": "2027-03-09",
-      "confidence": "high",
-      "subjects": [
-        "food",
-        "shelter-construction"
-      ],
-      "claims": [
-        "Never use a generator inside a home or garage, even with doors and windows open (CPSC)",
-        "Unvented kerosene and gas space heaters are CO sources; keep combustion appliances properly adjusted",
-        "Never use a portable generator in homes, garages, crawlspaces or sheds",
-        "Unvented kerosene/gas heaters and gas stoves are CO sources"
-      ],
-      "notes": [
-        "Food – Cooking Without Power",
-        "Shelter – Cold-Weather Home Sheltering",
-        "Shelter – Emergency Repairs After a Storm"
-      ],
-      "workers": [
-        "sv-field",
-        "sv-sustain"
-      ],
-      "id": "S062"
+      "id": "S064"
     },
     {
       "title": "Food and Water Safety During Power Outages and Floods",
@@ -1538,7 +1595,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S063"
+      "id": "S065"
     },
     {
       "title": "USU Extension — Food Storage in the Home",
@@ -1560,6 +1617,7 @@
       ],
       "notes": [
         "Food Hub",
+        "Food Source – Hagan Prudent Food Storage FAQ (1998)",
         "Food Source – LDS Preparedness Manual (2011)",
         "Food Source – USU Food Storage in the Home (1995)",
         "Food – Building a Household Food Supply",
@@ -1571,7 +1629,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S064"
+      "id": "S066"
     },
     {
       "title": "EPA — Composting at Home",
@@ -1596,7 +1654,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S065"
+      "id": "S067"
     },
     {
       "title": "MSU Extension — How to Collect a Soil Sample",
@@ -1621,7 +1679,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S066"
+      "id": "S068"
     },
     {
       "title": "Oregon State Extension EC1644 — Backyard Chicken Coop Design",
@@ -1644,7 +1702,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S067"
+      "id": "S069"
     },
     {
       "title": "Oregon State Extension EC1655 — Raising Rabbits for Meat",
@@ -1666,7 +1724,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S068"
+      "id": "S070"
     },
     {
       "title": "Penn State Extension — Beekeeping Basics",
@@ -1684,13 +1742,14 @@
       ],
       "notes": [
         "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+        "Homesteading Source – MAAREC Beekeeping Basics",
         "Homesteading – Beekeeping Basics",
         "Homesteading – Seasonal Garden and Livestock Checklist"
       ],
       "workers": [
         "sv-sustain"
       ],
-      "id": "S069"
+      "id": "S071"
     },
     {
       "title": "Penn State Extension — Love your chickens, but please don't kiss them",
@@ -1712,7 +1771,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S070"
+      "id": "S072"
     },
     {
       "title": "Penn State — Quick Reference Guide to Honey Bee Parasites, Pests, Predators and Diseases",
@@ -1730,12 +1789,36 @@
       ],
       "notes": [
         "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+        "Homesteading Source – MAAREC Beekeeping Basics",
         "Homesteading – Beekeeping Basics"
       ],
       "workers": [
         "sv-sustain"
       ],
-      "id": "S071"
+      "id": "S073"
+    },
+    {
+      "title": "SARE — Building Soils for Better Crops (4th edition page)",
+      "url": "https://www.sare.org/resources/building-soils-for-better-crops/",
+      "publisher": "Sustainable Agriculture Research and Education (USDA NIFA-funded)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Current 4th edition of Building Soils for Better Crops: practical ecological soil management"
+      ],
+      "notes": [
+        "Homesteading Source – SARE Building Soils for Better Crops",
+        "Homesteading – Soil Testing, Compost and Soil Health"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S074"
     },
     {
       "title": "TTB — Home Distilling",
@@ -1758,7 +1841,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S072"
+      "id": "S075"
     },
     {
       "title": "USDA National Agroforestry Center — Forest Farming",
@@ -1781,7 +1864,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S073"
+      "id": "S076"
     },
     {
       "title": "USDA National Agroforestry Center — Soil Health",
@@ -1798,13 +1881,14 @@
         "NRCS soil-health principles: diversity, less disturbance, living roots, cover, livestock integration"
       ],
       "notes": [
+        "Homesteading Source – SARE Building Soils for Better Crops",
         "Homesteading – Permaculture and Food Forests",
         "Homesteading – Soil Testing, Compost and Soil Health"
       ],
       "workers": [
         "sv-sustain"
       ],
-      "id": "S074"
+      "id": "S077"
     },
     {
       "title": "USU Extension — Rabbit Breeding and Management",
@@ -1826,7 +1910,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S075"
+      "id": "S078"
     },
     {
       "title": "University of Illinois Extension — How to Save Seeds",
@@ -1849,7 +1933,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S076"
+      "id": "S079"
     },
     {
       "title": "University of Maine Extension Bulletin #1044 — Backyard Production of Meat Rabbits",
@@ -1871,7 +1955,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S077"
+      "id": "S080"
     },
     {
       "title": "University of Minnesota Extension — Raising Chickens for Eggs",
@@ -1899,7 +1983,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S078"
+      "id": "S081"
     },
     {
       "title": "University of Minnesota Extension — Saving Vegetable Seeds",
@@ -1928,7 +2012,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S079"
+      "id": "S082"
     },
     {
       "title": "Wisconsin DHS — Backyard Poultry",
@@ -1954,7 +2038,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S080"
+      "id": "S083"
     },
     {
       "title": "ACS Stop the Bleed - Get Trained",
@@ -1977,7 +2061,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S081"
+      "id": "S084"
     },
     {
       "title": "About Handwashing",
@@ -2000,7 +2084,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S082"
+      "id": "S085"
     },
     {
       "title": "Aloe Vera",
@@ -2022,7 +2106,53 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S083"
+      "id": "S086"
+    },
+    {
+      "title": "Animal Bites (health topic)",
+      "url": "https://medlineplus.gov/animalbites.html",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Clean the wound with soap and water as soon as possible"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S087"
+    },
+    {
+      "title": "Animal bites - self-care",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000734.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Rinse bite 3-5 minutes with mild soap and warm running water",
+        "See a provider within 24 hours for any bite that breaks the skin; right away for bites to neck, head, face, hand, fingers or feet",
+        "Tetanus shot if none in 5 years; rabies shot right after a bite can protect; report strays/wild animals to animal control"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S088"
     },
     {
       "title": "Avoid, Spot, Treat Frostbite & Hypothermia (CS253565-A)",
@@ -2045,7 +2175,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S084"
+      "id": "S089"
     },
     {
       "title": "Bleeding (Medical Encyclopedia)",
@@ -2071,7 +2201,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S085"
+      "id": "S090"
     },
     {
       "title": "Broken bone",
@@ -2095,7 +2225,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S086"
+      "id": "S091"
     },
     {
       "title": "Burns",
@@ -2119,7 +2249,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S087"
+      "id": "S092"
     },
     {
       "title": "CPR - adult and child after onset of puberty",
@@ -2143,7 +2273,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S088"
+      "id": "S093"
     },
     {
       "title": "CPR - infant",
@@ -2165,7 +2295,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S089"
+      "id": "S094"
     },
     {
       "title": "CPR - young child",
@@ -2187,7 +2317,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S090"
+      "id": "S095"
     },
     {
       "title": "Childbirth and Miscarriage in an Emergency",
@@ -2209,7 +2339,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S091"
+      "id": "S096"
     },
     {
       "title": "Choking - adult or child over 1 year",
@@ -2233,7 +2363,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S092"
+      "id": "S097"
     },
     {
       "title": "Choking - infant under 1 year",
@@ -2255,7 +2385,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S093"
+      "id": "S098"
     },
     {
       "title": "Cholera Treatment",
@@ -2279,7 +2409,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S094"
+      "id": "S099"
     },
     {
       "title": "Colloidal Silver",
@@ -2302,7 +2432,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S095"
+      "id": "S100"
     },
     {
       "title": "Coping With Traumatic Events",
@@ -2325,7 +2455,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S096"
+      "id": "S101"
     },
     {
       "title": "Cuts and puncture wounds",
@@ -2350,7 +2480,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S097"
+      "id": "S102"
     },
     {
       "title": "Dehydration (Medical Encyclopedia)",
@@ -2372,7 +2502,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S098"
+      "id": "S103"
     },
     {
       "title": "Dental Emergencies",
@@ -2395,7 +2525,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S099"
+      "id": "S104"
     },
     {
       "title": "Diarrhoeal disease fact sheet",
@@ -2417,7 +2547,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S100"
+      "id": "S105"
     },
     {
       "title": "Disaster Distress Helpline",
@@ -2439,7 +2569,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S101"
+      "id": "S106"
     },
     {
       "title": "Echinacea",
@@ -2461,7 +2591,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S102"
+      "id": "S107"
     },
     {
       "title": "Emergency Wound Care After a Natural Disaster",
@@ -2487,7 +2617,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S103"
+      "id": "S108"
     },
     {
       "title": "Emergency delivery: What to do when baby comes before you can reach the hospital",
@@ -2511,7 +2641,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S104"
+      "id": "S109"
     },
     {
       "title": "First aid kit (Medical Encyclopedia)",
@@ -2533,7 +2663,53 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S105"
+      "id": "S110"
+    },
+    {
+      "title": "Flu Treatment",
+      "url": "https://www.cdc.gov/flu/treatment/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Prescription antivirals work best started within two days of symptoms"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S111"
+    },
+    {
+      "title": "Flu: What To Do If You Get Sick",
+      "url": "https://www.cdc.gov/flu/takingcare/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Stay home until symptoms improve and fever-free 24 hours without fever reducers",
+        "Go to the emergency room for emergency warning signs; not for mild illness",
+        "No aspirin/salicylates for anyone 18 or younger with flu"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S112"
     },
     {
       "title": "Frostbite (Medical Encyclopedia)",
@@ -2557,7 +2733,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S106"
+      "id": "S113"
     },
     {
       "title": "Head injury - first aid",
@@ -2579,7 +2755,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S107"
+      "id": "S114"
     },
     {
       "title": "Heat emergencies (Medical Encyclopedia)",
@@ -2602,7 +2778,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S108"
+      "id": "S115"
     },
     {
       "title": "Heat-Related Illnesses (What to look for / What to do)",
@@ -2625,7 +2801,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S109"
+      "id": "S116"
     },
     {
       "title": "Herbs at a Glance",
@@ -2647,7 +2823,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S110"
+      "id": "S117"
     },
     {
       "title": "How to make a splint",
@@ -2672,7 +2848,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S111"
+      "id": "S118"
     },
     {
       "title": "Hypothermia (Medical Encyclopedia)",
@@ -2696,30 +2872,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S112"
-    },
-    {
-      "title": "Information Regarding Insulin Storage and Switching Between Products in an Emergency",
-      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
-      "publisher": "U.S. Food and Drug Administration",
-      "source_type": "regulator",
-      "retrieved": "2026-12-09",
-      "refresh_due": "2027-03-09",
-      "confidence": "high",
-      "subjects": [
-        "medical"
-      ],
-      "claims": [
-        "Insulin vials/cartridges may be kept at 59-86 F for up to 28 days",
-        "Do not use frozen insulin; keep cool and out of sunlight; replace heat-exposed insulin when possible"
-      ],
-      "notes": [
-        "Medical – Chronic Conditions and Medication Planning"
-      ],
-      "workers": [
-        "sv-med"
-      ],
-      "id": "S113"
+      "id": "S119"
     },
     {
       "title": "Insect bites and stings",
@@ -2741,7 +2894,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S114"
+      "id": "S120"
     },
     {
       "title": "Make a First Aid Kit (Anatomy of a First Aid Kit)",
@@ -2765,7 +2918,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S115"
+      "id": "S121"
     },
     {
       "title": "People with Disabilities",
@@ -2789,7 +2942,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S116"
+      "id": "S122"
     },
     {
       "title": "Psychological first aid: Guide for field workers",
@@ -2811,7 +2964,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S117"
+      "id": "S123"
     },
     {
       "title": "Safe Drug Use After a Natural Disaster",
@@ -2835,7 +2988,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S118"
+      "id": "S124"
     },
     {
       "title": "Shock",
@@ -2860,7 +3013,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S119"
+      "id": "S125"
     },
     {
       "title": "Snake bites",
@@ -2882,7 +3035,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S120"
+      "id": "S126"
     },
     {
       "title": "Sprains",
@@ -2904,7 +3057,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S121"
+      "id": "S127"
     },
     {
       "title": "Tea Tree Oil",
@@ -2926,7 +3079,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S122"
+      "id": "S128"
     },
     {
       "title": "Toothaches (Medical Encyclopedia)",
@@ -2948,7 +3101,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S123"
+      "id": "S129"
     },
     {
       "title": "Unconsciousness - first aid",
@@ -2970,7 +3123,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S124"
+      "id": "S130"
     },
     {
       "title": "Updated CPR guidelines tackle choking response, opioid-related emergencies and a revised Chain of Survival",
@@ -2996,7 +3149,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S125"
+      "id": "S131"
     },
     {
       "title": "Using Dietary Supplements Wisely",
@@ -3018,7 +3171,31 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S126"
+      "id": "S132"
+    },
+    {
+      "title": "What to Do After a Tick Bite",
+      "url": "https://www.cdc.gov/ticks/after-a-tick-bite/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Remove with fine-tipped tweezers close to the skin, steady even pressure, no twisting",
+        "Do not use petroleum jelly, heat or nail polish",
+        "See a doctor for rash or fever within several weeks"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S133"
     },
     {
       "title": "What to Do to Prevent Getting Hurt or Sick After a Disaster",
@@ -3043,7 +3220,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S127"
+      "id": "S134"
     },
     {
       "title": "Build a Kit",
@@ -3068,7 +3245,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S128"
+      "id": "S135"
     },
     {
       "title": "Don't Be Tempted to Use Expired Medicines",
@@ -3096,7 +3273,35 @@
         "orchestrator",
         "sv-med"
       ],
-      "id": "S129"
+      "id": "S136"
+    },
+    {
+      "title": "Information Regarding Insulin Storage and Switching Between Products in an Emergency",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical",
+        "planning-checklists"
+      ],
+      "claims": [
+        "Insulin vials/cartridges may be kept at 59-86 F for up to 28 days",
+        "Do not use frozen insulin; keep cool and out of sunlight; replace heat-exposed insulin when possible",
+        "Insulin in manufacturer vials/cartridges may be unrefrigerated at 59–86°F for up to 28 days",
+        "Keep insulin as cool as possible; do not freeze; do not use frozen insulin"
+      ],
+      "notes": [
+        "Medical – Chronic Conditions and Medication Planning",
+        "Planning – Kids, Older Adults and Access and Functional Needs"
+      ],
+      "workers": [
+        "sv-med",
+        "sv-plan"
+      ],
+      "id": "S137"
     },
     {
       "title": "Preventing Hypothermia",
@@ -3127,7 +3332,7 @@
         "sv-med",
         "sv-plan"
       ],
-      "id": "S130"
+      "id": "S138"
     },
     {
       "title": "Water and hygiene during an emergency",
@@ -3152,7 +3357,7 @@
       "workers": [
         "sv-med"
       ],
-      "id": "S131"
+      "id": "S139"
     },
     {
       "title": "Army Field Manuals product map",
@@ -3174,7 +3379,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S132"
+      "id": "S140"
     },
     {
       "title": "TC 3-25.150 Combatives (APD record)",
@@ -3196,7 +3401,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S133"
+      "id": "S141"
     },
     {
       "title": "TC 3-97.61 Military Mountaineering (APD record)",
@@ -3218,7 +3423,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S134"
+      "id": "S142"
     },
     {
       "title": "ATP 3-50.21 Survival (APD record)",
@@ -3242,7 +3447,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S135"
+      "id": "S143"
     },
     {
       "title": "TC 3-25.26 Map Reading and Land Navigation (APD record)",
@@ -3266,7 +3471,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S136"
+      "id": "S144"
     },
     {
       "title": "ATP 3-39.32 Physical Security (APD record)",
@@ -3289,7 +3494,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S137"
+      "id": "S145"
     },
     {
       "title": "Finding Your Way with Map and Compass (FS 079-99)",
@@ -3312,7 +3517,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S138"
+      "id": "S146"
     },
     {
       "title": "NOAA NCEI Magnetic Field Calculator (WMM-2025) result for 40.65N 74.35W",
@@ -3335,7 +3540,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S139"
+      "id": "S147"
     },
     {
       "title": "Topographic Map Symbols",
@@ -3357,7 +3562,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S140"
+      "id": "S148"
     },
     {
       "title": "Topographic Map fact sheet (FS 2001-0035)",
@@ -3379,7 +3584,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S141"
+      "id": "S149"
     },
     {
       "title": "US Topo: Maps for America",
@@ -3402,7 +3607,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S142"
+      "id": "S150"
     },
     {
       "title": "What is declination?",
@@ -3425,7 +3630,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S143"
+      "id": "S151"
     },
     {
       "title": "World Magnetic Model (WMM)",
@@ -3447,7 +3652,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S144"
+      "id": "S152"
     },
     {
       "title": "topoView",
@@ -3469,7 +3674,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S145"
+      "id": "S153"
     },
     {
       "title": "Emergency Planning Zones (NRC)",
@@ -3491,7 +3696,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S146"
+      "id": "S154"
     },
     {
       "title": "Emergency Preparedness at Nuclear Power Plants (NRC fact sheet)",
@@ -3514,7 +3719,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S147"
+      "id": "S155"
     },
     {
       "title": "Frequently Asked Questions on Potassium Iodide (KI)",
@@ -3543,7 +3748,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S148"
+      "id": "S156"
     },
     {
       "title": "Nuclear Detonation: Medical Planning and Response (REMM)",
@@ -3572,7 +3777,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S149"
+      "id": "S157"
     },
     {
       "title": "Potassium Iodide (KI) – FDA",
@@ -3594,7 +3799,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S150"
+      "id": "S158"
     },
     {
       "title": "Protective Action Guides (PAGs) – EPA",
@@ -3617,7 +3822,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S151"
+      "id": "S159"
     },
     {
       "title": "Use of Potassium Iodide (NRC)",
@@ -3642,7 +3847,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S152"
+      "id": "S160"
     },
     {
       "title": "Geomagnetic Storms (SWPC)",
@@ -3666,7 +3871,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S153"
+      "id": "S161"
     },
     {
       "title": "NOAA Space Weather Scales",
@@ -3689,7 +3894,7 @@
       "workers": [
         "sv-grid"
       ],
-      "id": "S154"
+      "id": "S162"
     },
     {
       "title": "About Heat and Your Health",
@@ -3715,7 +3920,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S155"
+      "id": "S163"
     },
     {
       "title": "Be Prepared: Pet Safety in Emergencies",
@@ -3741,7 +3946,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S156"
+      "id": "S164"
     },
     {
       "title": "Carbon Monoxide (CO) Poisoning Basics",
@@ -3770,7 +3975,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S157"
+      "id": "S165"
     },
     {
       "title": "Chemicals and Hazardous Materials Incidents",
@@ -3792,12 +3997,13 @@
       ],
       "notes": [
         "Scenario – Chemical Spill and Hazmat",
-        "Planning – Shelter-in-Place vs Evacuate Decision"
+        "Planning – Shelter-in-Place vs Evacuate Decision",
+        "Source – It's A Disaster (Liebsch)"
       ],
       "workers": [
         "sv-plan"
       ],
-      "id": "S158"
+      "id": "S166"
     },
     {
       "title": "Create a Clean Room to Protect Indoor Air Quality During a Wildfire",
@@ -3823,7 +4029,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S159"
+      "id": "S167"
     },
     {
       "title": "Emergency Kit Checklist: Pregnant Women, Infants, and Children",
@@ -3853,7 +4059,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S160"
+      "id": "S168"
     },
     {
       "title": "Extreme Heat",
@@ -3880,7 +4086,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S161"
+      "id": "S169"
     },
     {
       "title": "Flood Safety — During",
@@ -3905,7 +4111,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S162"
+      "id": "S170"
     },
     {
       "title": "Floods",
@@ -3932,7 +4138,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S163"
+      "id": "S171"
     },
     {
       "title": "How to Create an Emergency Water Supply",
@@ -3955,12 +4161,16 @@
       "notes": [
         "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
         "Planning – Inventory and Shelf-Life Rotation",
-        "Planning – Home Disaster Supplies Checklist"
+        "Planning – Home Disaster Supplies Checklist",
+        "Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)",
+        "Source – Crisis Preparedness Handbook (Spigarelli, 2002)",
+        "Source – Bosnia Siege Survivor Accounts (SHTF School)",
+        "Source – Top Ten Myths of Emergency and Disaster Preparedness"
       ],
       "workers": [
         "sv-plan"
       ],
-      "id": "S164"
+      "id": "S172"
     },
     {
       "title": "Keep Food Safe After a Disaster or Emergency",
@@ -3988,7 +4198,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S165"
+      "id": "S173"
     },
     {
       "title": "Pandemics",
@@ -4011,12 +4221,13 @@
       "notes": [
         "Scenario – Pandemic",
         "Source – Last Minute Preparations Pandemic Shopping List",
-        "Planning – Household Emergency Plan Template"
+        "Planning – Household Emergency Plan Template",
+        "Source – Pandemic Influenza Citizen's Guide (2007)"
       ],
       "workers": [
         "sv-plan"
       ],
-      "id": "S166"
+      "id": "S174"
     },
     {
       "title": "Power Outages",
@@ -4047,7 +4258,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S167"
+      "id": "S175"
     },
     {
       "title": "Prepare! Don't Let a Winter Storm Take You by Surprise",
@@ -4076,7 +4287,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S168"
+      "id": "S176"
     },
     {
       "title": "Preparing for Earthquakes",
@@ -4106,7 +4317,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S169"
+      "id": "S177"
     },
     {
       "title": "Preparing for Floods",
@@ -4132,7 +4343,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S170"
+      "id": "S178"
     },
     {
       "title": "Preparing for Hurricanes or Other Tropical Storms",
@@ -4158,7 +4369,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S171"
+      "id": "S179"
     },
     {
       "title": "Preparing for Wildfires",
@@ -4185,7 +4396,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S172"
+      "id": "S180"
     },
     {
       "title": "Radiation Emergencies (also served at /nuclear-explosion)",
@@ -4215,7 +4426,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S173"
+      "id": "S181"
     },
     {
       "title": "Space Weather",
@@ -4243,7 +4454,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S174"
+      "id": "S182"
     },
     {
       "title": "Turn Around Don't Drown",
@@ -4269,7 +4480,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S175"
+      "id": "S183"
     },
     {
       "title": "What to Do Before the Tropical Storm or Hurricane",
@@ -4293,7 +4504,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S176"
+      "id": "S184"
     },
     {
       "title": "What to Do: Get Inside (Radiation Emergencies)",
@@ -4321,7 +4532,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S177"
+      "id": "S185"
     },
     {
       "title": "Winter Weather",
@@ -4349,7 +4560,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S178"
+      "id": "S186"
     },
     {
       "title": "Earthquakes | Ready.gov",
@@ -4377,13 +4588,14 @@
         "Planning – Drills and Exercises",
         "Scenario – Earthquake",
         "Shelter – Home Hardening by Hazard",
-        "Source – BC Earthquake Preparedness Before, During and After"
+        "Source – BC Earthquake Preparedness Before, During and After",
+        "Source – Top Ten Myths of Emergency and Disaster Preparedness"
       ],
       "workers": [
         "sv-field",
         "sv-plan"
       ],
-      "id": "S179"
+      "id": "S187"
     },
     {
       "title": "Hurricanes | Ready.gov",
@@ -4416,7 +4628,7 @@
         "sv-field",
         "sv-plan"
       ],
-      "id": "S180"
+      "id": "S188"
     },
     {
       "title": "Wildfires | Ready.gov",
@@ -4449,7 +4661,7 @@
         "sv-field",
         "sv-plan"
       ],
-      "id": "S181"
+      "id": "S189"
     },
     {
       "title": "Winter Weather Safety - During",
@@ -4479,7 +4691,31 @@
         "sv-field",
         "sv-plan"
       ],
-      "id": "S182"
+      "id": "S190"
+    },
+    {
+      "title": "Community Mitigation Guidelines to Prevent Pandemic Influenza — United States, 2017 (MMWR)",
+      "url": "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Exposed household members of an ill person should stay home for up to 3 days",
+        "Voluntary home isolation of ill persons; school dismissals and social distancing as community measures"
+      ],
+      "notes": [
+        "Scenario – Pandemic",
+        "Source – Pandemic Influenza Citizen's Guide (2007)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S191"
     },
     {
       "title": "Electromagnetic Pulse",
@@ -4503,7 +4739,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S183"
+      "id": "S192"
     },
     {
       "title": "Heat Cramps, Exhaustion, Stroke",
@@ -4526,7 +4762,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S184"
+      "id": "S193"
     },
     {
       "title": "Heat Safety Tips and Resources",
@@ -4549,7 +4785,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S185"
+      "id": "S194"
     },
     {
       "title": "Mass Gathering Incidents",
@@ -4572,7 +4808,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S186"
+      "id": "S195"
     },
     {
       "title": "What to Do in Radiation Emergencies",
@@ -4595,7 +4831,7 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S187"
+      "id": "S196"
     },
     {
       "title": "Winter Weather Warnings, Watches and Advisories",
@@ -4619,7 +4855,34 @@
       "workers": [
         "sv-plan"
       ],
-      "id": "S188"
+      "id": "S197"
+    },
+    {
+      "title": "Get Your Household Ready for Pandemic Flu (April 2017)",
+      "url": "https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios",
+        "planning-checklists"
+      ],
+      "claims": [
+        "Choose a room and if possible a bathroom to separate sick household members",
+        "Keep extra soap, ≥60% alcohol sanitizer, tissues, disposable facemasks",
+        "Plan alternative child care for school dismissals; learn employer sick-leave and telework policies"
+      ],
+      "notes": [
+        "Scenario – Pandemic",
+        "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+        "Source – Pandemic Influenza Citizen's Guide (2007)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S198"
     },
     {
       "title": "A Personal Guide to Safer Living (NCJRS 122423)",
@@ -4646,7 +4909,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S189"
+      "id": "S199"
     },
     {
       "title": "Employee Vigilance - Power of Hello",
@@ -4669,7 +4932,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S190"
+      "id": "S200"
     },
     {
       "title": "If You See Something, Say Something",
@@ -4691,7 +4954,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S191"
+      "id": "S201"
     },
     {
       "title": "Mass Gathering Incidents (served at /active-shooter)",
@@ -4713,7 +4976,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S192"
+      "id": "S202"
     },
     {
       "title": "NIJ crime-prevention booklet (NCJRS 103765, 1986)",
@@ -4737,7 +5000,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S193"
+      "id": "S203"
     },
     {
       "title": "Falling Off Ladders Can Kill: Use Them Safely (OSHA 3625)",
@@ -4759,7 +5022,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S194"
+      "id": "S204"
     },
     {
       "title": "Hand and Power Tools (OSHA 3080)",
@@ -4781,7 +5044,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S195"
+      "id": "S205"
     },
     {
       "title": "Safe Room Publications and Resources",
@@ -4803,7 +5066,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S196"
+      "id": "S206"
     },
     {
       "title": "Safe Rooms | FEMA.gov",
@@ -4826,7 +5089,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S197"
+      "id": "S207"
     },
     {
       "title": "Shelter | Ready.gov",
@@ -4850,7 +5113,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S198"
+      "id": "S208"
     },
     {
       "title": "Home Fires | Ready.gov",
@@ -4875,7 +5138,7 @@
       "workers": [
         "sv-field"
       ],
-      "id": "S199"
+      "id": "S209"
     },
     {
       "title": "EPA — Soak Up the Rain: Rain Barrels",
@@ -4897,7 +5160,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S200"
+      "id": "S210"
     },
     {
       "title": "Emergency Disinfection of Drinking Water",
@@ -4924,6 +5187,8 @@
         "Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)",
         "Water Source – Hesperian Water for Life (2005)",
         "Water Source – Survival Water Purification (Jiyani)",
+        "Water Source – US Army Infantry Field Hygiene IN0487 (1995)",
+        "Water Source – When Technology Fails (Stein, 2000)",
         "Water – Boil-Water Advisory and Outage Checklist",
         "Water – Disinfection Methods",
         "Water – Emergency Water Storage and Rotation",
@@ -4935,7 +5200,31 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S201"
+      "id": "S211"
+    },
+    {
+      "title": "Ohio State University Extension — Gray Water Reuse (AEX-GW1)",
+      "url": "https://ohioline.osu.edu/factsheet/aex-gw1",
+      "publisher": "The Ohio State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Disperse gray water within a few hours; treated systems store no longer than 24 hours",
+        "Food crops only if not root crops and edible portion does not contact gray water; keep 25 ft from exposed edible portions",
+        "Gray water pipes labeled nonpotable, do not drink"
+      ],
+      "notes": [
+        "Water – Finding Water at Home and Outdoors"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S212"
     },
     {
       "title": "Protect Your Home's Water (private wells)",
@@ -4962,7 +5251,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S202"
+      "id": "S213"
     },
     {
       "title": "SODIS Manual 2016",
@@ -4988,7 +5277,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S203"
+      "id": "S214"
     },
     {
       "title": "TWDB — Rainwater Harvesting program",
@@ -5011,7 +5300,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S204"
+      "id": "S215"
     },
     {
       "title": "Texas Manual on Rainwater Harvesting (3rd ed.)",
@@ -5038,7 +5327,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S205"
+      "id": "S216"
     },
     {
       "title": "UGA Extension — Preparing an Emergency Food Supply: Storing Water Supplies",
@@ -5064,7 +5353,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S206"
+      "id": "S217"
     },
     {
       "title": "Utah DEQ — Emergency Water Storage",
@@ -5091,7 +5380,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S207"
+      "id": "S218"
     },
     {
       "title": "What to Do After the Flood (EPA 816-F-05-021)",
@@ -5117,7 +5406,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S208"
+      "id": "S219"
     },
     {
       "title": "What to Do With Your Private Well After a Flood",
@@ -5139,7 +5428,7 @@
       "workers": [
         "sv-sustain"
       ],
-      "id": "S209"
+      "id": "S220"
     }
   ]
 }

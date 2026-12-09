@@ -72,3 +72,81 @@ All 34 are logged in `references/conflicts/sv-med.md` (claim | library path p. |
 - **Dangling links.** Notes link to other workers' hubs (Water, Shelter, NBC, Military). They dangle until those hubs exist, which the brief allows.
 - **Debriefing question left open.** *Combat Stress* (2000) p.60 describes structured "Critical Event Debriefing". No official statement on debriefing was fetched, so this is recorded only as an open, `contested` question in the mental-health note and is not in the conflicts log.
 - **Hydrogen peroxide verdict revised.** I first marked it folklore. MedlinePlus lists peroxide as one option for a kit antiseptic, so the note now says peroxide is a basic kit antiseptic option. The pamphlet's claims (soak infections, cures gangrene) are logged as folklore.
+
+## Second pass (2026-12-09, after extraction completed)
+
+**Scope check:**
+
+- Medical-domain manifest: T1M 20,115 ok / 47 empty-or-scanned / 1 error; T1 116 ok / 5 error / 3 scanned.
+- No `T2-hit` items are classified `medical`. The only medical-sounding T2 hits (an SAS urban-survival book, a USFWS wildlife report) belong to other workers.
+
+**Notes deepened.** 13 guide notes got a "Second-pass library additions" block with page-cited material. No note was rewritten wholesale.
+
+- **New body sections:**
+  - First Aid Priorities: after explosions or crashes, using the CDC blast-injury fact sheet from the library.
+  - Wound Care: animal bites and ticks.
+  - Sanitation: caring for someone with flu or another infection at home.
+- **New sources mined:**
+  - US Army Medical Course subcourses: MD0532 CPR, MD0548 Environmental Injuries, MD0533 Fractures, MD0554 Wounds, IS0821 Self-Aid/Buddy-Aid, MD0905/0906 Nursing, MD0549 Psychosocial.
+  - Navy *Hospital Corpsman* NAVEDTRA 14295 (2000).
+  - CDC blast-injury primers (library copies).
+  - The legacy MedlinePlus/ADAM snapshot (1999–2000).
+  - *Emergency War Surgery* (2004).
+  - eMedicine *Disaster and Trauma*.
+  - HHS Pandemic Influenza Plan (2005), Pandemic Flu Citizen's Guide (2007), pandemic facemask guidance, isolation annex.
+  - Firefighter Initial Burn Care.
+  - Bush Medicine first-aid articles (bites, stings, burns).
+  - USMC Wilderness Medicine Course (2002).
+  - Ramawat *Herbal Drugs* (2009).
+  - Survival Podcast plant guide.
+  - Field-medicine sugar-for-wounds article.
+  - DSM-5 and CBT texts (noted as professional only).
+  - Stephens dental emergencies.
+
+**New source notes (2; total now 8, the brief's maximum):**
+
+- Source – US Army Medical Course and Navy Hospital Corpsman Manuals
+- Source – Legacy Offline Medical Reference Set (T1M)
+
+Both are linked from the Medical Hub, which also gained two best-books rows. The total is now **27 notes**: 19 domain notes and 8 source notes.
+
+**Official sources: 5 added, ledger now 56.**
+
+- MedlinePlus Animal bites – self-care, 000734 (reviewed 4/13/2026; I fetched and verified it myself).
+- MedlinePlus Animal Bites topic page.
+- CDC Flu: What To Do If You Get Sick.
+- CDC Flu Treatment.
+- CDC What to Do After a Tick Bite.
+
+The CDC pages and the MedlinePlus topic page were read through the web-fetch tool because CDC blocks curl.
+
+Fetches that failed and are not cited:
+
+- CDC flu caregiver page (404).
+- CDC rabies exposure page (404) and rabies when-to-seek-care page (empty body).
+- MedlinePlus 000023 (404).
+- CDC blast-injuries page (404).
+
+**New conflicts: 5.** They are appended under "Second pass additions" in `references/conflicts/sv-med.md`, bringing the total to 39.
+
+- **dangerous:** "full-thickness burns are extremely painful" (Bush Medicine burns article). MedlinePlus says the most serious burns can be painless.
+- **outdated:** Army CPR subcourse MD0532 (15:2 at 80–100/min, carotid pulse checks).
+- **outdated:** legacy MedlinePlus snapshot (CPR 15:2, Heimlich-only choking).
+- **outdated:** Hospital Corpsman (tourniquet as "last resort").
+- **outdated:** USMC Wilderness Medicine Course (remove the tourniquet "when feasible").
+
+The validator now also checks the verdict values in the log. Result: 27 notes, 0 errors, and the only dangling link is Military Hub.
+
+**Open / contested items not in the conflicts log:**
+
+- Granulated sugar for infected wounds: the T1M article calls it "proven". No official source was fetched, so it is marked contested in the Wound Care note.
+- The psychological-debriefing question from the first pass is unchanged.
+
+**Remaining gaps:**
+
+- *Complete Idiot's Guide to Herbal Remedies* extracted as garbled font-encoded text and cannot be cited.
+- Still scanned or failed: *Ditch Medicine* ×2, *US Army Special Forces Medical Handbook*, Auerbach *Wilderness Medicine* 5e, WHO Monographs Vol 1, *Bush Med Care Made Simple*, 47 T1M scanned files.
+- The ADAM encyclopedia's 15,900 pages were sampled (CPR, choking, bleeding, burns, frostbite), not audited in full.
+- Coast Guard Medical Manual (COMDTINST M6000.1B): only its opening (an administrative change notice) was checked; not cited.
+- USMC Wilderness Medicine hypothermia chapter text was sparse in extraction and was not cited.
+- There is still no official US page on lay emergency childbirth.

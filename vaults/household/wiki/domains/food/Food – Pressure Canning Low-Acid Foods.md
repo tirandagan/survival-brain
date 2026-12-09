@@ -64,6 +64,7 @@ Source: USDA Guide 4 snap-bean tables (https://nchfp.uga.edu/papers/guide/GUIDE0
 - library: Knowledge Libraries/Food/Canning (20)/Complete Guide To Home Canning.pdf p.10 — older USDA edition; do not exceed 15 PSI on new equipment.
 - library: Knowledge Libraries/Food/Preserving Meat (22)/Preserving Wild Game, Poultry, and Fish.pdf — University of Wisconsin B3345, canning meat, game, poultry and fish safely.
 - library: Knowledge Libraries/Food/Preserving Meat (22)/Preparing and Canning Poultry, Red Meats, and Seafood.pdf — USDA Guide 5 (1995-era copy).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄/Complete Book of Home Preserving.pdf p.7, p.415 — Ball (2006): pressure canner needed for non-acidified vegetables, meats, poultry, fish; canner base must hold at least four quart jars; altitude adjustments above 1,000 ft.
 
 ## Current official guidance
 

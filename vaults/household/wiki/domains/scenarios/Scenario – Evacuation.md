@@ -23,6 +23,7 @@ related:
   - "[[Scenario – Wildfire and Smoke]]"
   - "[[Navigation Hub]]"
   - "[[Shelter Hub]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
 source_urls:
   - "https://www.ready.gov/hurricanes"
   - "https://www.ready.gov/floods"
@@ -80,7 +81,13 @@ source_urls:
 - library: `Knowledge Libraries/00 Checklists/Document.docx` (docx) — destination planning, keep the bag packed and ready.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.1–2 — bug-out bag list.
 - library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Preparing Your Pets for Emergencies.pdf` p.2 — if told to evacuate or shelter, "do so immediately"; plan how to gather pets.
-- Extracted, not yet reviewed for page refs: library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/General Disaster Handbook.pdf`, library: `Survival Library (disorganized)/Books/Survival/Survival/Risks & hazards - A State by State Guide - FEMA196.pdf`.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/General Disaster Handbook.pdf` is page-cited under "Second-pass library evidence" below. library: `Survival Library (disorganized)/Books/Survival/Survival/Risks & hazards - A State by State Guide - FEMA196.pdf` is scanned: only 1 of 134 pages has text.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.22 — before an evacuation: have two ways out of the home, be able to reach the ground (ladder or rope from upper floors), know the plan. p.14 — kit light enough for a child to carry.
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA__Preparing_Makes_Sense, Get Ready Now__Brochure (2011).pdf` p.2 (FEMA, 2011) — keep a lightweight version of the kit you can take with you.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/General Disaster Handbook.pdf` p.9 — "If advised to evacuate, do so immediately"; follow recommended routes.
 
 ## Current official guidance
 

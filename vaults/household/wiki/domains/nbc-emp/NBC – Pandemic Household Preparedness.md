@@ -18,6 +18,7 @@ related:
   - "[[Communications Hub]]"
   - "[[Planning Hub]]"
   - "[[Scenarios Hub]]"
+  - "[[Source – Pandemic Influenza Citizen’s Guide (2007)]]"
 source_urls:
   - "https://www.cdc.gov/respiratory-viruses/prevention"
   - "https://www.ready.gov/pandemic"
@@ -50,11 +51,24 @@ The energy/comms/NBC catalog has no dedicated pandemic book; military biological
 
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Biological/Treatment of Biological Warfare Agent Casualities.pdf p.1–20 (infection control principles in a military medical manual — clinician reference)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Biological/Biological Weapons FAQ.pdf p.11 (masks/respirators discussion, 2002 — background)
+- library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf p.27, p.42, p.62 (hygiene, when to seek care, patient log)
+- library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Social Distancing Support Guidelines For Pandemic Readiness.pdf p.1–12 (community social distancing, 2008)
+- library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/HHS Pandemic Influenza Plan.pdf p.1 (HHS plan, 2005 — historical)
 
 ## Current official guidance
 
 - CDC – Preventing Respiratory Illnesses (core and additional strategies): https://www.cdc.gov/respiratory-viruses/prevention
 - Ready.gov – Pandemic: https://www.ready.gov/pandemic
+
+## Second pass – household pandemic guides in the library
+
+- **Citizen's guide (2007):** a community-written pandemic influenza preparation and response guide (Mid-Peninsula Citizen's Preparedness Committee, v1.5).
+  - Clean hands for at least 20 seconds; alcohol-based hand rubs work against influenza unless hands are visibly dirty; practice cough etiquette and stay home when ill (library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf p.27).
+  - Care for sick family members only up to a point, and **seek professional medical attention** when a patient needs a higher level of care, even when hospitals are overloaded (p.42).
+  - Keep a simple **home patient record** with symptoms, temperatures and fluids over time (template p.62).
+  - Its medication content is not reproduced here.
+- **Community social distancing (Colorado, 2008):** school closures, canceled gatherings and workplace measures; useful for understanding what officials may order (library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Social Distancing Support Guidelines For Pandemic Readiness.pdf p.1–12).
+- **HHS Pandemic Influenza Plan (November 2005):** the federal planning framework of its time (library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/HHS Pandemic Influenza Plan.pdf p.1). It is historical context; current CDC respiratory-virus guidance takes precedence.
 
 ## Related
 

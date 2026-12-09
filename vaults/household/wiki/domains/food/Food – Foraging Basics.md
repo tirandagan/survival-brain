@@ -44,6 +44,8 @@ source_urls:
 
 Deadly species (e.g., *Amanita*) cause liver failure that starts after a delay; there is no reliable home "test." Do not eat wild mushrooms unless identified in person by an expert. Suspected poisoning: call Poison Control (1-800-222-1222) and see [[Medical Hub]].
 
+The *Peterson Field Guide to Mushrooms* (1987) warns that a minority of species, notably Amanitas, are dangerous and sometimes deadly; that favored European edibles can have poisonous American look-alikes, leading to "fatal mistakes"; never to eat any wild mushroom raw; and never to taste a mushroom that could be an *Amanita* — "even one bite could be fatal" (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Flora and Fauna⁄Fungi⁄/McKnight, Kent H. & Vera B. - Peterson Field Guide to Mushrooms (1987).pdf p.10, p.12, p.22, p.29). Spore prints are an essential identification clue (same, p.21).
+
 ## The "universal edibility test"
 
 Military survival manuals describe a stepwise skin/lip/tongue test for unknown plants. It cannot detect many deadly toxins (some act hours later) and wastes calories; treat it as an absolute last resort, never as a substitute for identification. Verdict: **contested**.
@@ -56,7 +58,9 @@ Military survival manuals describe a stepwise skin/lip/tongue test for unknown p
 - library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Mushrooms/Common Edible Mushrooms.pdf p.5, p.9 — includes *Amanita phalloides* (death cap) as a key deadly look-alike.
 - library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Plants & Trees/Harvesting the Wild - Acorns.pdf p.1–2 — acorns: tannins must be leached before eating.
 - library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Plants & Trees/Edible Wild Plants.pdf; Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Plants & Trees/Useful Wild Plants Of The United States And Canada.pdf — field-guide style references.
-- The disorganized library also holds Thayer's *Forager's Harvest*, Elias & Dykeman *Edible Wild Plants*, and the Peterson mushroom guide (not yet extracted).
+- Thayer's *Forager's Harvest* and Elias & Dykeman's *Edible Wild Plants* are in the library but are scanned PDFs with no extractable text (gap); the Peterson mushroom guide is cited above.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Flora and Fauna⁄Fungi⁄/McKnight, Kent H. & Vera B. - Peterson Field Guide to Mushrooms (1987).pdf p.10, p.12, p.21–22, p.29 — Peterson Field Guide to Mushrooms (McKnight & McKnight, 1987): toxicity cautions, spore prints.
+- library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Plants & Trees/Useful Wild Plants Of The United States And Canada.pdf — Saunders, *Useful Wild Plants of the United States and Canada* (early 20th century; historic uses, not safety-checked).
 
 ## Current official guidance
 

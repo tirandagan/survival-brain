@@ -53,6 +53,8 @@ Jams, jellies and pickles processed less than 10 minutes go into **sterilized** 
 - library: Knowledge Libraries/Food/Canning (20)/Canning Foods.pdf p.29, p.39 — USDA recommends boiling-water processing for all pickles; open kettle not recommended.
 - library: Knowledge Libraries/Food/Canning (20)/Guide 6, Preparing and Canning Fermented Foods and Pickled Veg.pdf p.1 — USDA Guide 6 (1995 USU electronic copy).
 - library: Knowledge Libraries/Food/Canning (20)/Canning Tomatoes.pdf, Knowledge Libraries/Food/Canning (20)/Canning Fruit.pdf, Knowledge Libraries/Food/Canning (20)/Preserving Food - Pickled Products.pdf — short extension handouts.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄/Complete Book of Home Preserving.pdf p.4, p.313 — Ball (2006): soft spreads, fruits, salsas, pickles; pickling essentials and acidity.
+- library: Knowledge Libraries/Homesteading & Farming/The Prepper’s Canning & Preserving Bible (Books 1 to 5).pdf p.163, p.185 — Prepper's Canning Bible: water-bath canning for fruits, jams, jellies, pickles.
 
 ## Current official guidance
 

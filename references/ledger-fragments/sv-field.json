@@ -912,5 +912,26 @@
    "Security – Home Security Basics",
    "Security – Household Privacy and Low Profile"
   ]
+ },
+ {
+  "title": "New Jersey State Hazard Mitigation Plan 2024 – Section 4.12 Wildfire",
+  "url": "https://nj.gov/njoem/mitigation/pdf/2024-mit/SHMP_FEMA_V2_PDF/17_Section_4_12_Wildfire.pdf",
+  "publisher": "New Jersey Office of Emergency Management",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "shelter-construction"
+  ],
+  "claims": [
+   "The Pine Barrens community is one of the most hazardous wildland fuel types in the nation",
+   "An illegal campfire in Wharton State Forest led to a wildfire that burned 15,000 acres",
+   "Most wildfires are ignited by human activity"
+  ],
+  "notes": [
+   "Bushcraft – Fire Making and Campfire Safety"
+  ]
  }
 ]

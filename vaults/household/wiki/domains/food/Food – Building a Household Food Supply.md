@@ -21,6 +21,7 @@ related:
   - "[[Homesteading Hub]]"
   - "[[Food Source – USU Food Storage in the Home (1995)]]"
   - "[[Food Source – LDS Preparedness Manual (2011)]]"
+  - "[[Food Source – Hagan Prudent Food Storage FAQ (1998)]]"
 source_urls:
   - "https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home"
   - "https://uaex.uada.edu/life-skills-wellness/at-home-with-uaex/posts/food/long-term-food-storage.aspx"
@@ -56,6 +57,8 @@ Utah State University Extension notes that federal guidance is a two-week supply
 
 Store for infants (ready-to-feed formula needs no water), older adults, allergies and medical diets explicitly; general-purpose lists ignore them. Coordinate with [[Medical Hub]] for medically required diets.
 
+Do not store honey as a sweetener for infants: raw honey can carry botulism spores that adult immune systems handle but infants under one year cannot (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.32, practitioner; pediatric rule — confirm with [[Medical Hub]]).
+
 ## Caveats
 
 - Long-term bulk storage only works if someone can turn it into meals; whole wheat needs a grain mill and recipes.
@@ -68,6 +71,8 @@ Store for infants (ready-to-feed formula needs no water), older adults, allergie
 - library: Knowledge Libraries/Food/Food Storage (24)/The 7 Major Mistakes in Food Storage.pdf p.1–2 — practitioner list of common mistakes (no variety, no cooking skill, no basics like leavening).
 - library: Knowledge Libraries/Food/Food Storage (24)/One Year Emergency Food Supply For One Adult.pdf p.3–5 — appetite fatigue, package sizes, rotating short-life items.
 - library: Knowledge Libraries/Food/Food Storage (24)/LDS-Preparedness-Manual.pdf p.22–24 — one-year quantities per adult (see [[Food Source – LDS Preparedness Manual (2011)]]).
+- library: Survival Library (disorganized)/Books/Survival/Survival/Food and Water/Food and Water Storage/Food Storage Cooking School - FN503.PDF p.4, p.9 — USU Extension *Food Storage Cooking School* (FN 503): lesson plans for actually cooking stored wheat, rice, dry milk and beans ("Use It or Lose It").
+- library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.9, p.32 — Hagan FAQ: menu fatigue among elderly, children and infants; honey and infant botulism (see [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]).
 
 ## Current official guidance
 

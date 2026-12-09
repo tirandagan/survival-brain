@@ -61,6 +61,7 @@ source_urls:
 
 - FM 3-19.30 *Physical Security* (8 Jan 2001) — `library: Knowledge Libraries/Military Manuals/Military Skills Manuals (15)/Physical Security.pdf` p.15 (detect/delay strategy), p.127 (locks are delay devices), p.168–169 (crime prevention through environmental design), p.217 (neighborhood watch), p.221 (Operation ID). See [[Physical Security (FM 3-19.30)]].
 - *Strengthening Exterior Doors* — `library: Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Strengthening Exterior Doors.pdf` (2 pp).
+- *SAS Urban Survival Handbook* (Wiseman & Mann, 2018 ed.; EPUB, cited by section): "HOME SECURITY" (low hedges, door lighting, timers and motion lights), "DANGER POINTS" (ground floor first, lock sheds and chain ladders), "Moving in?" (meet the neighbors), "Marking property". See [[SAS Urban Survival Handbook (Wiseman & Mann, 2018 ed.)]].
 - *Home Security and SHTF Defense* (reThinkSurvival) — `library: Knowledge Libraries/Security and Defense/Home Defense (5)/Home Security and SHTF Defense.pdf` p.5–6 (use your deadbolts, keypad deadbolts).
 
 ## Current official guidance

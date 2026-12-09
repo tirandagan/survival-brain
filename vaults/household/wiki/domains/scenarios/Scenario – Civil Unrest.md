@@ -22,6 +22,8 @@ related:
   - "[[Security Hub]]"
   - "[[Communications Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – Bosnia Siege Survivor Accounts (SHTF School)]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
 source_urls:
   - "https://www.ready.gov/public-spaces"
   - "https://www.ready.gov/chemical"
@@ -74,7 +76,12 @@ The library's bug-out essay plans to "evade" checkpoints on foot. Evading offici
 ## Library sources
 
 - library: `Knowledge Libraries/00 Checklists/Document.docx` (docx, no pages) — threat ladder, urban bug-out reasoning.
-- Not yet extracted (page refs pending): library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Surviving In The City.pdf`.
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Surviving In The City.pdf` (End Times Report web article, undated) p.3–4 — in a long urban outage the water treatment plant goes offline without power, so water becomes the first crisis. The rest (armed defence, smoke bombs, buried caches; p.5–9) is alarmist and **not adopted**; see [[Security Hub]].
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.26 — riots, looting and violence: learn the local authorities' plan; lock doors and windows; designate a safe place at home away from windows, with an exit and supplies; keep the evacuation kit ready.
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/SHTF School Introduction.pdf` p.3 and library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/One Year in Hell.pdf` p.3 — in a year-long siege, street-level neighbour cooperation and practical skills mattered more than stockpiles. This is an unverified narrative; its weapons advice is not adopted. See [[Source – Bosnia Siege Survivor Accounts (SHTF School)]].
 
 ## Current official guidance
 

@@ -50,11 +50,20 @@ Most grid-tied rooftop systems shut down during a grid outage (anti-islanding) u
 - library: Knowledge Libraries/Electrical/Wire (3)/Wire Sizes and Maximum Length Determination.pdf p.1–2 (voltage-drop targets for charging circuits)
 - library: Knowledge Libraries/Electrical/Lightning (5)/Lightning Surge Protection.pdf p.1–2 (what lightning damages in PV systems, single-point ground)
 - library: Knowledge Libraries/Alternative Energy/Alternative Energy (8)/Low Voltage Living.pdf p.1–4 (12 V "low-voltage living" household design)
+- library: Knowledge Libraries/Homesteading & Farming/Off-grid living - how to plan and execute.pdf p.100 (batteries vs buy-back)
+- library: Knowledge Libraries/Alternative Energy/Solar (5)/Solar Photovoltaics For Irrigation Water Pumping.pdf p.5–8 (PV water pumping; pumps sized to avoid batteries)
+- library: Knowledge Libraries/Alternative Energy/Generators (12)/Hand Crank Generator.pdf p.1 (hand-crank generator)
 
 ## Current official guidance
 
 - U.S. Fire Administration – Lithium-ion battery safety (for lithium banks/power stations): https://usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/
 - No current official federal page on household off-grid PV was fetched in this pass — gap noted.
+
+## Second pass – off-grid books and water pumping
+
+- **Off-grid living guide:** most fully off-grid homes store solar power in a battery bank; grid-connected homes may use utility buy-back programs instead (library: Knowledge Libraries/Homesteading & Farming/Off-grid living - how to plan and execute.pdf p.100). Remember that most grid-tied systems without batteries shut down in an outage.
+- **Solar water pumping:** a Swiss appropriate-technology (SKAT) study of PV irrigation pumping in Asia shows direct-drive PV pumps running without batteries and storing water instead of electricity. The same idea suits a well or cistern backup (library: Knowledge Libraries/Alternative Energy/Solar (5)/Solar Photovoltaics For Irrigation Water Pumping.pdf p.5–8). See [[Water Hub]].
+- **Hand-crank charging:** a converted cordless drill can serve as a hand-crank DC generator charging single cells at about 1–3.5 A (library: Knowledge Libraries/Alternative Energy/Generators (12)/Hand Crank Generator.pdf p.1). It's a last-resort trickle source.
 
 ## Related
 

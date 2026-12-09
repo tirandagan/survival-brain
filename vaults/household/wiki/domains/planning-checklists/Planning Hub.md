@@ -41,6 +41,9 @@ related:
   - "[[Shelter Hub]]"
   - "[[Security Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
+  - "[[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]"
 source_urls:
   - "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
@@ -97,9 +100,14 @@ source_urls:
 | Urban bug-out essay | `Knowledge Libraries/00 Checklists/Document.docx` | threat ladder, destination planning, lean bag list ([[Source – Urban Bug-Out Bag Essay]]) |
 | Every-Day Carry checklist | `Knowledge Libraries/00 Checklists/Every-Day-Carry-Checklist-TruePrepper.pdf` | EDC tiers |
 | Last Minute Preparations | `Knowledge Libraries/00 Checklists/Last Minute Preparations.pdf` | item list only; tactics conflict with guidance ([[Source – Last Minute Preparations Pandemic Shopping List]]) |
-| Individual & Neighborhood All Hazard Preparedness Workbook | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf` | workbook format (not yet extracted) |
-| Family Preparedness Handbook | `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Preparedness Handbook.pdf` | household planning (not yet extracted) |
-| Extension Agent's Handbook for Emergency Preparation and Response | `Survival Library (disorganized)/Books/Survival/Survival/Extension Agent's Handbook for Emergency Preparation and Response.doc` | community/extension perspective (not yet extracted) |
+| Individual & Neighborhood All Hazard Preparedness Workbook | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf` | BC all-hazard workbook: roles, out-of-area contact ≥100 mi away, forms, practise every 6 months (page-cited in Plan Template and Drills) |
+| Family Preparedness Handbook | `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Preparedness Handbook.pdf` | 72-hour kit design and rotation every 90–180 days (page-cited in Inventory and Rotation) |
+| Extension Agent's Handbook for Emergency Preparation and Response | `Survival Library (disorganized)/Books/Survival/Survival/Extension Agent's Handbook for Emergency Preparation and Response.doc` | four-step family plan, meeting places, water 1 gal/person/day (extracted .doc, no page numbers) |
+| It's A Disaster (Liebsch, 2009 excerpt) | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` | plan checklist, kit lists, special-needs items ([[Source – It's A Disaster (Liebsch)]]) |
+| How to Prepare for Any Disaster (2001) | `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` | fill-in phone sheets, house plan worksheet; glass-container advice outdated ([[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]) |
+| Crisis Preparedness Handbook (Spigarelli, 2002) | `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` | long-term storage, rotation and inventory method ([[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]) |
+| Family Emergency Handbook (Manitoba EMO) | `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Emergency Handbook.pdf` | escape-plan template, seasonal review |
+| Urban Preparation Kit Part I: On-Body Kit (2004) | `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Urban Preparation Kit Part I On Body Kit.pdf` | concentric-ring kit design for EDC |
 
 ## Source notes
 
@@ -108,6 +116,12 @@ source_urls:
 - [[Source – Last Minute Preparations Pandemic Shopping List]]
 - [[Source – Urban Bug-Out Bag Essay]]
 - [[Source – Food Storage Inventory Sheets]]
+
+### Added in second pass
+
+- [[Source – It's A Disaster (Liebsch)]]
+- [[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]
+- [[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]
 
 ## Current official guidance
 

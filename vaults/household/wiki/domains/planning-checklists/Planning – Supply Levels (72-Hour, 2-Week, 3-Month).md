@@ -22,6 +22,9 @@ related:
   - "[[Food Hub]]"
   - "[[Medical Hub]]"
   - "[[Scenarios Hub]]"
+  - "[[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]"
+  - "[[Source – Pandemic Influenza Citizen's Guide (2007)]]"
+  - "[[Source – Bosnia Siege Survivor Accounts (SHTF School)]]"
 source_urls:
   - "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
@@ -30,6 +33,7 @@ source_urls:
   - "https://www.ready.gov/floods"
   - "https://www.ready.gov/power-outages"
   - "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+  - "https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf"
 ---
 # Planning – Supply Levels (72-Hour, 2-Week, 3-Month)
 
@@ -67,6 +71,7 @@ Other official durations to anchor on:
 
 ## Conflicts with legacy guidance
 
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Becoming_Self-Sufficient_for_Six_Months.pdf` p.9 gives "minimum hydration rations for one person for one month (15 gallons)" — about **½ gallon/day**, half of CDC's 1 gal/person/day. Verdict: outdated. Logged in `references/conflicts/sv-plan.md`.
 - FEMA *Are You Ready?* Appendix B (library p.1–5) lists kit items but **no quantities**. Use the current CDC figures in the table above: 1 gal/person/day for 3 days, 2 weeks if possible, and at least 2 weeks of prescriptions. Verdict: outdated.
 - The "Last Minute Preparations" list's convoy panic-buying conflicts with Ready.gov's "buy slowly". Verdict: outdated. Logged in `references/conflicts/sv-plan.md`.
 
@@ -78,8 +83,18 @@ Other official durations to anchor on:
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/FEMA Emergency Supplies Checklist.pdf` p.2 — one gallon per person per day for at least three days; at least a three-day food supply.
 - library: `Knowledge Libraries/00 Checklists/Food storage Shopping List.pdf` p.1–28 — food and non-food storage inventory sheets (amount on hand / needed / to buy).
 
+## Second-pass library evidence
+
+- **2-week water matches across sources:** library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` p.20 (water for two weeks, 14 gal/person, plus a purifier) and library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/LDS Preparedness Manual.pdf` p.23 (14 gallons of drinking water per adult for 2 weeks) both match CDC's 1 gal/person/day × 14 days.
+- **Home supply beyond the go-bag:** library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Hurricane & Severe Weather/Hurricane.pdf` p.4 (NDEC hurricane chapter) — keep "a week's supply of food and water" at home in addition to the three-day evacuation kit.
+- **Supporting the 3-month tier (practitioner):** library: `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf` p.29, p.58 — "Store 1–3 months of non-perishable food for every family member" for a pandemic. library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` p.12, p.20 argues for a one-year food plan. library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/SHTF School Introduction.pdf` p.6 — a war survivor now keeps six months of food, hygiene and energy supplies. See [[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]] and [[Source – Pandemic Influenza Citizen's Guide (2007)]].
+- **Hygiene is part of the tier:** library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/One Year in Hell.pdf` p.5 — in a year-long siege, hygiene supplies were "perhaps more important than food". See [[Source – Bosnia Siege Survivor Accounts (SHTF School)]].
+- **Medical diets:** library: `Knowledge Libraries/Health & Medicine/Disease Management/Diabetes Disaster Guidelines.pdf` p.2 — people with diabetes should keep supplies for **2 weeks** and check them every 2–3 months.
+- CDC's household pandemic guide (2017) asks for extra supplies of soap, ≥60% alcohol sanitizer, tissues and disposable facemasks.
+
 ## Current official guidance
 
+- https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf
 - https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html
 - https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html
 - https://www.epa.gov/indoor-air-quality-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire

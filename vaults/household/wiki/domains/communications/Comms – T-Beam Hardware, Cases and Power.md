@@ -56,6 +56,7 @@ source_urls:
 - library: LoRa Communication Project/T-Beam Technical Data/LilyGo_TBeam_V1.1.pdf p.1–6 (T-Beam V1.1 schematic, April 2020)
 - library: LoRa Communication Project/Case/T-Beam case/127253-t-beam-case-for-meshtastic-v5-7a5fa47c-fd6b-4df0-a688-d8fec0734bef.pdf; LoRa Communication Project/Case/Meshenger/Meshenger%20Assembly%20Guide%201.4.pdf (case guides: T-Beam v5 p.1–15; Meshenger p.1–7)
 - library: `LoRa Communication Project/Case/` (STL files — catalog only)
+- library: LoRa Communication Project/Case/Meshenger/389311-meshenger-standalone-communicator-device-for-meshtastic-237d659c-72fe-4758-b386-b801998d02d9.pdf p.1–9 (Meshenger project listing — parts and build notes)
 
 ## Current official guidance
 

@@ -20,9 +20,12 @@ related:
   - "[[Medical Hub]]"
   - "[[Food Hub]]"
   - "[[Water Hub]]"
+  - "[[Source – Pandemic Influenza Citizen's Guide (2007)]]"
 source_urls:
   - "https://www.ready.gov/pandemic"
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
+  - "https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf"
+  - "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm"
 ---
 # Scenario – Pandemic
 
@@ -69,8 +72,24 @@ The library's "Last Minute Preparations" list advises convoy panic-buying and pu
 - library: `Knowledge Libraries/00 Checklists/Last Minute Preparations.pdf` p.1 — pandemic shopping list (item list useful; tactics conflict).
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.2 — N-95 masks, nitrile gloves in bug-out list.
 
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf` — 2007 citizen's guide (see [[Source – Pandemic Influenza Citizen's Guide (2007)]]):
+  - p.12, p.14 — expect waves of 6–8 weeks over 12–24 months, with absenteeism up to 50%.
+  - p.29, p.58 — 1–3 months of food (practitioner).
+  - p.35 — routine services may be disrupted.
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Social Distancing Support Guidelines For Pandemic Readiness.pdf` p.7 (Colorado social-distancing guidelines, 2008) — use 2-1-1 for health and human services information.
+- **Current CDC household guidance:** CDC's *Get Your Household Ready for Pandemic Flu* (2017):
+  - choose a room, and if possible a bathroom, to separate sick household members;
+  - keep extra soap, ≥60% alcohol sanitizer, tissues and facemasks;
+  - plan childcare for school dismissals;
+  - learn your employer's sick-leave and telework policies.
+- **CDC community mitigation (2017):** exposed household members of a sick person "should stay home for up to 3 days"; anyone who becomes ill stays home until recovered.
+
 ## Current official guidance
 
+- https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf
+- https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm
 - https://www.ready.gov/pandemic
 - https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html
 

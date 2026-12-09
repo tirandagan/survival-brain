@@ -78,6 +78,9 @@ source_urls:
 | NCDOT *Poisonous Snakes, Insects & Plants* | `library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Poisonous Snakes, Insects & Plants (North Carolina).pdf` | Regional ID guide for Eastern pit vipers, insects and plants. Some snakebite advice is outdated. |
 | *Extreme Cold Prevention Guide* | `library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Cold Weather (7)/Extreme Cold Prevention Guide.pdf` | Frostbite and hypothermia, consistent with NWS |
 | Firecraft folder (15 stove and fire plans) | `library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Firecraft (15)/` | Rocket, bucket and sawdust stoves; bow drill; tinder fungus |
+| *SAS Tracking Handbook* (Davies, 2014) | `library: Survival Library (disorganized)/Books/⁄pdf⁄Books⁄War &amp; military⁄/Barry Davies - Sas tracking handbook-W W Norton (2014).pdf` | Visual tracking vocabulary, animal tracking. See [[SAS Tracking Handbook (Davies, 2014)]]. |
+| *The Backpacker's Handbook* (Townsend, 3rd ed. 2005) | `library: Survival Library (disorganized)/Books/Survival/Bushcraft/Townsend, Chris - The Backpacker's Handbook (3rd Edition).pdf` | Modern trip craft, campsites, navigation. See [[The Backpacker's Handbook (Townsend, 2005)]]. |
+| *Camping and Woodcraft* (Kephart, 1910) | `library: Survival Library (disorganized)/Books/Survival/Bushcraft/Kephart, Horace - Camping & Woodcraft (1910).pdf` | Classic woodcraft. **Medical content is dangerous/outdated.** See [[Camping and Woodcraft (Kephart, 1910)]]. |
 
 **Scanned / not usable**: the full-length FM 21-76 PDF (`Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM-21-76-US-Army-Survival-Manual.pdf`), *Woodsman Ship*, *Bushcraft Scouting Woodlore Notes*. Use FM 3-05.70, which superseded FM 21-76.
 

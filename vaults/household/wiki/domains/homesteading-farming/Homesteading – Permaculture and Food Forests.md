@@ -59,7 +59,10 @@ Forest farming cultivates high-value crops under a managed tree canopy; on a sma
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Permaculture (3)/Agro Forestry.pdf — agroforestry overview (2002).
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Permaculture (3)/Welcome to Permaculture.pdf — introduction.
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Tree Crops (12)/ — pruning and fruit-tree guides from NC State and UC.
-- Disorganized library (not yet extracted): Mollison, *Permaculture: A Designers' Manual*; Holzer, *Sepp Holzer's Permaculture*; Crawford, *Creating a Forest Garden*.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Sepp-Holzer's-Permaculture-A-Practical-Guide-to-Small-Scale.pdf p.6–7, p.12 — *Sepp Holzer's Permaculture* (Holzer's Krameterhof mountain farm): terraces, raised beds, ponds and waterways, green manures.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Tree crops⁄/Creating a Forest Garden - Crawford, Martin.epub (EPUB, no page numbers) — Martin Crawford, *Creating a Forest Garden*: designing canopy, shrub and ground-cover layers; self-fertility from nitrogen-fixing plants and efficient nutrient cycling.
+- Mollison's *Permaculture: A Designers' Manual* is a scanned PDF with no extractable text (gap).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄permaculture⁄/INTRODUCTION TO PERMACULTURE.pdf p.7, p.19, p.63 — Bill Mollison, *Introduction to Permaculture* (Permaculture Design Course pamphlets, Yankee Permaculture): multiplying connections between elements (greenhouse + chicken coop example), swales, zone 1 design.
 
 ## Current official guidance
 

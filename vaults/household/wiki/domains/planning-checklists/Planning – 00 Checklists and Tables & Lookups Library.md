@@ -45,10 +45,10 @@ source_urls:
 
 | File | Library path | Status | Use |
 |---|---|---|---|
-| FM 1-02.2 Military Symbols (May 2022) | library: `Knowledge Libraries/Tables & Lookups/fm1-02-2 Military Symbols May 2022.pdf` | not yet extracted | map-symbol reference → [[Navigation Hub]] |
-| Military Phonetic Alphabet (printable) | library: `Knowledge Libraries/Tables & Lookups/Printable-PDF-of-the-Military-Phonetic-Alphabet.pdf` | not yet extracted | spelling names/addresses over radio → [[Communications Hub]] |
+| FM 1-02.2 Military Symbols (May 2022) | library: `Knowledge Libraries/Tables & Lookups/fm1-02-2 Military Symbols May 2022.pdf` | extracted (313 pp); not reviewed here | map-symbol reference → [[Navigation Hub]] |
+| Military Phonetic Alphabet (printable) | library: `Knowledge Libraries/Tables & Lookups/Printable-PDF-of-the-Military-Phonetic-Alphabet.pdf` | scanned image, no text | spelling names/addresses over radio → [[Communications Hub]] |
 
-## Other planning books elsewhere in the library (not yet extracted)
+## Other planning books elsewhere in the library (extracted; page-cited in the guides where used)
 
 - library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Disaster Supply Kit.pdf`, library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Short Term Emergency Preparedness Kits.pdf`, library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf`
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/FEMA Emergency Supplies Checklist.pdf`, library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/FEMA Family Supply List.pdf`, library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Preparedness Handbook.pdf`, library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Emergency Plan.pdf`

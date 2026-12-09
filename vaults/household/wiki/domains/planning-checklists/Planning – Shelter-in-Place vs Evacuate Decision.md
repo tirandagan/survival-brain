@@ -21,6 +21,7 @@ related:
   - "[[Scenarios Hub]]"
   - "[[Shelter Hub]]"
   - "[[NBC-EMP Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.ready.gov/radiation"
   - "https://www.cdc.gov/radiation-emergencies/response/get-inside.html"
@@ -65,11 +66,21 @@ source_urls:
 - **Shelter kit:** duct tape, scissors, plastic sheeting (CDC kit; Ready.gov chemical), radio, water/food for several days, sanitation, N95s, portable air cleaner.
 - **Evacuation kit:** [[Planning – Bug-Out Bag]] per person, half-full fuel tank, routes, destinations, pet plan.
 
+## Conflicts with legacy guidance
+
+- Routine room sealing: library: `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` p.8–9 says to seal windows and doors, and library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA__Preparing_Makes_Sense, Get Ready Now__Brochure (2011).pdf` p.2 (FEMA, 2011) says "sealing the room can be a matter of survival". Current Ready.gov: close up and set ventilation to recirculate, but **seal gaps only if local officials advise**. Verdict: outdated. Logged in `references/conflicts/sv-plan.md`.
+
 ## Library sources
 
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.3 — plastic sheeting, duct tape and scissors in the FEMA tools list.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.5 — nuclear kit references a separate "Shelter in Place Kit".
-- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/In Home Shelter Manual.pdf` (27 pp, extracted; not yet reviewed for page refs).
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/In Home Shelter Manual.pdf` (Florida *In-Home Hurricane Sheltering* retrofit manual) p.3 — hurricane categories by wind speed; p.10 — start from "a suitable windowless interior room, preferably a closet, bathroom or utility room". Construction details (p.7–26) belong to [[Shelter Hub]].
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` (NDEC *Chemical Emergency* chapter) p.8 — at the scene, stay "upstream, uphill, and upwind"; p.9 — after a shelter-in-place announcement, fill bathtubs or large containers and close the water intake valve; p.10 — if told to evacuate, take the kit and follow the authorities' routes.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.34 — outdoors in a hazmat release, get upstream, uphill or upwind and at least ½ mile away.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/General Disaster Handbook.pdf` p.9 (University of Wisconsin-Extension *Disaster Handbook*) — "If advised to evacuate, do so immediately"; evacuating before floodwater deepens is simpler and safer.
 
 ## Current official guidance
 

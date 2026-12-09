@@ -7,7 +7,6 @@ created: "2026-12-09"
 updated: "2026-12-09"
 tags:
   - navigation
-  - library
 confidence: "practitioner"
 related:
   - "[[Navigation Hub]]"

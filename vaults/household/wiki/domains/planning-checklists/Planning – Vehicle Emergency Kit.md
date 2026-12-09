@@ -65,7 +65,9 @@ Sack of sand/cat litter, shovel, ice scraper, warm clothes per occupant, blanket
 ## Library sources
 
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.1–5 — "Vehicle" column for each FEMA supply category.
-- Not yet extracted: library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Montana Winter Survival Manual.pdf`.
+- library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Montana Winter Survival Manual.pdf` p.19 (car winter kit), p.21 ("STAY IN THE CAR!"), p.22 (keep the exhaust clear of snow) — see [[Source – Montana Take-Along Winter Survival Handbook]].
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Individual & Neighborhood All Hazard Preparedness Workbook.pdf` p.26 — vehicle kit for at least 72 hours with an out-of-area contact card; keep the tank at least half full, especially in winter.
+- library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Emergency Handbook.pdf` p.12 — stranded in winter: keep moving arms and legs, and don't let all occupants sleep at the same time.
 
 ## Current official guidance
 

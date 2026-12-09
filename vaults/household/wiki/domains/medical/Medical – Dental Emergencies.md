@@ -61,6 +61,12 @@ Brush with fluoride toothpaste and floss daily using safe water ([[Medical – S
 - Other copies: `Survival Library (disorganized)/Books/Survival/Bush Medicine/Dickson, Murray - Where There is No Dentist (2010).pdf` (newer edition, not yet extracted).
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.5, p.33 (PDF pages)` — "Austere dental care" chapter (p.131 in the book's own numbering) and dental kit list (2005, practitioner).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Dental⁄/Douglas_W._Stephens_-_Dental_Emergencies.txt` — Dentist-written narrative on wilderness dental emergencies (undated, practitioner).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Dental⁄/Dental Service Support in a Theater of Operations - FM 4-02-19.pdf` — Army dental support doctrine — organisational, little household value.
+
 ## Current official guidance
 
 - ADA MouthHealthy, Dental Emergencies: https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies

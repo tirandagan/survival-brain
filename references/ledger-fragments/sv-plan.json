@@ -166,7 +166,8 @@
       "Scenario – Earthquake",
       "Planning – Drills and Exercises",
       "Planning – Documents, Cash and Insurance",
-      "Source – BC Earthquake Preparedness Before, During and After"
+      "Source – BC Earthquake Preparedness Before, During and After",
+      "Source – Top Ten Myths of Emergency and Disaster Preparedness"
     ]
   },
   {
@@ -190,7 +191,8 @@
     "notes": [
       "Scenario – Pandemic",
       "Source – Last Minute Preparations Pandemic Shopping List",
-      "Planning – Household Emergency Plan Template"
+      "Planning – Household Emergency Plan Template",
+      "Source – Pandemic Influenza Citizen's Guide (2007)"
     ]
   },
   {
@@ -239,7 +241,8 @@
     ],
     "notes": [
       "Scenario – Chemical Spill and Hazmat",
-      "Planning – Shelter-in-Place vs Evacuate Decision"
+      "Planning – Shelter-in-Place vs Evacuate Decision",
+      "Source – It's A Disaster (Liebsch)"
     ]
   },
   {
@@ -412,7 +415,11 @@
     "notes": [
       "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
       "Planning – Inventory and Shelf-Life Rotation",
-      "Planning – Home Disaster Supplies Checklist"
+      "Planning – Home Disaster Supplies Checklist",
+      "Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)",
+      "Source – Crisis Preparedness Handbook (Spigarelli, 2002)",
+      "Source – Bosnia Siege Survivor Accounts (SHTF School)",
+      "Source – Top Ten Myths of Emergency and Disaster Preparedness"
     ]
   },
   {
@@ -811,6 +818,68 @@
       "Scenario – Wildfire and Smoke",
       "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
       "Source – Wildfire (National Disaster Education Coalition)"
+    ]
+  },
+  {
+    "title": "Information Regarding Insulin Storage and Switching Between Products in an Emergency",
+    "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+    "publisher": "US FDA",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists"
+    ],
+    "claims": [
+      "Insulin in manufacturer vials/cartridges may be unrefrigerated at 59–86°F for up to 28 days",
+      "Keep insulin as cool as possible; do not freeze; do not use frozen insulin"
+    ],
+    "notes": [
+      "Planning – Kids, Older Adults and Access and Functional Needs"
+    ]
+  },
+  {
+    "title": "Get Your Household Ready for Pandemic Flu (April 2017)",
+    "url": "https://stacks.cdc.gov/view/cdc/46470/cdc_46470_DS1.pdf",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios",
+      "planning-checklists"
+    ],
+    "claims": [
+      "Choose a room and if possible a bathroom to separate sick household members",
+      "Keep extra soap, ≥60% alcohol sanitizer, tissues, disposable facemasks",
+      "Plan alternative child care for school dismissals; learn employer sick-leave and telework policies"
+    ],
+    "notes": [
+      "Scenario – Pandemic",
+      "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+      "Source – Pandemic Influenza Citizen's Guide (2007)"
+    ]
+  },
+  {
+    "title": "Community Mitigation Guidelines to Prevent Pandemic Influenza — United States, 2017 (MMWR)",
+    "url": "https://www.cdc.gov/mmwr/volumes/66/rr/rr6601a1.htm",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Exposed household members of an ill person should stay home for up to 3 days",
+      "Voluntary home isolation of ill persons; school dismissals and social distancing as community measures"
+    ],
+    "notes": [
+      "Scenario – Pandemic",
+      "Source – Pandemic Influenza Citizen's Guide (2007)"
     ]
   }
 ]

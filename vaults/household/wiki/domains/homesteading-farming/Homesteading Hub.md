@@ -26,6 +26,8 @@ related:
   - "[[Water Hub]]"
   - "[[Medical Hub]]"
   - "[[Food – Root Cellars and Cold Storage]]"
+  - "[[Homesteading Source – SARE Building Soils for Better Crops]]"
+  - "[[Homesteading Source – MAAREC Beekeeping Basics]]"
 source_urls:
   - "https://extension.msstate.edu/agriculture/soils/soil-testing/how-collect-soil-sample"
   - "https://www.epa.gov/recycle/composting-home"
@@ -71,8 +73,14 @@ source_urls:
 | Agrodok 20: Backyard Rabbit Farming in the Tropics | `Knowledge Libraries/Food/Food Production - Animals (56)/Rabbits (11)/Backyard Rabbit Farming In The Tropics.pdf` | Rabbit housing, feeding, breeding |
 | Permaculture: A Beginner's Guide (Burnett) | `Knowledge Libraries/Food/Food Production - Gardening (103)/Permaculture (3)/Permaculture - A Beginner's Guide.pdf` | Ethics, zones, design basics |
 | Soil folder (8 titles) | `Knowledge Libraries/Food/Food Production - Gardening (103)/Soil (8)/` | Soil tests, compost, organic matter |
+| Building Soils for Better Crops (SARE, 2nd ed.) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf` | Science-based soil management (see [[Homesteading Source – SARE Building Soils for Better Crops]]) |
+| Beekeeping Basics (MAAREC/Penn State) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf` | Complete beginner beekeeping incl. mite control (see [[Homesteading Source – MAAREC Beekeeping Basics]]) |
+| How to Grow More Vegetables (Jeavons, 6th ed. 2002) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Vegetable gardening⁄/How to Grow More Vegetables 6th ed 2002.pdf` | Biointensive small-space methods |
+| All New Square Foot Gardening (Bartholomew) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄square foot gardening⁄/All New Square Foot Gardening.pdf` | Raised-box intensive gardening |
+| The Homesteader's Handbook to Raising Small Livestock (Belanger) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄livestock general⁄/The-Homesteaders-Handbook-To-Raising-Small-Livestock.pdf` | Poultry, rabbits, goats, pigs |
+| Raising Goats For Dummies (2010) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄raising goats⁄/Raising Goats For Dummies.pdf` | Goat housing, fencing, health |
 
-Catalog domain `homesteading-farming` (~752 files) also includes beekeeping (45 titles), Foxfire 1–6, soap and candles, wood heat, blacksmithing, and a large disorganized collection (Seed to Seed, Mollison's Designers' Manual, Square Foot Gardening, The Resilient Gardener) not yet extracted when these notes were written. Wood heat and hot water belong with energy notes; soap, candles and crafts are outside this subject's guides.
+Catalog domain `homesteading-farming` (~752 files) also includes beekeeping (45 titles), Foxfire 1–6, soap and candles, wood heat, blacksmithing, and a large disorganized collection (second pass: Square Foot Gardening, Jeavons, SARE and MAAREC now cited; *Seed to Seed*, *The Resilient Gardener* and *Teaming with Microbes* are scanned PDFs with no extractable text). Wood heat and hot water belong with energy notes; soap, candles and crafts are outside this subject's guides.
 
 ## All notes in this folder
 
@@ -80,7 +88,7 @@ Guides: [[Homesteading – Planning a Survival Garden]] · [[Homesteading – So
 
 Checklist: [[Homesteading – Seasonal Garden and Livestock Checklist]]
 
-Source notes: [[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]] · [[Homesteading Source – The Backyard Homestead (Storey)]] · [[Homesteading Source – Saving Your Own Vegetable Seeds (AVRDC)]] · [[Homesteading Source – Agrodok 4 Small-Scale Chicken Production]] · [[Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)]]
+Source notes: [[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]] · [[Homesteading Source – The Backyard Homestead (Storey)]] · [[Homesteading Source – Saving Your Own Vegetable Seeds (AVRDC)]] · [[Homesteading Source – Agrodok 4 Small-Scale Chicken Production]] · [[Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)]] · [[Homesteading Source – SARE Building Soils for Better Crops]] · [[Homesteading Source – MAAREC Beekeeping Basics]]
 
 ## Current official guidance
 

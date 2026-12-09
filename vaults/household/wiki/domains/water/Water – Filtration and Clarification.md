@@ -18,6 +18,7 @@ related:
   - "[[Water – Storage and Treatment Checklist]]"
   - "[[Water Source – Hesperian Water for Life (2005)]]"
   - "[[Homesteading Hub]]"
+  - "[[Water Source – When Technology Fails (Stein, 2000)]]"
 source_urls:
   - "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
   - "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf"
@@ -62,6 +63,8 @@ Treat filter output as "clearer, mostly safe": disinfect when in doubt, especial
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Water for Life - Community Water Security.pdf p.25, p.39 — Hesperian: never drink directly from a water hole; settle, cloth/charcoal filter, then disinfect (see [[Water Source – Hesperian Water for Life (2005)]]).
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Bio Sand Filter Construction Guidelines.pdf p.2–4; Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Bucket Filter Construction Instructions.pdf p.1–4.
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Portable Water Purification Ceramic-Carbon Filter.pdf p.1 — product sheet ("found on eBay") — marketing claims, not verified.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.87–89 — Stein (2000): most backcountry filters remove protozoan cysts; "purifier" iodine-resin filters need warm water and contact time; pretreat chemically if viruses are a concern; gravity units and cartridge lifetimes (see [[Water Source – When Technology Fails (Stein, 2000)]]).
+- library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf p.66 — Army Lyster-bag inspection (clean interior, no holes, fitted cover).
 
 ## Current official guidance
 

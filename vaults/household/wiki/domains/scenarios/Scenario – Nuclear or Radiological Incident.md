@@ -78,7 +78,7 @@ Radio + batteries, water, sealed food, medicines, spare clothes, trash bags, fla
 
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.5 — nuclear survival kit checklist (detection, decontamination, shelter-in-place kit).
 - library: `Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf` p.18, p.52–54 ("Get Inside, Stay Inside, Stay Tuned" for at least 12–24 h), p.48 (remove the outer clothing layer), p.63 (fallout takes 10+ minutes) — see [[Source – FEMA Planning Guidance for Response to a Nuclear Detonation (2022)]].
-- Not yet extracted (page refs pending): library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf`, library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/What to Do if Nuclear War is Imminent.pdf`, library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/FEMA Protection In The Nuclear Age.pdf`.
+- Extracted; content left to the NBC-EMP worker (see [[NBC-EMP Hub]]): library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf`, library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/What to Do if Nuclear War is Imminent.pdf`, library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/FEMA Protection In The Nuclear Age.pdf`.
 
 ## Current official guidance
 

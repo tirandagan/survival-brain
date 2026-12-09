@@ -19,6 +19,8 @@ related:
   - "[[Source – Urban Bug-Out Bag Essay]]"
   - "[[Planning – Inventory and Shelf-Life Rotation]]"
   - "[[Security Hub]]"
+  - "[[Source – How to Prepare for Any Disaster (Emergency Preparedness Center, 2001)]]"
+  - "[[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]"
 source_urls:
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
   - "https://www.ready.gov/pandemic"
@@ -67,6 +69,12 @@ source_urls:
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.5 (printed p.199) — "Documents and Keys" checklist: keep "in a watertight container".
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.2–3 — document items in bug-out bag and survival kit lists.
 - library: `Knowledge Libraries/00 Checklists/Document.docx` (no pagination; docx) — cash $100–$300 small bills, spare keys incl. destination keys.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.43 — "$100 cash in small bills", credit cards, checkbook; documents in a fireproof place. p.18–19 — documents to put in order, and a wallet ID per person (medical problems, prescriptions with dosage, eyeglass prescription).
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` p.19 — longer-term financial readiness: get out of consumer debt and hold cash/savings covering roughly six months of expenses (practitioner).
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Urban Preparation Kit Part I On Body Kit.pdf` p.12, p.17 — keep a reasonable amount of cash plus coins in daily carry.
 
 ## Current official guidance
 

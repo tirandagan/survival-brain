@@ -18,12 +18,16 @@ related:
   - "[[Shelter Hub]]"
   - "[[Medical Hub]]"
   - "[[NBC-EMP Hub]]"
+  - "[[Source – A Guide to Residential Wood Heating (NRCan, 2002)]]"
+  - "[[Source – Home Heating in an Emergency]]"
 source_urls:
   - "https://stacks.cdc.gov/view/cdc/47902/cdc_47902_DS1.pdf"
   - "https://www.cdc.gov/carbon-monoxide/about/index.html"
   - "https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters"
   - "https://www.ready.gov/carbon-monoxide-poisoning"
   - "https://www.ready.gov/power-outages"
+  - "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality"
+  - "https://www.epa.gov/burnwise/best-wood-burning-practices"
 ---
 
 # Energy – Heating Without Grid Power
@@ -52,6 +56,9 @@ source_urls:
 - library: Knowledge Libraries/Alternative Energy/Generators (12)/Choosing a Backup Generator.pdf p.1 (woodstove plus generator during a week-long ice-storm outage)
 - library: Knowledge Libraries/Alternative Energy/Alternative Energy (8)/How Emergency Power Systems Work.pdf p.1, p.4 (winter outage risks; gas logs as backup heat)
 - library: Knowledge Libraries/Alternative Energy/Generators (12)/The Case For A Generator based Electrical System.pdf p.1 (kerosene-lamp hazards)
+- library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf p.1, p.4 (emergency heating plan — see conflicts on lighting)
+- library: Knowledge Libraries/Homesteading & Farming/Wood Heat (8)/Residential Wood Heating.pdf p.34–40 (wood-stove installation, detectors, smoke spillage)
+- library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.106 (chimney cleaning)
 
 ## Current official guidance
 
@@ -60,6 +67,31 @@ source_urls:
 - CPSC – Keep Warm and Safe This Winter (generators, furnaces, space heaters, 2026): https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters
 - Ready.gov – Carbon Monoxide Poisoning: https://www.ready.gov/carbon-monoxide-poisoning
 - Ready.gov – Power Outages: https://www.ready.gov/power-outages
+
+## Second pass – more library guidance on emergency and wood heat
+
+- **Plan your emergency heat now:**
+  - List every heating device and fuel you have, and ask whether they can heat **at least one room** for several days.
+  - Have a secondary source.
+  - If your system can't be adapted, buy or adapt one in advance (library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf p.1).
+  - That guide's device list includes charcoal grills and gas ovens; current CDC/EPA guidance bans both for indoor heating.
+- **Wood stove safety (Natural Resources Canada, 2002):**
+  - Have the installation inspected by a certified installer or sweep (WETT in Canada).
+  - Put smoke detectors at the room's exits and consider a **CO detector**.
+  - Keep an ABC fire extinguisher nearby (library: Knowledge Libraries/Homesteading & Farming/Wood Heat (8)/Residential Wood Heating.pdf p.34).
+  - A smouldering, air-starved fire loses draft and spills smoke and CO into the room (p.40).
+  - Chimney design and creosote control are covered in p.35–39.
+- **Clean the chimney every season.** Proper ventilation is key to preventing CO poisoning (library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.106).
+- **Fuel quality (EPA Burn Wise):**
+  - Burn only dry, split wood seasoned at least six months, below 20% moisture.
+  - Store wood outdoors, off the ground, with only the top covered.
+  - **Never start a fire with gasoline, kerosene or charcoal starter.**
+- **Unvented kerosene and gas space heaters** and gas ranges are listed by EPA as indoor CO sources. EPA advises choosing vented heaters and using the proper fuel in kerosene heaters.
+
+## Second pass – official sources added
+
+- EPA – Carbon Monoxide's Impact on Indoor Air Quality (unvented heaters, gas ranges as CO sources): https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality
+- EPA – Burn Wise best wood-burning practices: https://www.epa.gov/burnwise/best-wood-burning-practices
 
 ## Related
 

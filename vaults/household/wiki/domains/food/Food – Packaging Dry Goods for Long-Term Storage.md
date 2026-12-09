@@ -18,6 +18,7 @@ related:
   - "[[Food – Pantry Stocking and Rotation Checklist]]"
   - "[[Food Source – USU Food Storage in the Home (1995)]]"
   - "[[Homesteading Hub]]"
+  - "[[Food Source – Hagan Prudent Food Storage FAQ (1998)]]"
 source_urls:
   - "https://extension.usu.edu/preserve-the-harvest/food-storage-packaging"
   - "https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home"
@@ -58,11 +59,20 @@ Grains (barley, corn, oats, rice, rye, sorghum, wheat) should be at 12% moisture
 - Do not use non-food-grade containers (trash bags, paint buckets).
 - Do not store directly on concrete or near fuels/solvents (odors permeate plastic).
 
+## Dry ice, nitrogen and absorber cautions (second pass)
+
+- **Dry ice (CO2) purging:** handle with gloves and pack in a well-ventilated area — escaping CO2 can build to a level that asphyxiates; very cold dry ice condenses moisture from humid air inside the container, so pack on a dry day (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.66). Do not seal a container tightly until the dry ice has fully sublimated, or it can bulge or burst (practitioner).
+- **Oxygen absorbers in plastic pails:** absorbers in unlined pails can drop the internal pressure enough to buckle the walls and break the seal — another reason to use a Mylar liner (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.73).
+- **Absorbers and CO2 do not mix:** Hagan reports that absorber makers (Multisorb, Mitsubishi) advise against using their absorbers in a high-CO2 environment — use either dry ice or absorbers, not both (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.74).
+- Work fast with absorbers; keep unused packets sealed; handle by the edges (same, p.74).
+- Desiccants (silica gel, clay) are for drying air or very dry products; clay desiccant starts releasing moisture at about 120°F (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.79–81). See [[Food Source – Hagan Prudent Food Storage FAQ (1998)]].
+
 ## Library sources
 
 - library: Knowledge Libraries/Food/Food Storage (24)/Mylar Bag Sealing Methods.pdf p.1–2 — iron-sealing method, freezing grain first.
 - library: Knowledge Libraries/Food/Food Storage (24)/Storage of Wheat.pdf p.6 — moisture limits for grains and pulses (USU-era wheat bulletin).
 - library: Knowledge Libraries/Food/Food Storage (24)/Storage in the Home.pdf p.6 — non-food packaging (e.g., garbage bags) as a contamination risk.
+- library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.66, p.73–74, p.79–81 — Hagan, *Prudent Food Storage FAQ* v3.0 (1998): dry ice, nitrogen, oxygen absorbers, desiccants (see [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]).
 
 ## Current official guidance
 

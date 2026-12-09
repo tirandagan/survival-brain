@@ -79,6 +79,12 @@ Hours to days in wet, near-freezing conditions damages nerves and muscles; preve
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Medical Emergencies.pdf p.16–17 (PDF pages)` — survival-manual hypothermia (temperature stages), frostbite buddy checks, trench foot, cold-weather dehydration (practitioner; rewarming section partly outdated).
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.150 (PDF page)` — recommends a low-reading hypothermia thermometer in group medical kits (practitioner).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Environmental Injuries - MD0548.pdf` — Army subcourse on heat and cold injuries (cold-injury chapters not mined in detail).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Medical Reference⁄/000057.htm` — Offline MedlinePlus frostbite article (updated 10/08/99): rewarm in 102–106°F water, do not rub, no direct heat — essentially the same as today's page (current range 104–108°F).
+
 ## Current official guidance
 
 - CDC, Preventing Hypothermia (reviewed Aug 25, 2026): https://www.cdc.gov/winter-weather/prevention/index.html

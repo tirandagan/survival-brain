@@ -47,6 +47,7 @@ Headache, dizziness, nausea, drowsiness and confusion, often in several people a
 
 - *Home Heating in an Emergency* — `library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf` p.1 (planning; lists alternative fuels), p.3 (choose and isolate a warm zone).
 - *Self-Help Advice: Winter Power Failures* (Public Safety and Emergency Preparedness Canada, c.2007) — `library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Winter Power Failure.pdf` p.4, 6, 8.
+- Lundin, *When All Hell Breaks Loose* (2007) — `library: Survival Library (disorganized)/Books/Survival/Bushcraft/Lundin, Cody - When All Hell Breaks Loose (2007).pdf`. p.104: retreat to the smallest, warmest room, hang blankets in doorways, and keep ventilation if any heater is used. p.108: vented heaters only; "Never use fuel-burning appliances (kerosene, coal, or propane) without proper ventilation"; oxygen-depletion sensors are not CO alarms. p.116: keeping cool in summer outages. See [[When All Hell Breaks Loose (Lundin, 2007)]].
 - *Montana Winter Survival Manual* — `library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Montana Winter Survival Manual.pdf`.
 
 ## Current official guidance

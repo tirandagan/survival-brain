@@ -18,6 +18,7 @@ related:
   - "[[Medical Hub]]"
   - "[[Food Hub]]"
   - "[[Water Hub]]"
+  - "[[Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022)]]"
 source_urls:
   - "https://remm.hhs.gov/nuclearexplosion.htm"
   - "https://www.epa.gov/radiation/protective-action-guides-pags"
@@ -49,12 +50,20 @@ Civil-defense era books describe dosimeters and survey meters (library: Knowledg
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Radiological Defense Officers Course Manual.pdf p.27–28 (7:10 rule table), p.34–54 (protection factors)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/FEMA Protection In The Nuclear Age.pdf p.5–9 (fallout, decay, radiation sickness)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Nuclear War Survival Skills.pdf ch.1 p.28–36, ch.10 p.151–159, App. C p.350–407
+- library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.43, p.48, p.174 (zones, beta burns)
 
 ## Current official guidance
 
 - HHS REMM – Nuclear detonation (time/distance/shielding, decay, contamination): https://remm.hhs.gov/nuclearexplosion.htm
 - EPA – Protective Action Guides (when officials order sheltering/evacuation): https://www.epa.gov/radiation/protective-action-guides-pags
 - Ready.gov – Radiation Emergencies: https://www.ready.gov/radiation
+
+## Second pass – current zone terminology (FEMA 2022)
+
+- **Dangerous Radiation Zone (DRZ):** where outdoor dose rates are **10 R/h or more**, with potential for acute radiation injury. It may stretch tens of miles downwind and **starts shrinking within a few hours** as fallout decays. It was formerly called the "Dangerous Fallout Zone" (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.43).
+- **Hot Zone:** 0.1 to 10 R/h, outside the DRZ, where exposure controls still apply. It grows while fallout lands and then shrinks over hours to a few days (p.174).
+- **Skin contamination:** fallout particles left on skin can cause localized **beta burns**, so brush or wash them off promptly (p.48) — see [[NBC – Radiological Self-Decontamination]].
+- The library also holds a second copy (a different edition) of Kearny's *Nuclear War Survival Skills* (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Nuclear-War-Survival-Skills-Cresson-Kearny.pdf); page citations in the vault use the original copy.
 
 ## Related
 

@@ -67,7 +67,7 @@ source_urls:
 
 | Claim | Library | Current | Verdict |
 |---|---|---|---|
-| Set a tree on fire ("tree torch") to attract attention | FM 3-05.70 p.319 | Smokey Bear/USFS: keep fires contained, call 911 if a fire spreads to vegetation | **dangerous** in populated, fire-prone NJ woodland. Don't. |
+| Set a tree on fire ("tree torch") to attract attention | FM 3-05.70 p.319 (identical in FM 21-76 1992 text copy p.260) | Smokey Bear/USFS: keep fires contained, call 911 if a fire spreads to vegetation | **dangerous** in populated, fire-prone NJ woodland. Don't. |
 
 ## Related
 

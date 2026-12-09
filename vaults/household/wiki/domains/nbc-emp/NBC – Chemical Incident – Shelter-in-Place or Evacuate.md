@@ -18,6 +18,7 @@ related:
   - "[[Shelter Hub]]"
   - "[[Scenarios Hub]]"
   - "[[Energy Hub]]"
+  - "[[Source – Chemical Emergency (National Disaster Education Coalition)]]"
 source_urls:
   - "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
   - "https://www.cdc.gov/chemical-emergencies/response"
@@ -47,12 +48,19 @@ Unexplained dead animals or insects, many people with similar symptoms (eye irri
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/ABCs Of Nuclear Survival.pdf p.20–41 (sealing a safe room, duct tape and plastic, HEPA filters — practitioner)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/fm3-7 NBC Field Handbook.pdf p.41–46 (military protective posture, agent types — background only)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/The International CBRN Training Curriculum.pdf p.6–11 (CBRN first-responder standards — background)
+- library: Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf p.8–9 (shelter-in-place steps; above-ground room, not basement)
 
 ## Current official guidance
 
 - CDC – Shelter in Place for a Chemical Emergency: https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html
 - CDC – What to Do in a Chemical Emergency: https://www.cdc.gov/chemical-emergencies/response
 - Ready.gov – Chemical Emergencies: https://www.ready.gov/chemical
+
+## Second pass – choose an ABOVE-GROUND room for chemicals
+
+- The National Disaster Education Coalition's guide (American Red Cross, FEMA, NWS, NFPA and others) says to shelter from chemicals in an **above-ground room, not the basement**, with the fewest windows and doors, because some chemicals are heavier than air and can seep into basements even with the windows closed (library: Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf p.9).
+- **This is the opposite of fallout sheltering**, where the basement is best ([[NBC – Fallout Shelter Selection and Improvised Shielding]]). Mark both rooms on your plan.
+- While gathering the family, a **damp cloth over mouth and nose** gives minimal breathing protection. Stay upstream, uphill and upwind of an accident. Seal windows and doors with duct tape and plastic sheeting (wax paper or aluminum foil in a pinch), close off unneeded rooms and turn off ventilation (library: Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf p.8–9).
 
 ## Related
 

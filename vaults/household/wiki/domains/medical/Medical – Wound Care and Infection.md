@@ -25,6 +25,9 @@ source_urls:
   - "https://medlineplus.gov/ency/article/000031.htm"
   - "https://medlineplus.gov/ency/article/000033.htm"
   - "https://www.cdc.gov/clean-hands/about/index.html"
+  - "https://medlineplus.gov/ency/patientinstructions/000734.htm"
+  - "https://medlineplus.gov/animalbites.html"
+  - "https://www.cdc.gov/ticks/after-a-tick-bite/index.html"
 ---
 
 # Medical – Wound Care and Infection
@@ -67,6 +70,11 @@ If water is short, see [[Water Hub]] for making water safe. Never use floodwater
 - **Insect stings**: watch for face/mouth swelling or breathing difficulty → call 911 and use the person's epinephrine auto-injector if they carry one; afterwards watch for infection (MedlinePlus).
 - Animal bites always need medical assessment (infection and rabies risk).
 
+## Animal bites and ticks (second pass)
+
+- **Animal bite** (MedlinePlus, Animal bites – self-care, reviewed 4/13/2026): stop bleeding with pressure; wash with mild soap and warm running water and rinse for **3 to 5 minutes**; antibacterial ointment and a dry sterile bandage. See a provider **within 24 hours** for any bite that breaks the skin, and right away for bites to the neck, head, face, hand, fingers or feet. A tetanus shot is needed if the last one was **more than 5 years** ago (stricter than the 10 years for clean cuts). Report bites from stray or wild animals, unknown pets or unvaccinated pets to animal control or police; a rabies shot "right after you are bitten" can protect you.
+- **Tick** (CDC, What to Do After a Tick Bite): fine-tipped tweezers close to the skin, pull up with steady, even pressure — do not twist or jerk; clean the area and your hands; do **not** use petroleum jelly, heat or nail polish; dispose of the tick in a sealed container or tape, never crush it with fingers. See a doctor if a rash or fever develops within several weeks.
+
 ## Wound closure caveat
 
 Closing a wound (strips, glue, sutures) traps bacteria if the wound is dirty or old. When professional care is reachable, let a clinician close it. Austere closure is covered only as background in [[Medical – Austere Medicine When Help Is Not Coming]].
@@ -78,6 +86,14 @@ Closing a wound (strips, glue, sutures) traps bacteria if the wound is dirty or 
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.13 (PDF page)` — emphasises knowing "when not to suture a wound" and delayed closure (2005, practitioner).
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Medical Emergencies.pdf p.4, p.11–12 (PDF pages)` — survival-manual snakebite section (partly outdated, see below).
 - `library: Knowledge Libraries/Health & Medicine/General Health (14)/Amazing Benefits and Uses for Hydrogen Peroxide.pdf p.2 (PDF page)` — alternative-health pamphlet recommending peroxide soaks for cuts (folklore, see below).
+
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/(article) First Aid - Animal Bites.pdf p.1 (PDF page)` — Short article: rabies from vaccinated US pets is rare; wild animals (raccoons, skunks, foxes) are the main risk (consistent with MedlinePlus advice to report wild/stray animal bites).
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/(article) First Aid - Bee Stings.pdf p.1 (PDF page)` — Local vs anaphylactic reactions; honeybees sting once.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Treating Wounds in the Field - MD0554.pdf p.136 (PDF page)` — Army subcourse including eye irrigation for chemical injury (flush the affected eye with it held lower than the other).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Wound Care⁄/Use_of_Sugar_to_Enhance_Healing.txt` — Field-medicine article promoting granulated sugar for infected wounds as "a practical, proven approach" — contested; no official source fetched endorses it, and infected wounds need professional care (CDC).
 
 ## Current official guidance
 

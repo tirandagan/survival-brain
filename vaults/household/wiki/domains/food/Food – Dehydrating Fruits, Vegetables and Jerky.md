@@ -70,6 +70,7 @@ Source: NCHFP Jerky (https://nchfp.uga.edu/how/dry/jerky).
 - library: Knowledge Libraries/Food/Dehydration (17)/Dehydration Devices & DIY/Solar Food Drying.pdf, Knowledge Libraries/Food/Dehydration (17)/Dehydration Devices & DIY/How To Build A Solar Food Dryer.pdf — DIY solar dryer plans.
 - library: Knowledge Libraries/Food/Preserving Meat (22)/Making Jerky.pdf p.1–2 — freeze meat to kill parasites; heat marinade to 160°F (212°F for game).
 - library: Knowledge Libraries/Food/Preserving Meat (22)/Jerky.pdf p.2–3 — recipe collection without a 160°F kill step (see conflicts).
+- library: Knowledge Libraries/Homesteading & Farming/The Prepper’s Canning & Preserving Bible (Books 1 to 5).pdf p.48, p.60, p.74 — Prepper's Canning Bible (2022): meats should reach 165°F during dehydrating, or dry at 145°F then heat 10 min in a 275°F oven; produce at 130–140°F; oven drying 140–160°F, "pilot light only" gas-oven drying (see conflicts — verify with a thermometer).
 
 ## Current official guidance
 
@@ -80,3 +81,4 @@ Source: NCHFP Jerky (https://nchfp.uga.edu/how/dry/jerky).
 ## Conflicts with legacy guidance
 
 - Recipe collections dry raw strips at "lowest possible oven temp" with no verified internal 160°F step (library: Knowledge Libraries/Food/Preserving Meat (22)/Jerky.pdf p.2–3; Knowledge Libraries/Food/Preserving Meat (22)/The Jerky Chef.pdf p.7). **Outdated** — add the NCHFP heating step.
+- *Prepper's Canning Bible* states that a citric-acid dip "kills bacteria" before drying (library: Knowledge Libraries/Homesteading & Farming/The Prepper’s Canning & Preserving Bible (Books 1 to 5).pdf p.100). Pretreatments mainly prevent browning; they are not a pathogen kill step. **Folklore**-level overclaim — still apply NCHFP heating rules for meat.

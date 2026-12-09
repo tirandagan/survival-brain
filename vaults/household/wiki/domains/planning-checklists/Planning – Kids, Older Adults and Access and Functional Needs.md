@@ -20,6 +20,7 @@ related:
   - "[[Planning – Home Disaster Supplies Checklist]]"
   - "[[Medical Hub]]"
   - "[[Energy Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
   - "https://www.ready.gov/power-outages"
@@ -30,6 +31,7 @@ source_urls:
   - "https://www.cdc.gov/earthquakes/safety/index.html"
   - "https://www.cdc.gov/radiation-emergencies/response/get-inside.html"
   - "https://www.cdc.gov/wildfires/safety/index.html"
+  - "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency"
 ---
 # Planning – Kids, Older Adults and Access and Functional Needs
 
@@ -55,13 +57,28 @@ Extra water, prenatal vitamins and medicines, maternity and baby clothes, emerge
 5. **Mobility:** pre-arrange transport for evacuation if you do not drive (CDC hurricanes), spare mobility aids, and a buddy system.
 6. **Communication:** written medical summary in the go-bag; hearing/visual aids and spare batteries.
 
+## Conflicts with legacy guidance
+
+- Insulin room-temperature storage, 59–86°F for 28 days (library: `Knowledge Libraries/Health & Medicine/Disease Management/Diabetes Disaster Guidelines.pdf` p.3, p.8): matches current FDA emergency guidance. Verdict: still valid. Logged in `references/conflicts/sv-plan.md`.
+
 ## Library sources
 
 - library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Preparing for Disaster For People With Disabilities.pdf` p.4–5 (create a personal support network), p.6 (assessment questions on electricity-dependent equipment and getting medicines), p.8 (if electric-dependent, register with your utility), p.17 (kit items: prescriptions, hearing-aid batteries).
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.2, p.4 — prescriptions, spare glasses, "Special foods for infants or persons on special diets".
 
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.15 — ask about special help for evacuation and public shelters for elderly and disabled family members. p.26 — kit items: extra hearing-aid and wheelchair batteries, oxygen, catheters, and model/serial numbers of medical devices such as pacemakers.
+- library: `Knowledge Libraries/Health & Medicine/Disease Management/Diabetes Disaster Guidelines.pdf` (Diabetes Disaster Guidelines):
+  - p.2 — diabetes kit: medication list, extra prescription copies, insulin or pills, syringes, a meter with strips, glucagon, a sharps bottle, and 2 weeks of supplies checked every 2–3 months.
+  - p.3, p.8 — insulin may be kept at room temperature (59–86°F) for 28 days. This matches FDA: opened or unopened vials and cartridges "may be left unrefrigerated at a temperature between 59°F and 86°F for up to 28 days". Keep insulin as cool as possible without freezing.
+  - p.8 — sick-day rules: never omit insulin unless your doctor says so.
+- library: `Knowledge Libraries/Health & Medicine/Medical Kit Checklists/Emergency Preparedness for Childbirth.pdf` p.1 — emergency-childbirth supply kit (clean towels, sterilized cord ties, bulb syringe, baby blankets and hat), and leave the front door unlocked for rescuers. Seek professional obstetric care whenever possible.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf` p.8 — make special provisions for elderly and disabled household members.
+
 ## Current official guidance
 
+- https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency
 - https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html
 - https://www.ready.gov/power-outages
 - https://www.ready.gov/space-weather

@@ -17,12 +17,12 @@ The household preparedness lead and their extended family (several family bases 
 | About 106 library claims conflict with current official guidance | `references/conflict-register.md` | 2026-12-09 | evidence-based | Drives the guidance-verification workflow |
 | Official baseline: Outdoor Emergency Plan | https://www.nps.gov/articles/gtgemergencyplan.htm | 2026-12-09 | evidence-based | Retrace steps if safe; call 911; stay put unless immediate threat |
 | Official baseline: Tick Safety (Rocky Mountain NP) | https://www.nps.gov/romo/planyourvisit/tick-safety.htm | 2026-12-09 | evidence-based | Fine-tipped tweezers close to skin, pull upward steadily |
+| Official baseline: New Jersey State Hazard Mitigation Plan 2024 – Section 4.12 Wildfire | https://nj.gov/njoem/mitigation/pdf/2024-mit/SHMP_FEMA_V2_PDF/17_Section_4_12_Wildfire.pdf | 2026-12-09 | evidence-based | The Pine Barrens community is one of the most hazardous wildland fuel types in the nation |
 | Official baseline: MSU Extension — Forgotten Foods: Introduction to Wild Edible Plants | https://extension.msstate.edu/publications/forgotten-foods-introduction-wild-edible-plants | 2026-12-09 | evidence-based | Confirm ID with multiple guides; poisonous look-alikes; public-land rules |
 | Official baseline: Power Outages: Key Tips for Consumers About Food Safety | https://www.fda.gov/food/food-safety-during-emergencies/power-outages-key-tips-consumers-about-food-safety | 2026-12-09 | evidence-based | 4-hour refrigerator and 48/24-hour freezer guidance |
 | Official baseline: UAF Extension — Vegetable Storage in Root Cellars | https://www.uaf.edu/ces/publications/database/food/vegetable-storage.php | 2026-12-09 | evidence-based | Optimum storage temperature for most vegetables 32–40°F |
 | Official baseline: USDA Complete Guide — Guide 5 Poultry, Red Meats, Seafood (2015) | https://nchfp.uga.edu/papers/guide/GUIDE05_HomeCan_rev0715.pdf | 2026-12-09 | evidence-based | Tested pressure processes for meats and fish |
 | Official baseline: USDA Complete Guide — Guide 6 Fermented Foods and Pickles (2015) | https://nchfp.uga.edu/papers/guide/GUIDE06_HomeCan_rev0715.pdf | 2026-12-09 | evidence-based | Use canning/pickling salt; no reduced-sodium salt in fermented recipes |
-| Official baseline: USU Extension — Food Storage Packaging | https://extension.usu.edu/preserve-the-harvest/food-storage-packaging | 2026-12-09 | evidence-based | Mylar-type bags, #10 cans, PETE bottles with oxygen absorbers for dry, low-moisture foods |
 
 ## What brings the household back
 

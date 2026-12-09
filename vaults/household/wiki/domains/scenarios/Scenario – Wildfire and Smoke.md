@@ -70,7 +70,7 @@ Go-bags, meds, documents, N95s, phone + chargers, pets/livestock plan, eyeglasse
 ## Library sources
 
 - library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/Wildfire.pdf` p.2 (evacuation plan), p.5 (propane tanks ≥30 ft from structures), p.7 (confine pets to one room), p.8–9 (leave when advised; route away from fire) — see [[Source – Wildfire (National Disaster Education Coalition)]].
-- Extracted, not yet reviewed for page refs: library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf`, library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/Fire Safety.pdf`.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf` is mainly earthquake-focused and page-cited in [[Scenario – Earthquake]]. library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/Fire Safety.pdf` (home fire safety) is extracted but not reviewed here.
 
 ## Current official guidance
 

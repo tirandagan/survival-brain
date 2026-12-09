@@ -52,6 +52,10 @@ source_urls:
 
 Check zoning, slaughter/processing rules, and veterinary access before acquiring any livestock.
 
+Second-pass detail:
+- **Goats:** confined goats need about 20 sq ft per adult standard goat for sleeping/resting plus about 30 sq ft for exercise (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄raising goats⁄/Raising Goats For Dummies.pdf p.67); goats jump, squeeze through gaps, stand on and rub against fences — plan strong fencing (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄livestock general⁄/The-Homesteaders-Handbook-To-Raising-Small-Livestock.pdf p.135). Test purchased goats for CAE (caprine arthritis encephalitis) and abscess diseases (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄raising goats⁄/Raising Goats For Dummies.pdf p.12).
+- **Pigs:** buying a weaned ~40 lb feeder pig (about eight weeks old) is simpler than keeping a boar and sow (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄livestock general⁄/The-Homesteaders-Handbook-To-Raising-Small-Livestock.pdf p.194).
+
 ## Caveats
 
 - Heat above the mid-80s °F stresses rabbits and reduces buck fertility; provide shade, ventilation and frozen water bottles.
@@ -65,6 +69,8 @@ Check zoning, slaughter/processing rules, and veterinary access before acquiring
 - library: Knowledge Libraries/Food/Food Production - Animals (56)/Sheep and Goats (4)/Why Keep Dairy Goats.pdf; Knowledge Libraries/Food/Food Production - Animals (56)/Sheep and Goats (4)/Goat Keeping In The Tropics.pdf — goat management.
 - library: Knowledge Libraries/Homesteading & Farming/The Encyclopedia of country living.pdf p.2180, p.2381, p.2451 — Emery: goats and home dairying; bees, rabbits, sheep and pigs.
 - library: Knowledge Libraries/Homesteading & Farming/The Backyard Homestead.pdf p.9, p.13 — space for animals; quarter acre of pasture.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄livestock general⁄/The-Homesteaders-Handbook-To-Raising-Small-Livestock.pdf p.6, p.135, p.194 — Belanger, *The Homesteader's Handbook to Raising Small Livestock* (Rodale, 1970s; VITA reprint): poultry, rabbits, goats, pigs.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄raising goats⁄/Raising Goats For Dummies.pdf p.12, p.67 — Cheryl K. Smith, *Raising Goats For Dummies* (Wiley, 2010): space, fencing, diseases.
 
 ## Current official guidance
 

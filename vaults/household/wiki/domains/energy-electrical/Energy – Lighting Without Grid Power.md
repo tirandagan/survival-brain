@@ -18,6 +18,7 @@ related:
   - "[[Communications Hub]]"
   - "[[Shelter Hub]]"
   - "[[Medical Hub]]"
+  - "[[Source – Home Heating in an Emergency]]"
 source_urls:
   - "https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters"
   - "https://www.ready.gov/power-outages"
@@ -56,6 +57,10 @@ source_urls:
 ## Conflicts with legacy guidance
 
 - Knowledge Libraries/Alternative Energy/Solar (5)/Getting Started in Solar.pdf p.4 and Knowledge Libraries/Alternative Energy/Generators (12)/The Case For A Generator based Electrical System.pdf p.1 describe candles and kerosene lamps as routine lighting. Current guidance prefers battery lighting; flame lighting is **outdated** as a default.
+
+## Second pass – another legacy source favoring flame lighting
+
+- A civil-defense-era "Home Heating in an Emergency" leaflet recommends a good supply of candles and at least one kerosene or gas lantern, alongside a dependable flashlight (library: Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf p.4). Keep the flashlight advice; flame lighting as a default is **outdated** (see conflicts log).
 
 ## Related
 

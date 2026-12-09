@@ -147,3 +147,97 @@ Date: 2026-12-09 · Subjects: water (Water Hub), food (Food Hub), homesteading-f
 - [[Homesteading Source – Saving Your Own Vegetable Seeds (AVRDC)]]
 - [[Homesteading Source – The Backyard Homestead (Storey)]]
 - [[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]]
+## Second pass (2026-12-09, after extraction completed)
+
+**Scope check.** After the domain reclassification I re-filtered the catalog and manifest for `water`, `food` and `homesteading-farming`:
+- 1,007 extracted (`ok`) files were not yet cited.
+- After removing duplicates and out-of-scope titles (sewing, leather, archery, field guides to birds and insects, distilling, crafts), I triaged them by size and relevance.
+- **T2-hit:** the two T2-hit files in my domains are misclassified and out of scope: a hacking talk ("Cooking the Cuckoo's Egg") and an Intel `RDSEED.html` page. Neither is cited.
+- **T1M (sv-med set):** I used three relevant US Army Medical Course PDFs: IN0487 *Infantry Field Hygiene*, MD0708 *Food Containers* and MD0711 *Waterfoods*. MD0711 was reviewed, not cited. The MedlinePlus HTML pages (giardia, salmonella, food poisoning) belong to sv-med and were not used.
+
+**New notes: 5 source notes** (total now **60 notes**: 3 hubs, 29 guides, 6 checklists, 22 sources):
+- [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]
+- [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]
+- [[Water Source – When Technology Fails (Stein, 2000)]]
+- [[Homesteading Source – SARE Building Soils for Better Crops]]
+- [[Homesteading Source – MAAREC Beekeeping Basics]]
+
+Source-note counts per subject now stay within the brief's 3–8: food 8, water 7, homesteading 7. Ball's *Complete Book of Home Preserving* is cited in the guides and hub, but did not get its own source note, to stay within the cap.
+
+**Deepened notes.** Each addition is a section insert or appended page-cited bullets; no note was rewritten.
+
+*Food*
+- **Packaging:** new section on dry ice, nitrogen and oxygen absorbers (Hagan p.66, 73–74, 79–81).
+- **Shelf Life:** table of can-defect classes (Army MD0708 p.45–51; Hagan p.49).
+- **Household Food Supply:** honey must not be given to infants; USU FN 503 *Food Storage Cooking School*.
+- **Canning:** Ball (p.7, 313, 415, 464), the 1994 USDA AIB 539 copy, and the *Prepper's Canning & Preserving Bible* cited in Canning Principles, Pressure and Water-Bath.
+- **Dehydrating:** the Prepper's Bible's meat temperatures, plus one new conflict.
+- **Foraging:** Peterson Field Guide to Mushrooms toxicity warnings (p.10–29); Saunders.
+
+*Water*
+- **Disinfection:** new section on Army canteen treatment and *Cryptosporidium*, plus 2 new conflicts.
+- **Storage:** citations from Stein and the Army course.
+- **Finding Water:** new greywater-reuse section (NMSU M-106 and Ohio State Extension).
+- **Filtration:** citations from Stein and the Army course.
+
+*Homesteading*
+- **Soil:** new section from SARE and Solomon.
+- **Beekeeping:** new MAAREC section.
+- **Rabbits & Small Livestock:** goats and pigs (Belanger; *Raising Goats For Dummies*).
+- **Garden:** Jeavons and *Square Foot Gardening*, plus 1 conflict.
+- **Seed Saving:** *Saving Seeds*.
+- **Permaculture:** Mollison's *Introduction to Permaculture*, *Sepp Holzer's Permaculture* and Crawford's *Creating a Forest Garden*.
+
+**Hubs:** all three hubs got the new source notes in `related` and their "Source notes" line, plus new rows in the best-books table (6 for food, 3 for water, 6 for homesteading).
+
+**New library books cited: ~25.** Main ones:
+- Hagan *Prudent Food Storage FAQ*
+- Ball *Complete Book of Home Preserving*
+- *Prepper's Canning & Preserving Bible*
+- USDA AIB 539 (1994)
+- USU FN 503
+- Army MD0708 and IN0487
+- Peterson *Mushrooms*
+- Saunders *Useful Wild Plants*
+- Stein *When Technology Fails*
+- NMSU M-106 greywater
+- IRC *Purification of Water on a Small Scale*
+- SARE *Building Soils*
+- Solomon *Composting*
+- MAAREC *Beekeeping Basics*
+- Belanger *Small Livestock*
+- *Raising Goats For Dummies*
+- Jeavons *How to Grow More Vegetables*
+- *All New Square Foot Gardening*
+- *Saving Seeds*
+- Mollison *Introduction to Permaculture*
+- *Sepp Holzer's Permaculture*
+- Crawford *Creating a Forest Garden*
+
+**Official sources:** +2 fetched and added to the ledger, which now has **49** entries:
+- Ohio State Extension, Gray Water Reuse
+- SARE, *Building Soils for Better Crops* 4th-edition page
+
+I re-mapped the ledger `notes` field with exact-URL matching. Every frontmatter `source_urls` entry is in the ledger.
+
+**Conflicts:** +6 (rows 27–32, total **32**):
+- Stein's bleach dose of 4 drops per quart: outdated.
+- Stein's 3-minute boil only above 6,000 ft: outdated.
+- Prepper's Bible saying a citric-acid dip "kills bacteria": folklore.
+- Greywater on food crops: still valid, with restrictions.
+- Jeavons' 4,000 sq ft per person: still valid as an expert best case.
+- Seed moisture 8–15% vs. 7–8%: still valid.
+
+**Validation:** 60 files checked. Result: 0 problems, 0 unresolved wikilinks, no duplicate related links; conflict-log links all resolve; ledger JSON parses.
+
+**Remaining gaps:**
+- **Scanned PDFs with no text:**
+  - *Seed to Seed*
+  - *The Resilient Gardener*
+  - *Teaming with Microbes*
+  - Mollison's *Permaculture: A Designers' Manual*
+  - Thayer's *Forager's Harvest*
+  - Elias & Dykeman's *Edible Wild Plants*
+- **Other unusable extractions:** in `homesteading-farming`, 60 files came back empty/scanned and 20 errored.
+- **Not cited:** about 900 lower-value extracted files (cookbooks, historic farming texts, Foxfire volumes, tropical livestock manuals) remain uncited.
+- **Still not fetchable:** CDC, Ready.gov, FSIS and CPSC. For mushroom poisoning there is still no official fetched source beyond MSU Extension; the poison.org page returned 404.

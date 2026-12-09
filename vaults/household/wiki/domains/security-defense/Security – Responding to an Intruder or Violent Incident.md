@@ -48,6 +48,12 @@ source_urls:
 
 **Seek professional care when available.** First-aid content here is a bridge to medical care, not a substitute for it. See the [[Medical Hub]].
 
+## Coming home to a break-in
+
+- Don't go in. Call 911 from a safe place, such as a neighbor's or your car down the street (DOJ guide; *SAS Urban Survival Handbook* "A BURGLARY IS TAKING PLACE": "DO NOT GO IN").
+- If you arrive by car and suspect intruders, **drive on**, park safely and call. If you disturb intruders, **get out** and don't block their exit (*SAS Urban*).
+- Afterward, don't touch anything until police arrive.
+
 ## What lawful, defensive means here
 
 - This vault does not cover weapons selection, tactics or manufacture. If a household keeps firearms, **secure storage** (locked and unloaded, away from children) is the household's responsibility, and NJ law is strict. Ask local police or a qualified attorney about the law.

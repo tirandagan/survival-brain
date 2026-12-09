@@ -34,6 +34,8 @@ source_urls:
 
 The Backyard Homestead estimates that a well-planned, intensively cultivated **quarter-acre lot can produce most of the food for a small family**, and another quarter acre of pasture supports a couple of dairy goats (library: Knowledge Libraries/Homesteading & Farming/The Backyard Homestead.pdf p.10, p.13). Treat that as an experienced-gardener ceiling; beginners commonly get far less. Count calories, not pounds ([[Food – Calories and Quantities per Person]]).
 
+Second pass: Jeavons' GROW BIOINTENSIVE method claims all of one person's food plus compost crops can be grown on **as little as 4,000 sq ft** with sustainable mini-farming (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Vegetable gardening⁄/How to Grow More Vegetables 6th ed 2002.pdf p.14) — a best-case claim from an experienced research garden, far tighter than typical results; treat it as **contested** for planning. Square Foot Gardening uses raised boxes filled with six inches of "Mel's Mix" (one-third compost) to grow intensively without walking on beds (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄square foot gardening⁄/All New Square Foot Gardening.pdf p.26, p.28).
+
 ## Site and layout
 
 1. **Sun:** most vegetables need six hours of sunlight or more per day (library: Knowledge Libraries/Food/Food Production - Gardening (103)/Growing Vegetables in the Home Garden.pdf p.3, UT Extension PB 901).
@@ -71,6 +73,8 @@ Cold frames, row covers and hoop houses lengthen the season; fall plantings of g
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Intensive Planting Methods.pdf p.1–2 — Virginia Tech 426-335 (2009).
 - library: Knowledge Libraries/Homesteading & Farming/The Encyclopedia of country living.pdf p.284, p.316 — Carla Emery's gardening chapter (see [[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]]).
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Garden Planning Worksheet.pdf p.1 — planning worksheet.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Vegetable gardening⁄/How to Grow More Vegetables 6th ed 2002.pdf p.14 — John Jeavons, *How to Grow More Vegetables* (6th ed., 2002): biointensive area claims.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄square foot gardening⁄/All New Square Foot Gardening.pdf p.9, p.26, p.28 — Mel Bartholomew, *All New Square Foot Gardening*: boxes, Mel's Mix, spacing.
 
 ## Current official guidance
 
@@ -81,3 +85,4 @@ Cold frames, row covers and hoop houses lengthen the season; fall plantings of g
 ## Conflicts with legacy guidance
 
 - None material in extracted texts.
+- Biointensive claim that one person's full diet fits on ~4,000 sq ft (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Vegetable gardening⁄/How to Grow More Vegetables 6th ed 2002.pdf p.14) vs. the Backyard Homestead's quarter acre for most of a small family's food. Not dangerous; **still valid** only as an expert best case — plan conservatively.

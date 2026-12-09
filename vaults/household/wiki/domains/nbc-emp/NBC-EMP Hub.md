@@ -77,6 +77,9 @@ source_urls:
 - [[Source – ABCs of NBC Warfare Survival (Lane, 2002)]]
 - [[Source – FM 3-7 NBC Field Handbook (U.S. Army, 1994)]]
 - [[Source – DOD HEMP Protection Standard (MIL-STD-188-125, 1994)]]
+- [[Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022)]]
+- [[Source – Chemical Emergency (National Disaster Education Coalition)]]
+- [[Source – Pandemic Influenza Citizen’s Guide (2007)]]
 
 ## Best books in the library
 
@@ -90,6 +93,10 @@ source_urls:
 | FM 3-7 NBC Field Handbook (1994) | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/fm3-7 NBC Field Handbook.pdf` | Military protection and decontamination background |
 | The Effects of Nuclear War (OTA 1979) | `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/The Effects Of Nuclear War.pdf` | Authoritative effects study incl. EMP and fallout |
 | DOD HEMP standard MIL-STD-188-125 | `Knowledge Libraries/Electrical/Motors (5)/DOD Electromagnetic Pulse Protection Manual.pdf` | Why antennas and long lines are the EMP weak point |
+| Planning Guidance for Response to a Nuclear Detonation (FEMA 2022) | `Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf` | Current federal guidance: adequate shelter, zones, decontamination, EMP effects |
+| Chemical Emergency (National Disaster Education Coalition) | `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` | Household shelter-in-place: above-ground room for chemicals |
+| Pandemic Influenza Citizen’s Guide (2007) | `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf` | Household pandemic prep and home care (no medication content used) |
+| FEMA H-12-1 Home Fallout Shelter (1980) | `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA_Home Fallout Survival Shelter Plan H-12-1 WW Construction Guide.pdf` | PF ≥40 outdoor concrete family shelter plan |
 
 Use with caution: "ABCs of NBC Warfare Survival", "Potassium Iodide" (vendor FAQ) and "What to Do if Nuclear War is Imminent" contain KI and decontamination advice that conflicts with FDA/CDC (see notes and conflicts log). "Treatment of Biological Warfare Agent Casualties" is a clinician manual — no household dosing. "Avoiding EMP Damage" is a scan without text.
 

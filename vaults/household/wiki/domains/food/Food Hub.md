@@ -36,6 +36,7 @@ related:
   - "[[Water Hub]]"
   - "[[Homesteading Hub]]"
   - "[[Medical Hub]]"
+  - "[[Food Source – Hagan Prudent Food Storage FAQ (1998)]]"
 source_urls:
   - "https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home"
   - "https://nchfp.uga.edu/papers/guide/GUIDE01_HomeCan_rev0715.pdf"
@@ -71,7 +72,7 @@ Guides: [[Food – Building a Household Food Supply]] · [[Food – Calories and
 
 Checklists: [[Food – Pantry Stocking and Rotation Checklist]] · [[Food – Canning Day Safety Checklist]] · [[Food – Power Outage Fridge and Freezer Checklist]]
 
-Source notes: [[Food Source – USDA Complete Guide to Home Canning, Guide 1 (Library Copy)]] · [[Food Source – Every Step in Canning (1920)]] · [[Food Source – USU Food Storage in the Home (1995)]] · [[Food Source – USU Home Drying of Food (1994)]] · [[Food Source – Agrodok 12 Preservation of Fish and Meat (2004)]] · [[Food Source – PNW Smoking Fish at Home Safely]] · [[Food Source – LDS Preparedness Manual (2011)]]
+Source notes: [[Food Source – USDA Complete Guide to Home Canning, Guide 1 (Library Copy)]] · [[Food Source – Every Step in Canning (1920)]] · [[Food Source – USU Food Storage in the Home (1995)]] · [[Food Source – USU Home Drying of Food (1994)]] · [[Food Source – Agrodok 12 Preservation of Fish and Meat (2004)]] · [[Food Source – PNW Smoking Fish at Home Safely]] · [[Food Source – LDS Preparedness Manual (2011)]] · [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]
 
 ## Best books in the library
 
@@ -89,6 +90,12 @@ Source notes: [[Food Source – USDA Complete Guide to Home Canning, Guide 1 (Li
 | Every Step in Canning (1920) | `Knowledge Libraries/Food/Canning (20)/Every Step in Canning.pdf` | Historic only — contains dangerous methods (see [[Food Source – Every Step in Canning (1920)]]) |
 | Food Fireless Cooker / Thermos Bottle Cooking | `Knowledge Libraries/Food/Tools and Equipment (13)/` | Fuel-saving retained-heat cooking |
 | Root Cellar Construction (Canada Plan Service) | `Knowledge Libraries/Food/Tools and Equipment (13)/Root Cellar Construction.pdf` | Root-cellar plan with ventilation and insulation |
+| Prudent Food Storage FAQ (Hagan, 1998) | `Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf` | Technical dry-goods storage: absorbers, dry ice, desiccants, shelf lives (see [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]) |
+| Ball Complete Book of Home Preserving (2006) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄/Complete Book of Home Preserving.pdf` | 400 tested modern recipes consistent with USDA principles |
+| Food Storage Cooking School (USU FN 503) | `Survival Library (disorganized)/Books/Survival/Survival/Food and Water/Food and Water Storage/Food Storage Cooking School - FN503.PDF` | Teaching families to actually cook stored wheat, rice, dry milk, beans |
+| Peterson Field Guide to Mushrooms (1987) | `Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Flora and Fauna⁄Fungi⁄/McKnight, Kent H. & Vera B. - Peterson Field Guide to Mushrooms (1987).pdf` | Mushroom ID with explicit toxicity warnings |
+| US Army MD0708 Food Containers | `Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Food Containers - MD0708.pdf` | Can-defect classes (swells, springers, leakers, rust) |
+| The Prepper's Canning & Preserving Bible (2022) | `Knowledge Libraries/Homesteading & Farming/The Prepper’s Canning & Preserving Bible (Books 1 to 5).pdf` | Modern compilation; mostly consistent with USDA, some overclaims |
 
 Catalog domain `food` holds ~479 files: canning (20), dehydration (17), food preparation (18), food production — animals (56) and gardening (103), food storage (24), preserving meat (22), recipes (19), tools and equipment (13). Gardening and animal-production titles are covered from [[Homesteading Hub]].
 

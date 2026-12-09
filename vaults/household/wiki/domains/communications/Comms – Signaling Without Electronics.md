@@ -18,6 +18,7 @@ related:
   - "[[Security Hub]]"
   - "[[Medical Hub]]"
   - "[[Comms – Antennas, Power and Protecting Radio Gear]]"
+  - "[[Source – Signs, Signals and Symbols (Beard, 1918)]]"
 source_urls:
   - "https://www.weather.gov/nwr/"
 ---
@@ -51,10 +52,19 @@ source_urls:
 
 - library: Knowledge Libraries/Communications/Ham Radio protocols/Signaling And Direction Finding.pdf p.1–14 (signaling techniques and direction finding — derived from U.S. Army survival manual material)
 - library: Survival Library (disorganized)/Books/Survival/Images/Morse Code Chart.jpg; Survival Library (disorganized)/Books/Survival/Images/infographics/HandSignals.gif (image references)
+- library: Survival Library (disorganized)/Books/Survival/Bushcraft/Beard, Daniel Carter - The American Boys' Book of Signs, Signals and Symbols (1918).pdf p.39–46, p.131–148 (distress threes, smoke, semaphore, heliograph)
 
 ## Current official guidance
 
 - No current federal page on civilian visual signaling was fetched; methods are long-standing practitioner guidance. Emergency alerts: NOAA Weather Radio https://www.weather.gov/nwr/.
+
+## Second pass – classic signal codes (Beard, 1918)
+
+- **Threes mean distress:** three of anything — shots, smokes, stone piles, blazes — is the traditional call for help (library: Survival Library (disorganized)/Books/Survival/Bushcraft/Beard, Daniel Carter - The American Boys' Book of Signs, Signals and Symbols (1918).pdf p.39).
+- **Semaphore and wig-wag flag codes** and how to read the sender's facing (library: Survival Library (disorganized)/Books/Survival/Bushcraft/Beard, Daniel Carter - The American Boys' Book of Signs, Signals and Symbols (1918).pdf p.131–136, p.148).
+- **Heliograph:** signaling Morse with a mirror, a piece of bright tin, or a shuttered lantern — a short flash for a dot, a long flash for a dash (p.146).
+- **Smoke signals** (p.39–46).
+- The book dates from 1918. Use it for codes and skills, and the modern signal-mirror and SOS guidance above for distress.
 
 ## Related
 

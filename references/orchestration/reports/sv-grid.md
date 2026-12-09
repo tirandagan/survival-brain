@@ -134,3 +134,95 @@ Logged in `references/conflicts/sv-grid.md`:
 - **No pandemic book** exists in my catalog domains, so the pandemic note relies on CDC/Ready.gov, which were confirmed by search only.
 - **NBC books arrived late.** They were not extracted when I started; I wrote the NBC notes after extraction finished, and all NBC library citations are page-checked. The LoRa folder was also extracted late; the T-Beam and Meshtastic notes were then updated with page-cited facts, including AXP192 on the V1.1 schematic.
 - **Medical:** no dosing tables. The KI note points to the FDA-approved package directions, and every NBC medical note includes "seek professional medical care when available".
+
+## Second pass (2026-12-09, extraction complete)
+
+### Method
+
+- I listed every extracted (`ok`) catalog item in energy-electrical, communications and nbc-emp that no note cited.
+- I also searched the other domains by title for my topics, including the T1M medical HTML set and the T2-hit PDFs.
+- New material was added as **"Second pass – …" sections and extra Library-sources bullets** inside existing notes, plus related-link and source_url additions. No note was rewritten.
+- The checker still reports 0 errors across all 68 notes, and there are now 0 dangling links: the other workers' hubs exist.
+
+### New source notes (6, total notes now 68)
+
+- sources/nbc-emp/Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022).md
+- sources/nbc-emp/Source – Chemical Emergency (National Disaster Education Coalition).md
+- sources/nbc-emp/Source – Pandemic Influenza Citizen’s Guide (2007).md
+- sources/energy-electrical/Source – A Guide to Residential Wood Heating (NRCan, 2002).md
+- sources/energy-electrical/Source – Home Heating in an Emergency.md
+- sources/communications/Source – Signs, Signals and Symbols (Beard, 1918).md
+
+Each hub now links its new source notes and has new rows in its best-books table.
+
+### Notes deepened (17)
+
+- **NBC:**
+  - **Nuclear Detonation:** FEMA 2022 p.32, 48, 63, 75–76, 172 (flash blindness, timing, when to move from poor shelter, cars are not shelter).
+  - **Fallout and Radiation Basics:** DRZ/Hot Zone terms, beta burns.
+  - **Fallout Shelter Selection:** adequate shelter = PF ≥10; shielding materials; FEMA H-12-1 PF ≥40 plan; underground NBC shelter paper.
+  - **Radiological Self-Decontamination:** dry decon; soap with no conditioner; the military surgery chapter's ABCs-first and up-to-90% figures.
+  - **Potassium Iodide (KI):** old MedlinePlus monograph flagged as outdated.
+  - **Chemical Incident:** above-ground room, not the basement (NDEC p.9).
+  - **Shelter-in-Place Kit Checklist:** separate rooms for the two hazards.
+  - **Pandemic:** 2007 citizen's guide, 2008 social-distancing guidelines, 2005 HHS plan.
+  - **EMP:** FEMA 2022 p.50, 63, 172–173 (battery gear mostly survives and needs a power-cycle; surges reach about 9 mi; backup power, UPS and surge protection).
+- **Energy:**
+  - **Heating:** emergency heat plan; NRCan stove safety; Cobb's chimney cleaning; EPA Burn Wise and EPA CO points.
+  - **Lighting:** another legacy source favoring candles, flagged.
+  - **Generator Safety:** EPA confirmation.
+  - **Outage Plan:** Cobb on generators as a bridge; the 0.1 kWh/day fridge; FEMA regional-outage note.
+  - **Solar:** off-grid batteries, battery-less PV pumping, hand-crank drill generator.
+- **Comms:**
+  - **FRS:** realistic range (Cobb p.138).
+  - **Signaling:** Beard 1918 (threes, smoke, semaphore, heliograph).
+  - **T-Beam:** Meshenger listing.
+
+### Books newly cited
+
+- FEMA Planning Guidance 2022
+- FEMA H-12-1 (1980)
+- Self-Contained Underground NBC Shelters
+- Chemical Emergencies (NDEC)
+- Pandemic Flu Citizen's Guide (2007)
+- Social Distancing Support Guidelines (2008)
+- HHS Pandemic Influenza Plan (2005)
+- Chp30 Radiological Injuries (T1M)
+- MedlinePlus KI monograph (T1M)
+- Home Heating in an Emergency
+- NRCan Residential Wood Heating
+- Jim Cobb's Prepper's Long-Term Survival Guide
+- Off-grid Living
+- Solar PV for Irrigation Water Pumping
+- Hand Crank Generator
+- Energy Efficient Refrigerator
+- Beard's Signs, Signals and Symbols
+- Meshenger listing
+- a second edition of Nuclear War Survival Skills (noted as a duplicate)
+
+### Official sources
+
+- 2 new **fetched** EPA pages were added to the ledger (now 34 entries): CO and indoor air; Burn Wise.
+- FEMA 2022 guidance is cited from the library copy because fema.gov still blocks plain fetches. It is not in the ledger as a fetched URL.
+
+### New conflicts: 5 (total 23 rows)
+
+- **Dangerous:** "Home Heating in an Emergency" p.1 lists charcoal grills and gas ovens as heating options.
+- **Outdated:**
+  - the same leaflet's candles and kerosene lanterns (p.4)
+  - the MedlinePlus claim that KI is "not commercially available"
+  - "Dangerous Fallout Zone" (renamed DRZ in FEMA 2022)
+- **Still valid:** basement-for-fallout vs above-ground-for-chemicals is hazard-specific, not a contradiction.
+
+### Reviewed, not cited (low value for a household)
+
+- **Energy:** Electro Motors, PM Stator Making, Coil Winder, windmill bearings, induction-motor-as-generator papers, capacitor, shunt, ignition-coil and spark-plug pieces, Concentrated Solar Thermal Power, the gasifier research papers, Steam Power, Rape Seed Oil, Methanol, Window Box solar collector, Solar Icemaker, Copper Wire, Declination Diagram, "Good AC out of bad AC".
+- **Comms:** Time Magazine 2001 guide, BrianN case README.
+- **Misfiled (excluded):** EIA statistics, the 9/11 report, CSR datasheet, Windows/MikroTik/infosec decks.
+- **NBC:** Recovery from Nuclear Attack is policy-level only; the MedlinePlus radiation page is just a link index.
+- **Private item:** "Training/radio config list from Evan.txt" is tier PRIVATE, so I did not read it.
+
+### Remaining gaps
+
+- **Scans with no usable text:** Plans for Expedient Fallout Shelters; Avoiding EMP Damage; Radio Monitoring guide; Family Communications Plan.
+- **Blocked sites:** Ready.gov, CDC, FEMA, CISA, OSHA and NFPA still refuse plain fetches, so their URLs remain search-confirmed only.

@@ -73,6 +73,7 @@ source_urls:
 - [[Source – CERT Emergency Communications Module (FEMA)]]
 - [[Source – Signaling and Direction Finding]]
 - [[Source – 3-3-3 Radio Plan Frequency List]]
+- [[Source – Signs, Signals and Symbols (Beard, 1918)]]
 
 ## Best books in the library
 
@@ -87,6 +88,7 @@ source_urls:
 | RRI National Emergency Communications Response Plan (2020) | `Knowledge Libraries/Communications/Sample Comms Plans/RRI-NECRP-2020-8-1-Final-Approved.pdf` | How organized ham traffic nets activate and pass messages |
 | Shortwave Radio 101 | `Knowledge Libraries/Communications/Ham Radio protocols/Shortwave Radio 101.pdf` | Shortwave bands and listening basics |
 | LoRa Communication Project folder | `LoRa Communication Project/` | Household Meshtastic/T-Beam hardware data, Reticulum manual, printable cases |
+| Signs, Signals and Symbols (Beard, 1918) | `Survival Library (disorganized)/Books/Survival/Bushcraft/Beard, Daniel Carter - The American Boys' Book of Signs, Signals and Symbols (1918).pdf` | Semaphore, heliograph, smoke and distress codes |
 
 Not recommended / gaps: "Radio Monitoring – a How-to Guide" (image-only scan, no text), "Family Communications Plan" PDF (scanned, no text), "Radio Amateur's Handbook" (1922, historical), the 9/11 Commission Report and a Bluetooth chip datasheet (misfiled into this domain).
 

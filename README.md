@@ -11,9 +11,9 @@
 
 <p align="center">
   <img alt="maturity" src="https://img.shields.io/badge/maturity-researched-1E88E5?style=flat-square"/>
-  <img alt="notes" src="https://img.shields.io/badge/subject_notes-185-43A047?style=flat-square"/>
-  <img alt="sources" src="https://img.shields.io/badge/official_sources-209-8E24AA?style=flat-square"/>
-  <img alt="conflicts" src="https://img.shields.io/badge/guidance_conflicts-~106-E53935?style=flat-square"/>
+  <img alt="notes" src="https://img.shields.io/badge/notes-277-43A047?style=flat-square"/>
+  <img alt="sources" src="https://img.shields.io/badge/sources-220-8E24AA?style=flat-square"/>
+  <img alt="conflicts" src="https://img.shields.io/badge/guidance_conflicts-135-E53935?style=flat-square"/>
   <img alt="library" src="https://img.shields.io/badge/library-43%2C543_files-78909C?style=flat-square"/>
   <img alt="private" src="https://img.shields.io/badge/repo-private-546E7A?style=flat-square"/>
 </p>
@@ -203,7 +203,7 @@ brainstein audit . --json                          # maturity + 51-item rubric
 | `brainstein validate` | ⚠️ one false positive: its secret scanner flags a CPSC recall URL ("…Ri**sk-of-Serious-Injury**…") |
 
 **Known gaps**
-- Library text extraction was partial when the first synthesis wave ran; a second pass is planned.
+- Library text extraction is complete (23,021 files); two synthesis passes have run.
 - About 180 scanned PDFs need OCR.
 - djvu, zip/rar, `.accdb` and `.pbix` files are not yet supported.
 - Some CDC, Ready.gov and FEMA pages refuse automated fetches.

@@ -52,3 +52,9 @@ Related: [[Hot]] | [[Index]] | [[Dashboard]]
 - Tags simplified to plain subject tags (`scripts/normalize_tags.py`). Graph colors are set by subject.
 - Private household notes are added under `wiki/private/` (excluded from packaging).
 
+## 2026-12-09 — Second pass after full extraction
+
+- Extraction finished: 23,021 files with text.
+- Workers deepened notes with page-cited material and added 24 source notes. Ledger now has 220 sources; [[Guidance Conflict Register]] has 135 entries.
+- Node Card and Graph Glyphs Obsidian plugins added (see `tools/`).
+

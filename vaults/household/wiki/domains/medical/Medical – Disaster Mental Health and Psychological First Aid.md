@@ -70,6 +70,13 @@ Low mood after a catastrophe is common and natural; strong group support helps m
 - `library: Survival Library (disorganized)/Books/⁄pdf⁄Books⁄Mental health⁄/Anxiety & Depression Workbook for Dummies - Charles H. Elliot, Laura L. Smith.pdf` — self-help CBT workbook (not yet extracted).
 - The DSM-5 and clinical depression texts in the same folder are professional references, not household guides.
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Psychosocial Issues - MD0549.pdf` — Army subcourse on psychosocial issues for medical personnel (not mined in detail).
+- `library: Survival Library (disorganized)/Books/⁄pdf⁄Books⁄Mental health⁄/Diagnostic and Statistical Manual of Mental Disorders 5th Edition - American Psychiatric Association.pdf` — DSM-5 (2013): diagnostic criteria — professional reference only, not a self-help tool.
+- `library: Survival Library (disorganized)/Books/⁄pdf⁄Books⁄Mental health⁄/Cognitive Therapy for Chronic and Persistent Depression - Richard G. Moore, Anne Garland.pdf` — Clinician-level CBT text; useful background for a trained helper.
+
 ## Current official guidance
 
 - SAMHSA, Disaster Distress Helpline (1-800-985-5990): https://www.samhsa.gov/find-help/disaster-distress-helpline

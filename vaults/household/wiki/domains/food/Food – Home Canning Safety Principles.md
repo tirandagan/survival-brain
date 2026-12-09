@@ -61,6 +61,9 @@ Open-kettle canning, processing jars in a conventional oven, microwave or dishwa
 - library: Knowledge Libraries/Food/Canning (20)/Canning Foods.pdf p.17, p.26 — oven canning dangerous (jars burst; food does not reach 240°F); aspirin cannot replace heat treatment.
 - library: Knowledge Libraries/Food/Canning (20)/Using and Caring for Your Pressure Canner.pdf p.3 — PNW 421: low-acid processing is based on 240°F.
 - library: Knowledge Libraries/Food/Canning (20)/Every Step in Canning.pdf p.4, p.20, p.26 — 1920 book; see conflicts below and [[Food Source – Every Step in Canning (1920)]].
+- library: Survival Library (disorganized)/Books/Survival/Self-Reliance/Food & Water/⁄pdf⁄Books⁄Survival⁄Self-Reliance⁄Food_and_Water⁄Preserving⁄/Complete_Guide_to_Home_Canning-Nutrition.pdf p.1 — complete USDA *Complete Guide to Home Canning*, Agriculture Information Bulletin No. 539 (1994 USU electronic copy) — all guides in one file; superseded by the 2015 revision.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄/Complete Book of Home Preserving.pdf p.7, p.313, p.464 — *Ball Complete Book of Home Preserving* (2006): pressure canner required for non-acidified vegetables, meat, poultry, fish; pickling raises low-acid ingredients to pH 4.6 or lower; botulism glossary entry. Tested commercial recipes consistent with USDA principles.
+- library: Knowledge Libraries/Homesteading & Farming/The Prepper’s Canning & Preserving Bible (Books 1 to 5).pdf p.131–132, p.162 — *The Prepper's Canning & Preserving Bible* (2022 compilation): low-acid foods require pressure canning; no butter/fat in home-canned products; higher altitude = longer processing.
 
 ## Current official guidance
 

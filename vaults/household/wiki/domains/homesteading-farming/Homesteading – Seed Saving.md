@@ -59,6 +59,7 @@ Source: University of Illinois Extension, How to Save Seeds (https://extension.i
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Saving Your Own Vegetable Seeds.pdf p.16 — carrot seed requires two years and a cold period.
 - library: Knowledge Libraries/Homesteading & Farming/The Encyclopedia of country living.pdf p.201 — Emery's "Saving Seeds" section.
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Basic Seed Saving.pdf — scanned/no text (gap).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Seeds⁄/saving seeds.pdf p.10–11, p.16 — *Saving Seeds* (author not shown in the extracted text; cites Garden Way titles, 1980s era): self-pollinators rarely need isolation; biennials; dry seed thoroughly (it gives 8–15% storage moisture, wetter than AVRDC's 7–8% — dry toward the lower figure for long storage).
 
 ## Current official guidance
 

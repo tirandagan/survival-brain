@@ -30,7 +30,7 @@ source_urls:
 
 | Publication | Date | In library | Notes |
 |---|---|---|---|
-| FM 21-76 *Survival* | June 1992 | Full PDF (scanned, **no text**) | The classic. Superseded. |
+| FM 21-76 *Survival* | June 1992 | Full PDF scanned (no text), **plus a text copy as FM 21-76 / MCRP 3-02F** in Survival Library | The classic. Superseded. Its snakebite note (incision and suction) is dangerous. |
 | **FM 3-05.70** *Survival* | 17 May 2002 | Yes (two identical copies) | "This publication supersedes FM 21-76, June 1992" (p.3). The library copy carries a 2003 restricted-distribution marking. |
 | ATP 3-50.21 *Survival* | 18 Sep 2018 | **No** | Active per APD. The APD record's "supersedes" field is blank, so the link from FM 3-05.70 is inferred, not confirmed. |
 | FM 21-76-1 *Survival, Evasion, and Recovery* (multiservice) | June 1999 | Yes (two files) | Pocket SER guide, "Approved for public release" |

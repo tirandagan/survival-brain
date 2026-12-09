@@ -74,6 +74,11 @@ MedlinePlus says that if medical help is not available and the limb looks abnorm
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Wound Care/First Aid and Management of Minor Injuries.pdf p.1, p.11 (PDF pages)` — expedition chapter: bone and joint problems, warning that prolonged splinting causes stiffness.
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.13 (PDF page)` — lists fracture/dislocation reduction and immobilisation as austere skills to learn.
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Treating Fractures in the Field - MD0533.pdf p.3–4 (PDF pages)` — Army subcourse: spinal immobilisation, traction splints, wire-ladder, SAM, pneumatic and improvised splints — training material for medics; traction splinting is a trained skill.
+
 ## Current official guidance
 
 - MedlinePlus, Broken bone (reviewed 1/14/2026): https://medlineplus.gov/ency/article/000001.htm

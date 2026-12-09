@@ -23,6 +23,8 @@ related:
   - "[[NBC-EMP Hub]]"
   - "[[Water Hub]]"
   - "[[Food Hub]]"
+  - "[[Source – Bosnia Siege Survivor Accounts (SHTF School)]]"
+  - "[[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]"
 source_urls:
   - "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance"
   - "https://www.ready.gov/space-weather"
@@ -75,8 +77,14 @@ Go-bags, 2 weeks of meds, water treatment, cash, paper maps, radio.
 
 ## Library sources
 
-- Not yet extracted (page refs pending): library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/Avoiding EMP Damage.pdf`, library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/EMP System Engineering Requirements.pdf`, library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/⁄pdf⁄Books⁄Survival⁄Self-Reliance⁄General⁄/McBay, Aric - Tools for Gridcrash in the Wake.pdf`.
+- library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/Avoiding EMP Damage.pdf` is scanned, with no text. library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/EMP System Engineering Requirements.pdf` is extracted but is an engineering specification, not household guidance (NBC-EMP worker's scope). library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/⁄pdf⁄Books⁄Survival⁄Self-Reliance⁄General⁄/McBay, Aric - Tools for Gridcrash in the Wake.pdf` is extracted but not reviewed here.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.5 — "Faraday Bags" under nuclear-kit hardening (practitioner).
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/SHTF School Introduction.pdf` p.2 and library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/One Year in Hell.pdf` p.5, p.8 — a year without utilities: rainwater collected and boiled; deaths "mostly from bad water"; latrines dug; hygiene supplies as valuable as food. Unverified narrative — see [[Source – Bosnia Siege Survivor Accounts (SHTF School)]].
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` p.20 — long-duration priorities: one-year food plan, 2 weeks of water (14 gal/person) plus a purifier, garden seeds. See [[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]].
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Becoming_Self-Sufficient_for_Six_Months.pdf` p.8 — fuel storage for a dual-fuel camp stove (about two gallons a month at an hour a day); p.11 — kerosene lamps for lighting. Any fuel-burning lamp or stove indoors needs CO alarms and ventilation; see [[Scenario – Extended Power Outage]].
 
 ## Current official guidance
 

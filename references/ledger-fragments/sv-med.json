@@ -980,5 +980,101 @@
   "notes": [
    "Medical – First Aid Priorities and Shock"
   ]
+ },
+ {
+  "title": "Animal bites - self-care",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000734.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Rinse bite 3-5 minutes with mild soap and warm running water",
+   "See a provider within 24 hours for any bite that breaks the skin; right away for bites to neck, head, face, hand, fingers or feet",
+   "Tetanus shot if none in 5 years; rabies shot right after a bite can protect; report strays/wild animals to animal control"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection"
+  ]
+ },
+ {
+  "title": "Animal Bites (health topic)",
+  "url": "https://medlineplus.gov/animalbites.html",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Clean the wound with soap and water as soon as possible"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection"
+  ]
+ },
+ {
+  "title": "Flu: What To Do If You Get Sick",
+  "url": "https://www.cdc.gov/flu/takingcare/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Stay home until symptoms improve and fever-free 24 hours without fever reducers",
+   "Go to the emergency room for emergency warning signs; not for mild illness",
+   "No aspirin/salicylates for anyone 18 or younger with flu"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Flu Treatment",
+  "url": "https://www.cdc.gov/flu/treatment/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Prescription antivirals work best started within two days of symptoms"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "What to Do After a Tick Bite",
+  "url": "https://www.cdc.gov/ticks/after-a-tick-bite/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Remove with fine-tipped tweezers close to the skin, steady even pressure, no twisting",
+   "Do not use petroleum jelly, heat or nail polish",
+   "See a doctor for rash or fever within several weeks"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection"
+  ]
  }
 ]

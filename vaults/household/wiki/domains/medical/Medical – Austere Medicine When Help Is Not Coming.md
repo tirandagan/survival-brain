@@ -94,6 +94,16 @@ See [[Medical – Dental Emergencies]], [[Medical – Emergency Childbirth]] (us
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Military & War EMED/USMC Wilderness Medicine Course.pdf` — USMC Mountain Warfare Training Center student handbook (2002): wilderness assessment, hypothermia/rewarming, burns, altitude.
 - Scanned (no text, gap): `Survival Library (disorganized)/Books/Survival/Bush Medicine/Coffee, Hugh L. - Ditch Medicine, Advanced Field Procedures for Emergencies (1993).pdf`; `US Army Special Forces Medical Handbook.pdf`.
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Nursing Fundamentals I - MD0905.pdf` — Army nursing fundamentals subcourse — bed care, hygiene, positioning; with MD0906 (Nursing Fundamentals II) and MD0531 (Taking Vital Signs) it is the best library material for day-to-day nursing of a bedbound person.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Cardiopulmonary Resuscitation (CPR) - MD0532.pdf p.18 (PDF page)` — normal adult breathing rate 12–20 per minute (consistent with standard references) — useful baseline for the vital-signs log.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Surgery⁄/EWSH.pdf p.1 (PDF page)` — *Emergency War Surgery*, Third United States Revision (2004, chapter PDFs Chp1–Chp34 in the same folder, incl. Chp3 Triage) — surgeon-level reference; triage concepts transfer to mass-casualty household events.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/Hospital Corpsman - NAVEDTRA 14295.pdf` — Navy Hospital Corpsman course (Aug 2000): broad first aid, patient care and supply lists for a trained household medic; some outdated items (e.g., tourniquet "last resort").
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Emergency Medicine, First Aid⁄/Disaster and Trauma.pdf p.1 (PDF page)` — eMedicine *Disaster and Trauma* eBook (early 2000s, ~1,600 pages): clinician articles on trauma, terrorism, biological and radiological injury.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Injury Mechanisms⁄/Blast Injuries Essentials - CDC.pdf p.1 (PDF page)` — CDC: "Expect half of all initial casualties to seek medical care over a one-hour period"; less injured arrive first — useful for planning a household's response to a nearby explosion.
+
 ## Current official guidance
 
 - CDC, Emergency Wound Care After a Natural Disaster: https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf

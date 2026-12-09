@@ -18,6 +18,7 @@ related:
   - "[[Food – Home Canning Safety Principles]]"
   - "[[Food – Root Cellars and Cold Storage]]"
   - "[[Food Source – USU Food Storage in the Home (1995)]]"
+  - "[[Food Source – Hagan Prudent Food Storage FAQ (1998)]]"
 source_urls:
   - "https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home"
   - "https://extension.usu.edu/preserve-the-harvest/food-storage-packaging"
@@ -68,11 +69,27 @@ Sources: library: Knowledge Libraries/Food/Food Storage (24)/Food Shelf Life Rec
 - Home-canned: unsealed lid, bulging lid, spurting liquid, mold, off odor — discard without tasting (botulism risk; see [[Food – Home Canning Safety Principles]]).
 - Dry goods: insects, moisture, mold, rancid smell.
 
+## Can-defect classes (second pass)
+
+The U.S. Army veterinary food-inspection course classifies container defects as **critical** (may be unsafe), **major** or **minor** (library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Food Containers - MD0708.pdf p.45). For a household:
+
+| Defect | What you see | Action |
+|---|---|---|
+| Swell (soft or hard), springer, flipper | Bulging end(s); an end pops out when the other is pressed or when struck | Critical when caused by microbial/chemical action — discard unopened (library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Food Containers - MD0708.pdf p.48–49) |
+| Leaker | Seepage, stains, sticky can | Discard |
+| Pitted rust | Rust that does not wipe off | Major — inspect closely for leaks; use soon or discard (library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Food Containers - MD0708.pdf p.51) |
+| Seam dents | Dent on the rim/double seam | Discard (FDA damaged-can rule) |
+
+Hagan's food-storage FAQ gives the household rule in capitals: if the can is bulging, leaking, smells bad, or spews liquid when opened, throw it out — safely, away from children and animals (library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.49).
+
 ## Library sources
 
 - library: Knowledge Libraries/Food/Food Storage (24)/Food Shelf Life Recommendations.pdf p.1–4 — date-code keys and manufacturer shelf life (1999–2002 era).
 - library: Knowledge Libraries/Food/Food Storage (24)/Storage in the Home.pdf p.6 — quality deterioration, enzymes and microbes.
 - library: Knowledge Libraries/Food/Food Storage (24)/One Year Emergency Food Supply For One Adult.pdf p.5 — FIFO compromise.
+- library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Food Containers - MD0708.pdf p.45, p.48–49, p.51 — U.S. Army Medical Department course MD0708 *Food Containers*: defect classes, swells, springers, flippers, pitted rust.
+- library: Knowledge Libraries/Food/Food Storage (24)/Food Storage for Survival.pdf p.49, p.89 — Hagan FAQ: spoiled-can rule; shelf lives of common storage foods (see [[Food Source – Hagan Prudent Food Storage FAQ (1998)]]).
+- library: Survival Library (disorganized)/Books/Survival/Survival/Food and Water/Food and Water Storage/Food Storage Cooking School - FN503.PDF p.9 — USU *Food Storage Cooking School* (FN 503): "use it or lose it" self-assessment of how old stored staples are and how often they are used.
 
 ## Current official guidance
 

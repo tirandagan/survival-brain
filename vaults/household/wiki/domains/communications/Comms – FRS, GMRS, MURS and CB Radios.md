@@ -62,6 +62,7 @@ FCC rule text cited via Cornell LII mirror of 47 CFR.
 - library: Knowledge Libraries/Communications/Comm plan white papers/Disaster Communications.pdf p.1–13 (FRS/GMRS/MURS/CB for emergency managers; FRS ch 1 scheme; ARES/RACES as primary volunteer resource)
 - library: Knowledge Libraries/Communications/Sample Comms Plans/Personal-Emergency-Communications-Plan-Final.pdf p.10 (FRS/GMRS/CB/ham methods; capacity limits)
 - library: Knowledge Libraries/Communications/Sample Comms Plans/prepper_and_survivalist_frequency_list_333_plan.pdf p.1 (prepper frequency list — see conflicts)
+- library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.138–140 (two-way radio expectations, batteries)
 
 ## Current official guidance
 
@@ -78,6 +79,10 @@ FCC rule text cited via Cornell LII mirror of 47 CFR.
 
 - Knowledge Libraries/Communications/Sample Comms Plans/Personal-Emergency-Communications-Plan-Final.pdf p.10: GMRS licence "$90" — **outdated** (now $35/10 years; FCC sets fees annually).
 - Knowledge Libraries/Communications/Sample Comms Plans/prepper_and_survivalist_frequency_list_333_plan.pdf p.1 lists CB "freeband" 27.368, 27.378 and 27.425 MHz, 33.400 MHz low-band VHF, European PMR446 (446.03125 MHz), marine and SAR frequencies and ham frequencies as if open to preppers — **dangerous** advice for unlicensed users (illegal transmission; interferes with licensed/public-safety users). Use only FRS/MURS/CB channels without a licence. See [[Comms – Radio Check-in Schedules (3-3-3 and Similar)]].
+
+## Second pass – realistic range
+
+- Don't believe the range on the package: multi-mile claims assume nothing between the radios; trees and buildings cut real range sharply (library: Knowledge Libraries/Survival Skills, Books/Jim Cobb - Prepper's long-term survival guide _ food, shelter, security, off-the-grid power and more life-saving strategies for self-sufficient living.pdf p.138). Test your family radios at your actual meeting-place distances.
 
 ## Related
 

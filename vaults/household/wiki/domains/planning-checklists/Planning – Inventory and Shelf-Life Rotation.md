@@ -21,6 +21,8 @@ related:
   - "[[Food Hub]]"
   - "[[Water Hub]]"
   - "[[Medical Hub]]"
+  - "[[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
@@ -59,6 +61,13 @@ Restock within a week; record what was used — it shows what you actually need.
 - library: `Knowledge Libraries/00 Checklists/Food storage Shopping List.pdf` p.1–28 — food and non-food inventory sheets with "Amount on Hand / Amount Needed / Purchases to be Made" columns.
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Family Preparedness Handbook.pdf` p.9 (inventory the 72-hour kit every 90–180 days), p.15 (rotate food, water, batteries and medicines at least every 3–6 months). Stricter than CDC's 6 months; either works.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.6 — food storage tools (food-grade buckets, Mylar, oxygen absorbers).
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.20 — rotate stored water bottles every 6 months; p.23 — check radio batteries every 6 months.
+- library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/Spigarelli, Jack A. - Crisis Preparedness Handbook (2002).pdf` p.15 (rotation principle), p.32–33 — inventory fields: goal, on hand, replacement date, location. See [[Source – Crisis Preparedness Handbook (Spigarelli, 2002)]].
+- library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/LDS Preparedness Manual.pdf` p.21 — "first in, first out"; p.156 — shelf life and self-discharge by battery chemistry (primary lithium longest); p.104 — a shelf-life table for staples (see [[Food Hub]]).
+- library: `Knowledge Libraries/Health & Medicine/Disease Management/Diabetes Disaster Guidelines.pdf` p.2 — check medical supplies every 2–3 months.
 
 ## Current official guidance
 

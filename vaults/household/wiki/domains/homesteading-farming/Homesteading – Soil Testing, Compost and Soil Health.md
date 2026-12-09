@@ -17,10 +17,12 @@ related:
   - "[[Homesteading – Backyard Chickens]]"
   - "[[Food Hub]]"
   - "[[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]]"
+  - "[[Homesteading Source – SARE Building Soils for Better Crops]]"
 source_urls:
   - "https://extension.msstate.edu/agriculture/soils/soil-testing/how-collect-soil-sample"
   - "https://www.epa.gov/recycle/composting-home"
   - "https://www.fs.usda.gov/nac/topics/soil-health.php"
+  - "https://www.sare.org/resources/building-soils-for-better-crops/"
 ---
 # Homesteading – Soil Testing, Compost and Soil Health
 
@@ -52,6 +54,14 @@ Keep it as moist as a wrung-out sponge and turn or aerate it. EPA notes backyard
 - Compost, aged manure from herbivores and poultry (age or compost it before use on vegetables), legume cover crops, wood ash in small amounts on acid soils (it raises pH), and leaf mold.
 - Rabbit and chicken manure are valuable; keep fresh manure off crops eaten raw.
 
+## Organic matter and practices (second pass)
+
+- A typical agricultural soil has only **1–6% organic matter**, yet it affects almost every soil property; it consists of living organisms, fresh residues and well-decomposed humus (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf p.20).
+- SARE's soil-building toolkit: animal manures and cover crops, residue management, rotations, compost, reduced tillage, avoiding compaction, and better nutrient management (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf p.11).
+- Hot composting is driven by heat-loving (thermophilic) microbes; balance carbon-rich and nitrogen-rich materials — Solomon tabulates C:N ratios from about 14:1 (false acacia leaves) to 60+:1 (poplar) (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Compost and  manure⁄/Organic-Gardeners-Composting-by-Steve-Solomon.pdf p.19, p.26). Bacteria thrive in compost piles even above 130°F (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf p.26).
+- Manure on annual crops is best applied just before tillage so it is incorporated quickly (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf p.94); compost or age manure before using it near vegetables eaten raw (practitioner food-safety margin).
+- SARE (USDA's Sustainable Agriculture Research and Education program) now publishes a 4th edition of this book (https://www.sare.org/resources/building-soils-for-better-crops/); the library copy is the 2nd edition. See [[Homesteading Source – SARE Building Soils for Better Crops]].
+
 ## Library sources
 
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Soil (8)/Know Your Soil.pdf p.1 — interpreting soil tests; organic matter's role.
@@ -59,12 +69,15 @@ Keep it as moist as a wrung-out sponge and turn or aerate it. EPA notes backyard
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Soil (8)/Building Soil Organic Matter With Organic Amendments.pdf — organic amendments (2002-era).
 - library: Knowledge Libraries/Food/Food Production - Gardening (103)/Growing Vegetables in the Home Garden.pdf p.5, p.8 — liming, soil tests, fertilizer placement.
 - library: Knowledge Libraries/Homesteading & Farming/The Encyclopedia of country living.pdf p.240–242 — soil texture, layers, soil foodweb testing (see [[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]]).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄landmanagement⁄/Building Soils for Better Crops.pdf p.11, p.20, p.26, p.94 — SARE *Building Soils for Better Crops* (2nd ed., c. 2000) (see [[Homesteading Source – SARE Building Soils for Better Crops]]).
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Farming+gardening⁄Gardening⁄Compost and  manure⁄/Organic-Gardeners-Composting-by-Steve-Solomon.pdf p.19, p.26 — Steve Solomon, *Organic Gardener's Composting*: C:N tables, thermophilic composting.
 
 ## Current official guidance
 
 - Mississippi State Extension, How to Collect a Soil Sample: https://extension.msstate.edu/agriculture/soils/soil-testing/how-collect-soil-sample
 - EPA, Composting at Home: https://www.epa.gov/recycle/composting-home
 - USDA National Agroforestry Center, Soil Health: https://www.fs.usda.gov/nac/topics/soil-health.php
+- SARE (USDA NIFA-funded), Building Soils for Better Crops, 4th edition: https://www.sare.org/resources/building-soils-for-better-crops/
 
 ## Conflicts with legacy guidance
 

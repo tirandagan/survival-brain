@@ -18,7 +18,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 ---
 # Library – Survival Books - Tracking
 
-**Collection:** `Survival Books / Tracking` · **files:** 1 · **size:** 87.6 KB · **tiers:** T1 1 · **text extracted:** 0 (at generation time)
+**Collection:** `Survival Books / Tracking` · **files:** 1 · **size:** 87.6 KB · **tiers:** T1 1 · **text extracted:** 1 (at generation time)
 
 ## Tier
 - Deep tier: extracted and synthesized into subject notes.
@@ -35,7 +35,7 @@ pdf 1
 
 | Title | Type | Size | Text | Library path |
 |---|---|---|---|---|
-| (article) Curtis, Rick - OA Guide to Animal Tracking | pdf | 87.6 KB | — | `Survival Library (disorganized)/Books/Survival/Tracking/(article) Curtis, Rick - OA Guide to Animal Tracking.pdf` |
+| (article) Curtis, Rick - OA Guide to Animal Tracking | pdf | 87.6 KB | ok | `Survival Library (disorganized)/Books/Survival/Tracking/(article) Curtis, Rick - OA Guide to Animal Tracking.pdf` |
 
 ## Related
 [[Library Map]] · [[Index]] · [[Bushcraft Hub]]

@@ -26,6 +26,8 @@ source_urls:
   - "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
   - "https://medlineplus.gov/ency/article/000982.htm"
   - "https://www.cdc.gov/natural-disasters/response/index.html"
+  - "https://www.cdc.gov/flu/takingcare/index.html"
+  - "https://www.cdc.gov/flu/treatment/index.html"
 ---
 
 # Medical – Sanitation, Hygiene and Diarrheal Disease
@@ -65,6 +67,14 @@ If tap water is unsafe, do not use it to drink, brush teeth, wash dishes, wash h
 
 **Get care urgently for** (general clinical rule of thumb; MedlinePlus lists the severe dehydration signs above): signs of severe dehydration, blood in the stool, high fever, severe dehydration, an infant or frail older adult with diarrhoea, diarrhoea lasting more than a couple of days, or suspected cholera (profuse watery diarrhoea during an outbreak).
 
+## Caring for someone with flu or another infection at home (second pass)
+
+- **Stay home** until symptoms are better overall and there has been no fever for at least 24 hours without fever-reducing medicine (CDC, Flu: What To Do If You Get Sick, Aug 2024). Most contagious in the first 3 days.
+- **Separate room, one caregiver:** keep the sick person in a separate, well-ventilated room and assign one person to care for them (library: Pandemic Flu Citizens Guide p.27, p.36 — practitioner). Handwashing and covering coughs and sneezes (CDC); a mask on the sick person is an optional extra precaution (CDC).
+- **Fluids:** sick people dehydrate easily — keep fluids going and watch for weakness, dry mouth, dizziness, reduced urine (Citizens Guide p.40; MedlinePlus dehydration signs above).
+- **Medicines:** no aspirin or salicylate products for anyone 18 or younger with flu (CDC). Prescription antivirals work best started within two days of symptoms — call a clinician early for high-risk people (CDC, Flu Treatment).
+- **Emergency warning signs → emergency room** (CDC); use phone advice or hotlines for mild illness so ERs stay free (CDC; HHS Pandemic Influenza Plan p.197).
+
 ## Dead bodies and disease
 
 The WHO/PAHO disaster manual in the library explains that the belief that corpses cause epidemics after natural disasters is a **myth**; hasty mass graves and cremation without identification are harmful (library: Management of Dead Bodies p.9; myths chapter p.72). Use gloves and handwashing when handling remains, and leave recovery to authorities where possible.
@@ -75,6 +85,16 @@ The WHO/PAHO disaster manual in the library explains that the belief that corpse
 - `library: Knowledge Libraries/Health & Medicine/Hygiene and Sanitation/How To Prevent Cholera.pdf p.2–3 (PDF pages)` — community cholera prevention; "the most important treatment for cholera is oral rehydration" (consistent with CDC).
 - `library: Knowledge Libraries/Health & Medicine/Hygiene and Sanitation/Base Camp Hygiene And Health.pdf p.1 (PDF page)` — expedition camp hygiene routines ("Be obsessional about camp hygiene").
 - `library: Knowledge Libraries/Health & Medicine/Hygiene and Sanitation/Management of Dead Bodies.pdf p.9, p.72 (PDF pages)` — PAHO/WHO Disaster Manual No. 5 (2004).
+
+
+### Second-pass library additions
+
+- `library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/HHS Pandemic Influenza Plan.pdf p.197, p.310, p.313 (PDF pages)` — HHS plan (Nov 2005): flu hotlines triage whether to stay home or seek care; households may be asked to take temperatures once or twice daily.
+- `library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Pandemic Flu Citizens Guide.pdf p.27, p.36, p.40 (PDF pages)` — Mid-Peninsula Citizen's Preparedness Committee guide (v1.5, Nov 2007): isolate the sick person in a separate well-ventilated room, assign one caregiver, keep medical histories, watch for dehydration (practitioner).
+- `library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Face Masks.pdf p.1 (PDF page)` — Interim public health guidance on facemasks and respirators in community settings during an influenza pandemic (2000s): notes "Very little information is available" on their effectiveness at the time.
+- `library: Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/Isolation Planning.pdf p.1 (PDF page)` — Annex checklist for setting up an isolation area (institutional scale).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/Preventive Medicine Services - FM 4-02-17.pdf` — FM 4-02.17 Preventive Medicine Services (Aug 2000): military medical threat and field preventive medicine (not mined in detail).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf` — Army field-hygiene subcourse (complements FM 21-10).
 
 ## Current official guidance
 

@@ -74,6 +74,8 @@ source_urls:
 - [[Source – Generator Load Chart]]
 - [[Source – Wire Sizes and Maximum Length Determination]]
 - [[Source – Lightning Surge Protection]]
+- [[Source – A Guide to Residential Wood Heating (NRCan, 2002)]]
+- [[Source – Home Heating in an Emergency]]
 
 ## Best books in the library
 
@@ -89,6 +91,8 @@ source_urls:
 | Lightning Surge Protection | `Knowledge Libraries/Electrical/Lightning (5)/Lightning Surge Protection.pdf` | How strikes damage systems; single-point grounding |
 | Lightning Facts – Seconds Count | `Knowledge Libraries/Electrical/Lightning (5)/Lightning Facts Seconds Count to Measure Distance.pdf` | Flash-to-bang distance, 30-minute rule |
 | FEMA Emergency Gasifier (1989) | `Knowledge Libraries/Alternative Energy/Gasifiers (6)/FEMA Emergency Gasifier.pdf` | Wood-gas engines in a petroleum emergency — with hazards chapter (advanced/caution) |
+| A Guide to Residential Wood Heating (NRCan 2002) | `Knowledge Libraries/Homesteading & Farming/Wood Heat (8)/Residential Wood Heating.pdf` | Wood-stove installation, chimneys, creosote, detectors |
+| Home Heating in an Emergency | `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf` | Plan emergency heat for one room; pipes, water, sanitation |
 
 Excluded from recommendations: "Practical Guide to Free Energy Devices" and "Is A Gravity Generator Practical" (folklore physics); misfiled items in this catalog domain (Windows assembly tutorial, MikroTik/networking decks, Windows Defender talk, eyeglass-scratch article, EIA power statistics) are not energy guidance.
 

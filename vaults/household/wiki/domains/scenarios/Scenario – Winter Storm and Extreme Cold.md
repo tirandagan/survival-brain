@@ -21,6 +21,7 @@ related:
   - "[[Energy Hub]]"
   - "[[Shelter Hub]]"
   - "[[Medical Hub]]"
+  - "[[Source – Top Ten Myths of Emergency and Disaster Preparedness]]"
 source_urls:
   - "https://www.ready.gov/winter-weather"
   - "https://www.weather.gov/safety/winter-ww"
@@ -84,6 +85,10 @@ Medicines, warm layers and blanket, phone + charger, ID, snacks/water, pet suppl
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Montana Winter Survival Manual.pdf` p.19 (car kit), p.21 ("STAY IN THE CAR!"), p.22 (clear the exhaust), p.32 (home outage prep) — see [[Source – Montana Take-Along Winter Survival Handbook]].
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Winter Power Failure.pdf` p.6, p.8 (protect plumbing: drain pipes, antifreeze in traps) — see [[Source – Winter Power Failures Self-Help Advice]].
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Home Heating In An Emergency.pdf` p.3 — heat the smallest space; bed with covers is the warmest place.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Top Ten Myths Of Emergency And Disaster Preparedness.pdf` p.4 — don't eat snow or ice (it lowers body temperature and wastes energy); melt and boil it. Alcohol increases heat loss. This agrees with NWS winter-during.
 
 ## Current official guidance
 

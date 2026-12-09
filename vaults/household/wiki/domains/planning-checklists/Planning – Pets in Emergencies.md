@@ -19,6 +19,7 @@ related:
   - "[[Planning – Drills and Exercises]]"
   - "[[Planning – Rally Points and Family Communication]]"
   - "[[Scenarios Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html"
   - "https://www.cdc.gov/radiation-emergencies/response/get-inside.html"
@@ -55,6 +56,10 @@ source_urls:
 
 - library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Preparing Your Pets for Emergencies.pdf` p.2 — two pet kits (stay-at-home and evacuation); collar with rabies and ID tags at all times; a backup leash, collar and ID tag.
 - library: `Knowledge Libraries/00 Checklists/TruePrepper - BOB, Food, Survival, Nuclear.pdf` p.6 — "Pet Food" on the survival food list.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.16 — "DO NOT leave pets behind!"; take a secure carrier and leash; emergency shelters may not accept pets unless they are service animals. Includes tips for livestock.
 
 ## Current official guidance
 

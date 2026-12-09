@@ -69,6 +69,11 @@ Water bottle, medicines (cooler for refrigerated meds), ID, phone + charger, lig
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.4 — water and food supplies list.
 - library: `Knowledge Libraries/Survival Skills, Books/General Survival Guides and Manuals (27)/Desert Awareness.pdf` (11 pp, extracted) — hot-environment outdoor survival; not household-focused, so no page refs adopted.
 
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Heat Exhaustion And Heat Stroke Symptoms.pdf` p.1–4 — heat exhaustion vs heat stroke symptoms; cool fluids and sports drinks for heat exhaustion; no alcohol rubs; rest in the cool and avoid strenuous activity at the hottest time of day. Medical details belong to [[Medical Hub]].
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/How To Prepare For Any Disaster.pdf` p.33 — gives heat thresholds ("above 99", "around 102 degrees") that match no official source; use NWS and Ready.gov's body temperature above 103°F for heat stroke.
+
 ## Current official guidance
 
 - https://www.ready.gov/heat

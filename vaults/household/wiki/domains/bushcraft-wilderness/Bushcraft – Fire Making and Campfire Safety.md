@@ -35,6 +35,8 @@ source_urls:
 2. "Use alternatives to campfires during periods of high fire danger, even if there are no restrictions" (USFS). A stove is usually better.
 3. Use an existing ring if there is one (Leave No Trace; [NPS](https://www.nps.gov/articles/leave-no-trace-seven-principles.htm)).
 
+**Why NJ is strict:** the NJ State Hazard Mitigation Plan describes the Pine Barrens as "one of the most hazardous wildland fuel types in the nation" and records that "An illegal campfire in Wharton State Forest led to a significant wildfire that burned 15,000 acres" ([NJ SHMP §4.12 Wildfire](https://nj.gov/njoem/mitigation/pdf/2024-mit/SHMP_FEMA_V2_PDF/17_Section_4_12_Wildfire.pdf)). NJ campfires in or near woodland need a Forest Fire Service permit, and fire-danger stages can ban them. That page is script-rendered and could not be read directly, so check with the NJ Forest Fire Service before every campfire.
+
 ## Site (Smokey Bear / USFS program)
 
 - Existing metal ring or rock circle preferred. Otherwise dig a pit about **1 ft deep**.
@@ -85,6 +87,7 @@ Fire in an enclosed shelter can cause **carbon monoxide poisoning** (FM 3-05.70 
 **Seek professional care when available.** Any first-aid content here bridges the gap to medical care. It does not replace it. See the [[Medical Hub]].
 
 ## Current official guidance
+- [NJ State Hazard Mitigation Plan 2024, §4.12 Wildfire](https://nj.gov/njoem/mitigation/pdf/2024-mit/SHMP_FEMA_V2_PDF/17_Section_4_12_Wildfire.pdf)
 
 - [Smokey Bear – Campfire Safety](https://smokeybear.com/en/prevention-how-tos/campfire-safety) (USFS / NASF / Ad Council program)
 - [USDA Forest Service – Fire](https://www.fs.usda.gov/visit/know-before-you-go/fire)

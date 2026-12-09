@@ -82,6 +82,8 @@ source_urls:
 - [[Source – US Army Field Manuals for First Aid and Hygiene]]
 - [[Source – The Ship's Medicine Chest and Medical Aid at Sea (2003)]]
 - [[Source – WHO Monographs and PDR for Herbal Medicines]]
+- [[Source – US Army Medical Course and Navy Hospital Corpsman Manuals]] (second pass)
+- [[Source – Legacy Offline Medical Reference Set (T1M)]] (second pass)
 
 ## Best books in the library
 
@@ -98,6 +100,8 @@ source_urls:
 | USMC Wilderness Medicine Course (2002) | `Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Military & War EMED/USMC Wilderness Medicine Course.pdf` | Wilderness assessment, hypothermia, altitude, burns |
 | WHO Monographs on Selected Medicinal Plants (Vols 1–4) | `Knowledge Libraries/Health & Medicine/Alternative Medicine/Who Monographs On Selected Medicinal Plants Vol 2.pdf` (and Vols 3, 4; Vol 1 failed extraction) | Honest clinical-vs-traditional evidence framing for herbs |
 | Management of Dead Bodies in Disaster Situations (PAHO/WHO, 2004) | `Knowledge Libraries/Health & Medicine/Hygiene and Sanitation/Management of Dead Bodies.pdf` | Mass-fatality handling; corpses-cause-epidemics myth |
+| US Army Medical Course subcourses (MD/IS series) | `Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/` | Curriculum for a household medic: vital signs, nursing, wounds, fractures, hygiene (resuscitation outdated) |
+| HHS Pandemic Influenza Plan (Nov 2005) + Pandemic Flu Citizen's Guide (2007) | `Knowledge Libraries/Health & Medicine/Medical Topics/Pandemics/` | Home isolation, one caregiver, temperature monitoring, hotlines |
 | Diabetes Disaster Guidelines | `Knowledge Libraries/Health & Medicine/Disease Management/Diabetes Disaster Guidelines.pdf` | Diabetes go-kit and insulin storage |
 
 **Also in the library:** a large offline medical-reference HTML set (≈26,600 files under `Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/`), including an **old snapshot** of MedlinePlus encyclopedia and drug pages and a PDR data dump — useful offline but **superseded** by current MedlinePlus; also the Gale Encyclopedia of Surgery, Emergency War Surgery, the Coast Guard Medical Manual and the Hospital Corpsman manual (professional references). *Ditch Medicine* and the *US Army Special Forces Medical Handbook* are scanned PDFs with no extractable text. Drug-synthesis and pharmaceutical-manufacturing titles in the set are deliberately excluded from this hub.

@@ -18,6 +18,7 @@ related:
   - "[[Medical Hub]]"
   - "[[Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)]]"
   - "[[Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)]]"
+  - "[[Homesteading Source – MAAREC Beekeeping Basics]]"
 source_urls:
   - "https://extension.psu.edu/beekeeping-basics"
   - "https://pollinators.psu.edu/assets/uploads/documents/A-Quick-Reference-Guide-to-Honey-Bee-Parasites-Pests-Predators-and-Diseases.pdf"
@@ -37,6 +38,13 @@ source_urls:
 7. **Mites:** monitor regularly (alcohol wash or sugar roll) and treat by your Extension's integrated pest management guidance (https://pollinators.psu.edu/assets/uploads/documents/A-Quick-Reference-Guide-to-Honey-Bee-Parasites-Pests-Predators-and-Diseases.pdf; library: Knowledge Libraries/Homesteading & Farming/Beekeeping (45)/Parasitic Mites of Honey Bees.pdf p.1).
 8. **Winter:** leave enough honey; reduce entrances; protect from wind.
 
+## From MAAREC *Beekeeping Basics* (second pass)
+
+- Because Varroa and tracheal mites are now so widespread, **assume your colonies have mites** — active mite control is necessary for colony survival (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf p.28).
+- One queen per colony; she may lay up to 250,000 eggs a year (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf p.5).
+- Swarm prevention in spring includes moving capped brood up and re-inspecting in **7–10 days** to destroy new queen cells (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf p.31).
+- Equipment: most U.S. beekeepers use Langstroth hives; plan hive bodies, protective gear, smoker, hive tool and honey-handling equipment (library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf p.9). See [[Homesteading Source – MAAREC Beekeeping Basics]].
+
 ## Safety
 
 - Anyone with a known bee-sting allergy should not keep bees; keep an epinephrine plan per a physician's direction ([[Medical Hub]]).
@@ -50,6 +58,7 @@ source_urls:
 - library: Knowledge Libraries/Homesteading & Farming/Beekeeping (45)/Best Management Practices for Safe Urban Beekeeping.pdf p.1–3 — NYC Beekeepers Association urban practices.
 - library: Knowledge Libraries/Homesteading & Farming/Beekeeping (45)/ — 45 titles incl. top-bar and Warré hive plans.
 - library: Knowledge Libraries/Homesteading & Farming/The Encyclopedia of country living.pdf p.2381–2394 — Emery's bee section.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄animal farming⁄beekeeping⁄/beekeeping basics.pdf p.5, p.9, p.28, p.31 — MAAREC (Mid-Atlantic Apiculture Research and Extension Consortium, Penn State/USDA cooperating) *Beekeeping Basics* (see [[Homesteading Source – MAAREC Beekeeping Basics]]).
 
 ## Current official guidance
 

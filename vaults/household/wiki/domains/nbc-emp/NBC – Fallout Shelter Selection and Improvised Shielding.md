@@ -19,6 +19,7 @@ related:
   - "[[Food Hub]]"
   - "[[Medical Hub]]"
   - "[[Energy Hub]]"
+  - "[[Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022)]]"
 source_urls:
   - "https://remm.hhs.gov/nuclearexplosion.htm"
   - "https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf"
@@ -56,12 +57,24 @@ At least 24 hours when possible, then follow official instructions (HHS REMM). C
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/The Family Fallout Shelter MP-15.pdf p.2–17 (family fallout shelter plans, 1959)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/FEMA Protection In The Nuclear Age.pdf p.9, p.19–27 (shelter types and stay times, 1985)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/Radiological Defense Officers Course Manual.pdf p.34–54 (protection factors)
+- library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.75–76 (adequate shelter, materials)
+- library: Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA_Home Fallout Survival Shelter Plan H-12-1 WW Construction Guide.pdf p.1–2 (FEMA H-12-1 home fallout shelter, PF ≥40)
+- library: Knowledge Libraries/Home and Shelter Construction/Self-Contained Underground Shelters for Defense Against NBC Warfare.pdf p.1–13 (underground NBC shelter engineering)
 
 ## Current official guidance
 
 - HHS REMM – Shielding by buildings from fallout and blast: https://remm.hhs.gov/nuclearexplosion.htm
 - FEMA – Planning Guidance for Response to a Nuclear Detonation (adequate shelter): https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf
 - Ready.gov – Nuclear Explosion: https://www.ready.gov/nuclear-explosion
+
+## Second pass – what counts as "adequate" shelter (FEMA 2022) and more shelter plans
+
+- **Adequate shelter** cuts the dose by a factor of **10 or more**: basements, centers of large multistory buildings, parking garages and tunnels. **Cars and other vehicles are not adequate** because they lack dense shielding (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.75).
+- **Good shielding materials:** concrete, brick, stone and earth. Wood, drywall and thin sheet metal shield little on their own, **but many layers add up** — a central room behind several drywall partitions can be adequate (p.75).
+- **Even minimally protective shelters outside the DRZ may be enough** (p.75); how long to stay in a poor shelter before moving is covered in [[NBC – Nuclear Detonation – Get Inside, Stay Inside, Stay Tuned]].
+- **FEMA H-12-1 (June 1980), Home Fallout Shelter:** an outside reinforced-concrete shelter for homes without basements, designed for a **protection factor of at least 40** (the minimum standard for public shelters) and six adults; its roof can serve as a patio (library: Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA_Home Fallout Survival Shelter Plan H-12-1 WW Construction Guide.pdf p.1–2). Use it as a reference design; a structural engineer and permits are needed.
+- **Self-contained underground NBC shelters:** an engineering paper on prefabricated fiberglass shelters with air filtration, water, toilet and decontamination shower (library: Knowledge Libraries/Home and Shelter Construction/Self-Contained Underground Shelters for Defense Against NBC Warfare.pdf p.1–13). This is background for high-end builds, not a household procedure.
+- "Plans for Expedient Fallout Shelters" (library: Knowledge Libraries/Home and Shelter Construction/Plans for Expedient Fallout Shelters.pdf) is a scan with almost no extractable text, so it is listed as a gap.
 
 ## Related
 

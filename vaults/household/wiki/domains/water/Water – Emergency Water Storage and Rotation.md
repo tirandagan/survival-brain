@@ -19,6 +19,8 @@ related:
   - "[[Medical Hub]]"
   - "[[Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)]]"
   - "[[Food – Building a Household Food Supply]]"
+  - "[[Water Source – When Technology Fails (Stein, 2000)]]"
+  - "[[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]"
 source_urls:
   - "https://deq.utah.gov/ddw/emergency-water-storage"
   - "https://www.fcs.uga.edu/extension/preparing-an-emergency-food-supply-storing-water-supplies"
@@ -78,6 +80,8 @@ Water heater tank (turn off power/gas first; drain from the bottom valve), ice c
 - library: Knowledge Libraries/Food/Food Storage (24)/Storage in the Home.pdf p.3 — USU: water can be stored 5+ years in suitable containers.
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Emergency Water Supply.pdf p.1 — storage basics.
 - library: Knowledge Libraries/Survival Skills, Books/Water (50)/Water Purification (29)/Water Treatment.pdf p.3 — two-week supply, food-grade containers.
+- library: Survival Library (disorganized)/Books/Survival/Farming, Animal Raising/⁄pdf⁄Books⁄Survival⁄Farming, Animalraising, Homesteading⁄Homesteading⁄/Stein, Mathew - When Technology Fails - A Manual for Self Reliance and Planetary Survival (2000).pdf p.45, p.64, p.82 — Stein (2000): 1 gallon per person per day; 14 gallons per person for two weeks; a 55-gallon drum covers a family of four for two weeks of drinking water; most containers burst if frozen (see [[Water Source – When Technology Fails (Stein, 2000)]]).
+- library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Infantry Field Hygiene - IN0487.pdf p.45 — Army planning figure of up to four gallons of drinking water per soldier per day in heat (see [[Water Source – US Army Infantry Field Hygiene IN0487 (1995)]]).
 
 ## Current official guidance
 

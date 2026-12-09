@@ -20,6 +20,7 @@ related:
   - "[[Shelter Hub]]"
   - "[[Medical Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.ready.gov/chemical"
   - "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html"
@@ -60,10 +61,23 @@ Go-bags, meds, phone, pets; keep car windows and vents closed while driving out.
 
 **Linked hubs:** [[NBC-EMP Hub]], [[Shelter Hub]], [[Medical Hub]] (primary) · [[Water Hub]], [[Food Hub]], [[Energy Hub]], [[Communications Hub]], [[Security Hub]], [[Navigation Hub]] · [[Planning Hub]] · [[Scenarios Hub]]
 
+## Conflicts with legacy guidance
+
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` p.8–9 and FEMA's 2011 brochure (library: `Survival Library (disorganized)/Books/Survival/Self-Reliance/Emergency Preparedness/FEMA__Preparing_Makes_Sense, Get Ready Now__Brochure (2011).pdf` p.2) treat sealing the room with tape and plastic as routine. Current Ready.gov: seal gaps **only if local officials advise**. Verdict: outdated. Logged in `references/conflicts/sv-plan.md`.
+
 ## Library sources
 
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.3 — plastic sheeting, duct tape, scissors.
-- Not yet extracted (page refs pending): library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Chemical, Biological, Radiological Incident Handbook.pdf`, library: `Knowledge Libraries/Military Manuals/Terrorism (4)/FEMA Terrorism.pdf`.
+- Extracted, outside this subject (not reviewed here): library: `Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Chemical, Biological, Radiological Incident Handbook.pdf` (NBC-EMP worker), library: `Knowledge Libraries/Military Manuals/Terrorism (4)/FEMA Terrorism.pdf` (military-manuals).
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Health & Medicine/Medical Topics/Chemical Emergency/Chemical Emergencies.pdf` (NDEC *Chemical Emergency*):
+  - p.5 — symptoms of toxic exposure (difficulty breathing; eye, skin or throat irritation; headache; dizziness; clumsiness).
+  - p.8 — at the scene, call 911 and stay upstream, uphill and upwind.
+  - p.9 — when sheltering, fill bathtubs and close the house water intake.
+  - p.10 — evacuation: take the kit, pack bare essentials such as medications, follow official routes.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/It's A Disaster - Disaster Preparedness, Prevention.pdf` p.32–35 — hazmat chapter; outdoors get at least ½ mile away, upwind (p.34).
 
 ## Current official guidance
 

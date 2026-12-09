@@ -20,6 +20,7 @@ related:
   - "[[Planning – Documents, Cash and Insurance]]"
   - "[[Communications Hub]]"
   - "[[Navigation Hub]]"
+  - "[[Source – It's A Disaster (Liebsch)]]"
 source_urls:
   - "https://www.cdc.gov/floods/safety/index.html"
   - "https://www.cdc.gov/earthquakes/safety/index.html"
@@ -59,6 +60,12 @@ Name, DOB, medical conditions/meds, out-of-area contact (name, phone), local con
 
 - library: `Knowledge Libraries/00 Checklists/Disaster Supplies Checklists.pdf` p.5 (printed p.199) — emergency contact list; "Map of the area and phone numbers of places you could go".
 - library: `Knowledge Libraries/00 Checklists/Document.docx` (docx) — write the destination address/phone on paper in the bag.
+
+## Second-pass library evidence
+
+- library: `Knowledge Libraries/Communications/Sample Comms Plans/Personal-Emergency-Communications-Plan-Final.pdf` p.8 — during 9/11 voice calls failed and landlines jammed, but SMS text "can sometimes get through"; p.13 — two or three meeting places away from home, visited in advance with alternate routes; p.16–20 — a worked family scenario with hourly check-ins by text and radio and a meeting spot outside a cordoned-off neighbourhood.
+- library: `Knowledge Libraries/Survival Skills, Books/Disaster Preparation (30)/Fires/LA Fire Department Emergency Preparedness.pdf` p.9 — a family **message drop** location for leaving notes if separated.
+- library: `Knowledge Libraries/Survival Skills, Books/Urban Survival (17)/Urban Preparation Kit Part I On Body Kit.pdf` p.6 — carry paper sheets with emergency, coworker and neighbour phone numbers.
 
 ## Current official guidance
 

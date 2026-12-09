@@ -26,6 +26,7 @@ source_urls:
   - "https://www.cdc.gov/carbon-monoxide/about/index.html"
   - "https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html"
   - "https://www.ready.gov/carbon-monoxide-poisoning"
+  - "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality"
 ---
 
 # Energy – Generator Safety and Carbon Monoxide
@@ -69,6 +70,10 @@ Generator exhaust contains carbon monoxide, which you cannot see or smell; in a 
 ## Conflicts with legacy guidance
 
 - Knowledge Libraries/Alternative Energy/Generators (12)/The Case For A Generator based Electrical System.pdf p.2 describes a permanently sheltered generator in a shed with exhaust piped to a buried drum muffler. Current CPSC guidance says never run generators in sheds or partially enclosed spaces; a purpose-built, code-compliant generator enclosure is a different thing from an improvised shed. Treat the article as **outdated** for household practice.
+
+## Second pass – EPA confirmation
+
+- EPA's indoor-air guidance repeats the rule: never use a portable generator inside homes, garages, crawlspaces, sheds or similar areas, because CO builds up quickly and can linger for hours after shutdown. Its symptom list includes headache, dizziness, confusion, nausea and "flu-like symptoms that clear up after leaving home" — a useful household clue (EPA: https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality).
 
 ## Related
 

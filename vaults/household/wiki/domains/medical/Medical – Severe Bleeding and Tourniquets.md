@@ -69,6 +69,13 @@ ACS Stop the Bleed teaches three actions: "Use your hands to apply direct pressu
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.180 (PDF page)` — notes that direct pressure, elevation and/or a tourniquet stop most bleeding; discusses haemostatic dressings (2005, practitioner).
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.27, p.33 (PDF pages)` — tourniquet listed in personal/tactical and home kits.
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Self-Aid and Buddy-Aid - IS0821.pdf p.131 (PDF page)` — "Do not loosen the tourniquet once it is in place"; loosening restarts bleeding and may cause fatal shock (consistent with current guidance).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/Hospital Corpsman - NAVEDTRA 14295.pdf p.173–174 (PDF pages)` — Hospital Corpsman (2000): "Use a tourniquet only as a last resort" (outdated) but "Don't loosen a tourniquet after it has been applied" (still valid).
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/(MM) Wilderness Medicine Course (2002).pdf p.53 (PDF page)` — USMC Mountain Warfare Training Center: tourniquets encouraged under fire, then removed and replaced by direct pressure "when feasible" — a combat-medic protocol, not lay practice.
+
 ## Current official guidance
 
 - MedlinePlus, Bleeding (tourniquet section): https://medlineplus.gov/ency/article/000045.htm
@@ -84,6 +91,8 @@ ACS Stop the Bleed teaches three actions: "Use your hands to apply direct pressu
 | A buddy should release the tourniquet every 10–15 minutes for 1–2 minutes | Medical Emergencies.pdf p.6 | Current guidance: leave it on, record the time, hand over to medical responders (MedlinePlus); releasing restarts blood loss | dangerous |
 | Expedition-medicine chapter: tourniquet "should be released every [–] minutes" (number lost in extraction) | First Aid and Management of Minor Injuries.pdf p.10 | Leave on, record time, hand over (MedlinePlus); FM 4-25.11 (2002) p.48 also says do not loosen | dangerous |
 | Pressure points, elevation and "digital ligation" as standard steps | Medical Emergencies.pdf p.3–5 | Current lay guidance is direct pressure, packing, tourniquet (Stop the Bleed; MedlinePlus) | outdated |
+| Tourniquet "only as a last resort" | Hospital Corpsman NAVEDTRA 14295 (2000) p.173–174 | Stop the Bleed: tourniquet is a core action for life-threatening limb bleeding | outdated |
+| After care under fire, remove the tourniquet and control bleeding with direct pressure when feasible | USMC Wilderness Medicine Course (2002) p.53 | Lay rescuers leave it on and hand over to medical personnel (MedlinePlus; FM 4-25.11 p.48) | outdated |
 
 ## Related
 

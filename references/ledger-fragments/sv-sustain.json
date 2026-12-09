@@ -24,6 +24,8 @@
       "Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)",
       "Water Source – Hesperian Water for Life (2005)",
       "Water Source – Survival Water Purification (Jiyani)",
+      "Water Source – US Army Infantry Field Hygiene IN0487 (1995)",
+      "Water Source – When Technology Fails (Stein, 2000)",
       "Water – Boil-Water Advisory and Outage Checklist",
       "Water – Disinfection Methods",
       "Water – Emergency Water Storage and Rotation",
@@ -396,6 +398,7 @@
       "Removing oxygen increases botulism risk for moist foods"
     ],
     "notes": [
+      "Food Source – Hagan Prudent Food Storage FAQ (1998)",
       "Food – Dehydrating Fruits, Vegetables and Jerky",
       "Food – Packaging Dry Goods for Long-Term Storage",
       "Food – Shelf Life and Rotation"
@@ -421,6 +424,7 @@
     ],
     "notes": [
       "Food Hub",
+      "Food Source – Hagan Prudent Food Storage FAQ (1998)",
       "Food Source – LDS Preparedness Manual (2011)",
       "Food Source – USU Food Storage in the Home (1995)",
       "Food – Building a Household Food Supply",
@@ -771,6 +775,7 @@
       "NRCS soil-health principles: diversity, less disturbance, living roots, cover, livestock integration"
     ],
     "notes": [
+      "Homesteading Source – SARE Building Soils for Better Crops",
       "Homesteading – Permaculture and Food Forests",
       "Homesteading – Soil Testing, Compost and Soil Health"
     ]
@@ -910,6 +915,7 @@
     ],
     "notes": [
       "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+      "Homesteading Source – MAAREC Beekeeping Basics",
       "Homesteading – Beekeeping Basics",
       "Homesteading – Seasonal Garden and Livestock Checklist"
     ]
@@ -930,6 +936,7 @@
     ],
     "notes": [
       "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+      "Homesteading Source – MAAREC Beekeeping Basics",
       "Homesteading – Beekeeping Basics"
     ]
   },
@@ -985,6 +992,45 @@
     ],
     "notes": [
       "Homesteading – Meat Rabbits and Small Livestock"
+    ]
+  },
+  {
+    "title": "Ohio State University Extension — Gray Water Reuse (AEX-GW1)",
+    "url": "https://ohioline.osu.edu/factsheet/aex-gw1",
+    "publisher": "The Ohio State University Extension",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "water"
+    ],
+    "claims": [
+      "Disperse gray water within a few hours; treated systems store no longer than 24 hours",
+      "Food crops only if not root crops and edible portion does not contact gray water; keep 25 ft from exposed edible portions",
+      "Gray water pipes labeled nonpotable, do not drink"
+    ],
+    "notes": [
+      "Water – Finding Water at Home and Outdoors"
+    ]
+  },
+  {
+    "title": "SARE — Building Soils for Better Crops (4th edition page)",
+    "url": "https://www.sare.org/resources/building-soils-for-better-crops/",
+    "publisher": "Sustainable Agriculture Research and Education (USDA NIFA-funded)",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "homesteading-farming"
+    ],
+    "claims": [
+      "Current 4th edition of Building Soils for Better Crops: practical ecological soil management"
+    ],
+    "notes": [
+      "Homesteading Source – SARE Building Soils for Better Crops",
+      "Homesteading – Soil Testing, Compost and Soil Health"
     ]
   }
 ]

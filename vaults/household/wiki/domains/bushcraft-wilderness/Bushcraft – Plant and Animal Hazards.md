@@ -80,6 +80,8 @@ The steps above are first aid to bridge the gap to professional care. Where help
 
 - FM 3-05.70 (2002) — `library: Knowledge Libraries/Military Manuals/Military Survival Guides (9)/FM3-05-70 Survival May 2002.pdf` p.54–56 (bites and stings, snakebite), p.158 (hemlock misidentification), p.162 (Universal Edibility Test), p.174–190 (poisonous plants, dangerous animals), Appendices C–E (p.503–628). See [[FM 3-05.70 Survival (2002)]].
 - NCDOT *Reference Guide to Poisonous Snakes, Insects & Plants* (North Carolina) — `library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Foraging (19)/Poisonous Snakes, Insects & Plants (North Carolina).pdf` p.3–4. It covers Eastern pit vipers and has a good "what not to do" list.
+- FM 21-76 / MCRP 3-02F *Survival* (1992 text copy) — `library: Survival Library (disorganized)/Books/Survival/Survival/Survival - MCRP 3-02F FM 21-76.pdf` p.40–41: same snakebite list as FM 3-05.70, plus removing venom "by squeezing" and a note to make an incision and suction if care is over an hour away, with mouth suction as a last resort. **Dangerous. Do not follow.**
+- Kephart, *Camping and Woodcraft* (1910) — `library: Survival Library (disorganized)/Books/Survival/Bushcraft/Kephart, Horace - Camping & Woodcraft (1910).pdf` p.851: "a ligature promptly applied, and a free cutting and kneading of the wound". **Dangerous / historical.** See [[Camping and Woodcraft (Kephart, 1910)]].
 - *Dangerous Animals* — `library: Knowledge Libraries/Survival Skills, Books/Wilderness Survival (67)/Dangerous Animals.pdf` (28 pp).
 
 ## Current official guidance
@@ -97,6 +99,8 @@ The steps above are first aid to bridge the gap to professional care. Where help
 | Snakebite: "force fluids" | FM 3-05.70 p.56 | USFS: do not allow the person to eat or drink anything | **outdated** |
 | Snakebite: "identify, kill and bring (ONLY if safe to do so) offending snake" | NCDOT guide p.4 | USFS: leave snakes alone; do not handle | **dangerous**. Don't approach the snake. |
 | Snakebite: keep pressure dressing / ACE bandage on until antivenom | NCDOT guide p.4 | USFS lists no pressure dressing and warns against tourniquets | **contested**. Follow 911/poison-center instructions. |
+| Snakebite: incision over each fang mark, then suction (mouth suction as last resort) if care is over 1 hour away | FM 21-76 (1992) text copy p.40–41 | USFS: do NOT cut the wound; do NOT suck out venom | **dangerous** |
+| Snakebite: "a ligature promptly applied, and a free cutting and kneading of the wound" | Kephart (1910) p.851 | USFS: no tourniquet, no cutting | **dangerous** |
 | Universal Edibility Test for unknown plants | FM 3-05.70 p.162 | No current official source endorses eating unidentified plants | **contested**. Last resort only; see Food Hub. |
 
 ## Related

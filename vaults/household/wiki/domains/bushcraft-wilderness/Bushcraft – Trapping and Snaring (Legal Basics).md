@@ -52,6 +52,15 @@ FM 3-05.70 lists what to look for (p.127):
 
 Uses for a household: spotting deer paths and the ticks they bring, avoiding bear and coyote activity, finding water in a survival setting (in deserts "all trails lead to water", FM 3-05.70 p.90), and learning wildlife for hunting under a license.
 
+## Tracking basics (from the SAS Tracking Handbook)
+
+Barry Davies' *SAS Tracking Handbook* (2014) gives the standard vocabulary ([[SAS Tracking Handbook (Davies, 2014)]]):
+- **Ground sign**: footprints in soft ground. **Bottom sign**: below knee height, such as grass pushed in one direction. **Top sign**: above knee height, such as a broken branch someone grabbed (p.39–40).
+- **Transference and discoloration**: mud or water carried onto dry surfaces, dew knocked off leaves. These help show age and direction (p.39, p.46).
+- What a trail can tell you: age, direction, number, speed, and whether movement was confident or cautious (p.86).
+- Animal tracking has its own chapter (ch.7, from p.179).
+- For a **missing family member**, call 911 first and let SAR lead. Don't search off-trail yourself (NPS Outdoor Emergency Plan). Davies notes a lost hiker will often "head downhill" (p.53).
+
 ## Emergency-only knowledge (what the library contains)
 
 - FM 3-05.70 ch.8 (p.126–150) covers simple snares, drag nooses, deadfalls and fishing devices for "an unarmed survivor or evader". It assumes a true life-or-death situation.

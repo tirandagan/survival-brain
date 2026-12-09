@@ -62,6 +62,10 @@ Shock is failure of blood flow to the organs, after bleeding, burns, severe infe
 - Sting or bite with face/mouth swelling or breathing trouble (anaphylaxis): call 911 and use the person's own epinephrine auto-injector if they carry one (MedlinePlus, Insect bites and stings).
 - Any shock signs, chest pain, stroke signs, major burns, suspected internal bleeding.
 
+## After explosions or crashes
+
+CDC's blast-injury fact sheet (library copy) warns that some injuries are hidden at first: blast lung signs "may be delayed up to 48 hrs", abdominal injuries "can be initially silent", and ruptured ear drums are the most common primary blast injury (library: Blast Injuries Essentials – CDC p.1–2). Anyone close to an explosion should be medically checked even if they look unhurt. Practitioner note: the same applies to high-speed crashes.
+
 ## Caveats
 
 - Lay rescuers should **not** spend time checking for a pulse; decide CPR on responsiveness and normal breathing (MedlinePlus CPR).
@@ -73,6 +77,13 @@ Shock is failure of blood flow to the organs, after bleeding, burns, severe infe
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Wound Care/First Aid and Management of Minor Injuries.pdf p.1 (PDF page)` — "Approach to the injured casualty", resuscitation, disorders of consciousness (expedition-medicine chapter; consistent with current priorities).
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Survival And Austere Medicine.pdf p.13 (PDF page)` — list of core skills an austere caregiver should learn (bandaging, wound cleaning, fracture immobilisation) — practitioner, 2005.
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Medical Emergencies.pdf p.2–6 (PDF pages)` — undated military survival-manual medicine chapter: blood-loss estimates and shock (p.2), "ABCs" order, airway and bleeding control (p.2–6). The most outdated text in the library — see the conflict tables in [[Medical – Severe Bleeding and Tourniquets]] and [[Medical – CPR, Choking and Recovery Position]].
+
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Injury Mechanisms⁄/Blast Injuries Essentials - CDC.pdf p.1–2 (PDF pages)` — CDC clinician fact sheet (in the library): blast lung signs may be delayed up to 48 h; abdominal injuries can be silent at first; ear-drum rupture is the most common primary blast injury.
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/Hospital Corpsman - NAVEDTRA 14295.pdf p.173–174 (PDF pages)` — Navy *Hospital Corpsman* training course (Aug 2000): shock signs, haemorrhage control (tourniquet as "last resort" is outdated — see bleeding note).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Self-Aid and Buddy-Aid - IS0821.pdf p.131 (PDF page)` — Army self-aid/buddy-aid subcourse (July 2000): tourniquet "should only be loosened by medical personnel".
 
 ## Current official guidance
 

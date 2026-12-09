@@ -639,5 +639,46 @@
     "notes": [
       "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
     ]
+  },
+  {
+    "title": "Carbon Monoxide's Impact on Indoor Air Quality (EPA)",
+    "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+    "publisher": "U.S. Environmental Protection Agency",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical"
+    ],
+    "claims": [
+      "Never use a portable generator inside homes, garages, crawlspaces or sheds; CO can linger for hours after shutdown",
+      "Unvented kerosene and gas space heaters and gas ranges are indoor CO sources; prefer vented heaters and proper kerosene fuel",
+      "CO symptoms include headache, dizziness, confusion, nausea and flu-like symptoms that clear after leaving home"
+    ],
+    "notes": [
+      "Energy – Generator Safety and Carbon Monoxide",
+      "Energy – Heating Without Grid Power"
+    ]
+  },
+  {
+    "title": "Burn Wise – Best Wood-Burning Practices (EPA)",
+    "url": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+    "publisher": "U.S. Environmental Protection Agency",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical"
+    ],
+    "claims": [
+      "Burn only dry, split wood seasoned at least six months, below 20% moisture; store outdoors off the ground with only the top covered",
+      "Never start a fire with gasoline, kerosene or charcoal starter"
+    ],
+    "notes": [
+      "Energy – Heating Without Grid Power",
+      "Source – A Guide to Residential Wood Heating (NRCan, 2002)"
+    ]
   }
 ]

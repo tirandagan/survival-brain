@@ -70,6 +70,13 @@ Stay out of the sun until healed, cool cloths or a cool bath, moisturizing lotio
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Medical Emergencies.pdf p.14 (PDF page)` — survival-manual field burn treatment (partly outdated, see conflicts).
 - Initial burn care for firefighters is also in the T1M set: `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Emergency Medicine, First Aid⁄/Initial_Burn_Care_-_An_Introduction_to_the_Care_of_Burn_Victims,_for_Firefighters.pdf` (not yet extracted).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Emergency Medicine, First Aid⁄/Initial_Burn_Care_-_An_Introduction_to_the_Care_of_Burn_Victims,_for_Firefighters.pdf p.4–5 (PDF pages)` — Firefighter burn-care primer (undated): smoke-inhalation signs (soot in phlegm, hoarse voice, singed nasal hair), cooling with cold running water at about 15°C (range 8–25°C).
+- `library: Survival Library (disorganized)/Books/Survival/Bush Medicine/(article) First Aid - Burns.pdf p.1 (PDF page)` — Short article: cool water, aloe for partial-thickness burns, "NEVER put ice on a burn" (consistent) — but claims full-thickness burns are "extremely painful" (see conflicts).
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄Surgery⁄/Chp28BurnInjuries.pdf` — *Emergency War Surgery* (3rd US revision, 2004) burn chapter — professional reference.
+
 ## Current official guidance
 
 - MedlinePlus, Burns (reviewed 4/9/2026): https://medlineplus.gov/ency/article/000030.htm
@@ -83,6 +90,7 @@ Stay out of the sun until healed, cool cloths or a cool bath, moisturizing lotio
 |---|---|---|---|
 | "Cool the burning skin with ice or water" | Medical Emergencies.pdf p.14 | Cool water, not ice water; never ice on severe burns; do not immerse severe burns in cold water (MedlinePlus) | outdated |
 | Dressings soaked in boiled tannic-acid solution (tea, bark, acorns) applied to burns | Medical Emergencies.pdf p.14 | Dry sterile or clean dressing only; no household remedies on severe burns (MedlinePlus) | folklore |
+| Full-thickness burns "are extremely painful" | (article) First Aid - Burns.pdf p.1 | MedlinePlus: pain is unrelated to burn depth; "The most serious burns can be painless" — do not judge severity by pain | dangerous |
 
 ## Related
 

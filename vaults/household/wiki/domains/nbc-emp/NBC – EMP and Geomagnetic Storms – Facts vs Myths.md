@@ -18,6 +18,7 @@ related:
   - "[[Energy – Power Outage Household Plan]]"
   - "[[Scenarios Hub]]"
   - "[[Water Hub]]"
+  - "[[Source – Planning Guidance for Response to a Nuclear Detonation (FEMA, 2022)]]"
 source_urls:
   - "https://www.swpc.noaa.gov/phenomena/geomagnetic-storms"
   - "https://www.swpc.noaa.gov/noaa-scales-explanation"
@@ -65,6 +66,7 @@ source_urls:
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/EMP System Engineering Requirements.pdf p.1–17 (EMP engineering requirements — engineering reference)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/Nuclear & Radiation/The Effects Of Nuclear War.pdf p.20–22 (1979 OTA overview incl. EMP)
 - library: Knowledge Libraries/Nuclear, Biological, and Chemical, EMP/EMP/Avoiding EMP Damage.pdf — scanned, no extractable text (gap)
+- library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.50, p.63, p.172–173 (EMP effects and resilience, FEMA 2022)
 
 ## Current official guidance
 
@@ -78,6 +80,14 @@ source_urls:
 ## Conflicts with legacy guidance
 
 - See also the "pole shift" lightning/EMP article flagged as folklore in [[Energy – Lightning and Surge Protection]].
+
+## Second pass – what FEMA 2022 says about EMP from a ground-level detonation
+
+- **Battery-operated equipment:** most will not be damaged; some may lose functionality and should work again after **power cycling** (turn off, then on). Equipment **plugged into wall outlets without a surge protector** may be damaged by power surges (library: Knowledge Libraries/Survival Skills, Books/Nuclear/Planning-Guidance-for-Response-to-Nuclear-Detonation-May-2022-FEMA.pdf p.63).
+- **Grid effects:** transformer damage is generally limited to a few miles from ground zero, but surges on power lines can damage unprotected plugged-in equipment **up to about 9 miles** away. Tripped breakers and relays can occur farther out along long power lines (p.50).
+- **Regional outages are likely** even where nothing is damaged; restoration in undamaged outlying areas may take minutes to hours. The key resilience measure is **backup power** (a generator and a UPS) (p.172).
+- **For critical gear:** use fast-acting, EMP-rated surge protective devices on power cords, **antenna lines** and data cables, and fiber optics or shielded cables where possible (p.173). High-altitude EMP and geomagnetic disturbances are covered in the guidance's appendix and are beyond household scope (p.173).
+- **Household reading:** unplug what you don't need, put sensitive electronics on surge protectors or UPSs, keep battery radios, and expect to power-cycle devices — see [[Energy – Power Outage Household Plan]].
 
 ## Related
 

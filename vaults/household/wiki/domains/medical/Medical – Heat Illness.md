@@ -73,6 +73,11 @@ Action:
 - `library: Knowledge Libraries/Health & Medicine/Survival Medicine Books, How-To & Videos/Books & Field Guides/Where There Is No Doctor.pdf p.128 (PDF page; book p.81)` — heat cramps, exhaustion and stroke (Hesperian 2011).
 - `library: Knowledge Libraries/Health & Medicine/Medical Topics/Medical Emergencies.pdf p.14–15 (PDF pages)` — survival-manual heatstroke: cool by immersion in a stream or dousing, cool compresses to neck, armpits and crotch (consistent in principle; IV fluids are a professional skill).
 
+
+### Second-pass library additions
+
+- `library: Survival Library (disorganized)/Books/Survival/Survival/Survival⁄Medicine/⁄pdf⁄Books⁄Survival⁄Medicine⁄US Army Medical Course⁄/US Army Medical Course - Environmental Injuries - MD0548.pdf p.54, p.60 (PDF pages)` — Army subcourse: soldiers "should not supplement" their diet with salt tablets (consistent with MedlinePlus); heat-stroke cooling by pouring water, fanning and cold-water limb massage.
+
 ## Current official guidance
 
 - CDC, Heat-Related Illnesses (what to look for / what to do): https://www.cdc.gov/disasters/extremeheat/pdf/Heat_Related_Illness.pdf
