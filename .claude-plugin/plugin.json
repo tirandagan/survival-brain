@@ -1,0 +1,21 @@
+{
+  "name": "survival-brain",
+  "version": "0.1.0",
+  "description": "Survival Brain Obsidian brain for survival skills, emergency preparedness, disaster response, self-reliance, and household resilience.",
+  "author": {
+    "name": "Tiran Dagan",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "homepage": "local-only",
+  "repository": "local-only",
+  "license": "Private - personal use",
+  "keywords": [
+    "survival-brain",
+    "obsidian",
+    "brain",
+    "survival"
+  ],
+  "skills": [
+    "./SKILL.md"
+  ]
+}

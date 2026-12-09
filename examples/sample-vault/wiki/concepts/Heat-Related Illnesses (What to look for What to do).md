@@ -1,0 +1,56 @@
+---
+type: "concept"
+title: "Heat-Related Illnesses (What to look for What to do)"
+domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
+status: "active"
+created: "2026-12-09"
+updated: "2026-12-09"
+tags:
+  - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
+  - "#type/concept"
+  - "#confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+  - "[[Index]]"
+  - "[[Dashboard]]"
+  - "[[CONVENTIONS]]"
+  - "[[Tag Taxonomy]]"
+  - "[[Source Intake Workflow]]"
+  - "[[Research Refresh Workflow]]"
+  - "[[Synthesis Workflow]]"
+  - "[[Reporting Workflow]]"
+  - "[[Source Manifest Guide]]"
+  - "[[Best Practices Kernel]]"
+  - "[[Health Scorecard]]"
+  - "[[Action Roadmap]]"
+  - "[[Weekly Report]]"
+  - "[[Approval Queue]]"
+source_urls:
+  - "https://www.cdc.gov/disasters/extremeheat/pdf/Heat_Related_Illness.pdf"
+---
+
+# Heat-Related Illnesses (What to look for What to do)
+
+## What It Says
+
+- Heat stroke: 103 F or higher, call 911, cool, do not give anything to drink
+- Heat exhaustion: cool place, loosen clothes, cool cloths, sip water; get help if vomiting or >1 hour
+
+## Source
+
+Source: [Heat-Related Illnesses (What to look for What to do)](https://www.cdc.gov/disasters/extremeheat/pdf/Heat_Related_Illness.pdf); type government; retrieved 2026-12-09; refresh_due 2027-03-09.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [references/canon/109-heat-related-illnesses-what-to-look-for-what-to-do.md](../../../../references/canon/109-heat-related-illnesses-what-to-look-for-what-to-do.md)
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

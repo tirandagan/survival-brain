@@ -1,0 +1,5145 @@
+{
+  "version": 1,
+  "status": "researched",
+  "domain": "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience",
+  "refresh_cadence": "quarterly for official agency guidance (FEMA/Ready.gov, CDC, USDA/NCHFP, Red Cross, HHS/REMM, FCC/ARRL); before any change to medical, water-treatment, food-preservation, or radiation guidance",
+  "rules": {
+    "researched_requires": [
+      "at least two captured sources for fast-moving or high-stakes domains",
+      "at least one official/primary source for lower-risk domains",
+      "retrieved dates, refresh_due dates, source_type, confidence, and claim coverage",
+      "no placeholder/example URLs"
+    ],
+    "accepted_primary_types": [
+      "official",
+      "primary",
+      "vendor",
+      "regulator",
+      "government",
+      "standards",
+      "standards-body",
+      "authority",
+      "api-docs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "36 CFR 2.1 Preservation of natural, cultural and archeological resources",
+      "url": "https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.1",
+      "publisher": "eCFR (National Park Service regulation)",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "In national parks, gathering natural products is prohibited unless the superintendent designates fruits/berries/nuts for personal use"
+      ],
+      "notes": [
+        "Bushcraft – Trapping and Snaring (Legal Basics)",
+        "Bushcraft Hub"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S001"
+    },
+    {
+      "title": "Campfire Safety (Smokey Bear)",
+      "url": "https://smokeybear.com/en/prevention-how-tos/campfire-safety",
+      "publisher": "USDA Forest Service / NASF / Ad Council (Smokey Bear program)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Drown, stir, drown, and feel to extinguish",
+        "Pit about 1 ft deep, 10-ft cleared diameter, 15 ft from tents/vegetation"
+      ],
+      "notes": [
+        "Bushcraft – Fire Making and Campfire Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S002"
+    },
+    {
+      "title": "Fire | Know Before You Go",
+      "url": "https://www.fs.usda.gov/visit/know-before-you-go/fire",
+      "publisher": "USDA Forest Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Campfire must be fully extinguished and cold to the touch before leaving",
+        "Check with the forest/ranger district for fire restrictions"
+      ],
+      "notes": [
+        "Bushcraft – Fire Making and Campfire Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S003"
+    },
+    {
+      "title": "How to remove a tick",
+      "url": "https://magazine.medlineplus.gov/article/how-to-remove-a-tick/",
+      "publisher": "NIH National Library of Medicine (MedlinePlus Magazine)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Tweezers close to skin, steady even pressure; don't twist or jerk"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S004"
+    },
+    {
+      "title": "Leave No Trace Seven Principles",
+      "url": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+      "publisher": "National Park Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Minimize campfire impacts; use established fire rings; keep fires small"
+      ],
+      "notes": [
+        "Bushcraft – Fire Making and Campfire Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S005"
+    },
+    {
+      "title": "NJ Hunting & Trapping Digest 2025-2026, trapping segment",
+      "url": "https://dep.nj.gov/wp-content/uploads/njfw/digest-hunting-and-trapping-2025-2026-segment-66-68.pdf",
+      "publisher": "NJ DEP Division of Fish & Wildlife",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Trapping license requires Trapper Education card; Snare Course card needed for cable restraints; minimum age 12"
+      ],
+      "notes": [
+        "Bushcraft – Trapping and Snaring (Legal Basics)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S006"
+    },
+    {
+      "title": "Outdoor Emergency Plan",
+      "url": "https://www.nps.gov/articles/gtgemergencyplan.htm",
+      "publisher": "National Park Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Retrace steps if safe; call 911; stay put unless immediate threat",
+        "Whistle; SOS flashlight pattern; Hug-a-Tree for children"
+      ],
+      "notes": [
+        "Bushcraft – Lost-Person Response (STOP)",
+        "Bushcraft – Signaling for Rescue"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S007"
+    },
+    {
+      "title": "Outsmarting Poison Ivy and Its Relatives (0767-2313P-MTDC)",
+      "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm07672313/index.htm",
+      "publisher": "USDA Forest Service MTDC",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Alternate method: rubbing alcohol within 10 minutes, then cold water without soap"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S008"
+    },
+    {
+      "title": "Poison ivy - oak - sumac rash",
+      "url": "https://medlineplus.gov/ency/article/000027.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Wash skin with soap and water, ideally within 30 minutes",
+        "Wash clothing/shoes; clean tools with dilute bleach or rubbing alcohol",
+        "Rash is not spread by blister fluid"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S009"
+    },
+    {
+      "title": "Snakes | Know Before You Go",
+      "url": "https://www.fs.usda.gov/visit/know-before-you-go/snakes",
+      "publisher": "USDA Forest Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Snakebite: call 911, keep bitten part still and just below heart level",
+        "Do NOT apply tourniquet, slash the wound, suck venom, apply ice, drink alcohol"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S010"
+    },
+    {
+      "title": "Tick Safety (Rocky Mountain NP)",
+      "url": "https://www.nps.gov/romo/planyourvisit/tick-safety.htm",
+      "publisher": "National Park Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Fine-tipped tweezers close to skin, pull upward steadily",
+        "Repellent with DEET or permethrin"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S011"
+    },
+    {
+      "title": "Ticks (Superior National Forest)",
+      "url": "https://www.fs.usda.gov/r09/superior/safety-ethics/ticks",
+      "publisher": "USDA Forest Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Remove ticks with fine-tipped tweezers, steady upward pressure, no twisting",
+        "Avoid folk remedies (hot matches, petroleum jelly, nail polish)",
+        "Treat clothing with permethrin"
+      ],
+      "notes": [
+        "Bushcraft – Plant and Animal Hazards"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S012"
+    },
+    {
+      "title": "Trapping Regulations - New Jersey Hunting (eRegulations)",
+      "url": "https://www.eregulations.com/newjersey/hunting/trapping-regulations",
+      "publisher": "NJ DEP Division of Fish & Wildlife (via eRegulations)",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "Coil-spring, longspring and jump (steel-jaw leghold) traps are prohibited in NJ",
+        "Cable restraints need relaxing locks; trapping banned in Delaware Water Gap NRA"
+      ],
+      "notes": [
+        "Bushcraft – Trapping and Snaring (Legal Basics)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S013"
+    },
+    {
+      "title": "Hiking Safety",
+      "url": "https://www.nps.gov/articles/hiking-safety.htm",
+      "publisher": "National Park Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "navigation-maps"
+      ],
+      "claims": [
+        "Plan ahead, tell someone your itinerary, carry the Ten Essentials"
+      ],
+      "notes": [
+        "Bushcraft – Lost-Person Response (STOP)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S014"
+    },
+    {
+      "title": "If You Get Lost",
+      "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+      "publisher": "USDA Forest Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "navigation-maps"
+      ],
+      "claims": [
+        "As soon as you realize you may be lost: stop, stay calm, stay put",
+        "Following a drainage downhill is a very last resort and dangerous"
+      ],
+      "notes": [
+        "Bushcraft – Lost-Person Response (STOP)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S015"
+    },
+    {
+      "title": "The Ten Essentials",
+      "url": "https://www.nps.gov/articles/10essentials.htm",
+      "publisher": "National Park Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "navigation-maps"
+      ],
+      "claims": [
+        "Carry the Ten Essentials (navigation, light, sun protection, first aid, knife, fire, shelter, extra food, extra water, extra clothes) on outings"
+      ],
+      "notes": [
+        "Bushcraft – Ten Essentials and Day Kit",
+        "Navigation – Map and Compass Basics"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S016"
+    },
+    {
+      "title": "During Extremely Cold Weather",
+      "url": "https://www.weather.gov/safety/cold-during",
+      "publisher": "National Weather Service (NOAA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Frostbite signs: redness/pain, white or grayish-yellow skin, firm/waxy skin, numbness",
+        "Hypothermia: body temperature below 95F; seek medical care"
+      ],
+      "notes": [
+        "Bushcraft – Weather Hazards Outdoors",
+        "Bushcraft – Wilderness Shelters"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S017"
+    },
+    {
+      "title": "Lightning Tips",
+      "url": "https://www.weather.gov/safety/lightning-tips",
+      "publisher": "National Weather Service (NOAA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "bushcraft-wilderness",
+        "shelter-construction"
+      ],
+      "claims": [
+        "If you hear thunder, move to a substantial building or hard-topped vehicle",
+        "Wait 30 minutes after last thunder; never shelter under an isolated tree"
+      ],
+      "notes": [
+        "Bushcraft – Weather Hazards Outdoors"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S018"
+    },
+    {
+      "title": "47 CFR 95.1705 GMRS individual licences and family operation",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.1705",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "GMRS licensees must be at least 18",
+        "A GMRS licensee may allow immediate family members (spouse, children, grandchildren, parents, grandparents, siblings, aunts, uncles, nieces, nephews, in-laws, step-relations) to operate"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios",
+        "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S019"
+    },
+    {
+      "title": "47 CFR 95.1767 GMRS transmitting power limits",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.1767",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "GMRS mobile/repeater/base output may not exceed 50 W on main channels; 5 W ERP on 462 MHz interstitials; 0.5 W ERP for handhelds on 467 MHz interstitials"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S020"
+    },
+    {
+      "title": "47 CFR 95.2763 MURS channel frequencies",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.2763",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "MURS uses 151.820, 151.880, 151.940, 154.570 and 154.600 MHz"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S021"
+    },
+    {
+      "title": "47 CFR 95.563 FRS channels",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.563",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "FRS has 22 channels at 462.5500-462.7250 and 467.5625-467.7125 MHz"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios",
+        "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S022"
+    },
+    {
+      "title": "47 CFR 95.567 FRS transmit power limit",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.567",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "FRS ERP may not exceed 0.5 W on channels 8-14 and 2.0 W on channels 1-7 and 15-22"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S023"
+    },
+    {
+      "title": "47 CFR 95.587 FRS additional requirements",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.587",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "FRS transmitters must have a non-removable integral antenna and transmit only on FRS channels"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S024"
+    },
+    {
+      "title": "47 CFR 95.963 CB channel frequencies",
+      "url": "https://www.law.cornell.edu/cfr/text/47/95.963",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "CB has 40 channels from 26.965 to 27.405 MHz; 27.368, 27.378 and 27.425 MHz are not CB channels"
+      ],
+      "notes": [
+        "Comms – FRS, GMRS, MURS and CB Radios",
+        "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S025"
+    },
+    {
+      "title": "47 CFR 97.113 Prohibited transmissions",
+      "url": "https://www.law.cornell.edu/cfr/text/47/97.113",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Amateur stations may not transmit messages encoded to obscure their meaning"
+      ],
+      "notes": [
+        "Comms – Amateur (Ham) Radio Licensing and Emergency Role",
+        "Comms – Meshtastic LoRa Mesh Network (Household Project)",
+        "Comms – Radio Procedures and Message Discipline"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S026"
+    },
+    {
+      "title": "47 CFR 97.119 Station identification",
+      "url": "https://www.law.cornell.edu/cfr/text/47/97.119",
+      "publisher": "FCC (47 CFR via Cornell LII)",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Amateur stations must transmit their call sign at the end of each communication and at least every 10 minutes during it"
+      ],
+      "notes": [
+        "Comms – Amateur (Ham) Radio Licensing and Emergency Role",
+        "Comms – Radio Procedures and Message Discipline"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S027"
+    },
+    {
+      "title": "47 CFR Part 97 - Amateur Radio Service (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97",
+      "publisher": "eCFR / FCC",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Sec. 97.403 lets an amateur station use any means of radiocommunication for immediate safety of life and protection of property when normal systems are unavailable"
+      ],
+      "notes": [
+        "Family Emergency Communication Plan"
+      ],
+      "workers": [
+        "orchestrator"
+      ],
+      "id": "S028"
+    },
+    {
+      "title": "Getting Licensed (ARRL)",
+      "url": "https://www.arrl.org/getting-licensed",
+      "publisher": "ARRL, the National Association for Amateur Radio",
+      "source_type": "practitioner",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Technician licence requires one 35-question exam and grants all amateur privileges above 30 MHz plus limited HF",
+        "General licence requires a further 35-question exam; Amateur Extra a 50-question exam",
+        "Exams are given in person and by remote video by Volunteer Examiners"
+      ],
+      "notes": [
+        "Comms – Amateur (Ham) Radio Licensing and Emergency Role"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S029"
+    },
+    {
+      "title": "Meshtastic FAQ",
+      "url": "https://meshtastic.org/docs/faq/",
+      "publisher": "Meshtastic project",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Latest beta firmware recommended for most users",
+        "On amateur bands encryption is illegal and call sign must be sent at least every 10 minutes",
+        "Europe has a 10% hourly duty-cycle limit"
+      ],
+      "notes": [
+        "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S030"
+    },
+    {
+      "title": "Meshtastic LilyGo T-Beam device page",
+      "url": "https://meshtastic.org/docs/hardware/devices/lilygo/tbeam/",
+      "publisher": "Meshtastic project",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "T-Beam 18650 holders fit only unprotected flat-top 18650 cells",
+        "Do not proceed unless an antenna is connected to avoid damaging the radio",
+        "Current T-Beams use SX1262 at 915 MHz; T-Beam 1W reaches about 32 dBm with AXP2101 power management"
+      ],
+      "notes": [
+        "Comms – T-Beam Hardware, Cases and Power",
+        "Comms – Household Comms Kit Checklist"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S031"
+    },
+    {
+      "title": "Meshtastic LoRa configuration",
+      "url": "https://meshtastic.org/docs/configuration/radio/lora/",
+      "publisher": "Meshtastic project",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "US region is 902.0-928.0 MHz",
+        "Default modem preset is LONG_FAST; nodes need identical region and preset to communicate",
+        "Max hops default 3, cannot exceed 7"
+      ],
+      "notes": [
+        "Comms – Meshtastic LoRa Mesh Network (Household Project)",
+        "Comms – T-Beam Hardware, Cases and Power"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S032"
+    },
+    {
+      "title": "Meshtastic channel configuration",
+      "url": "https://meshtastic.org/docs/configuration/radio/channels/",
+      "publisher": "Meshtastic project",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Channel 0 is the primary channel; secondary channels use their own name and pre-shared key (PSK) for encryption"
+      ],
+      "notes": [
+        "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S033"
+    },
+    {
+      "title": "Meshtastic user configuration (licensed operator)",
+      "url": "https://meshtastic.org/docs/configuration/radio/user/",
+      "publisher": "Meshtastic project",
+      "source_type": "primary",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "Enabling licensed (ham) mode sets the call sign and removes encryption"
+      ],
+      "notes": [
+        "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S034"
+    },
+    {
+      "title": "Multi-Use Radio Service (MURS)",
+      "url": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/multi-use-radio-service-murs",
+      "publisher": "FCC",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "MURS is license-free on five channels (151.820, 151.880, 151.940, 154.570, 154.600 MHz) at up to 2 watts; 151.940 MHz is not a designated emergency channel"
+      ],
+      "notes": [
+        "Family Emergency Communication Plan"
+      ],
+      "workers": [
+        "orchestrator"
+      ],
+      "id": "S035"
+    },
+    {
+      "title": "NOAA Weather Radio All Hazards",
+      "url": "https://www.weather.gov/nwr/",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "NWR broadcasts NWS warnings 24/7 and, with the FCC Emergency Alert System, all-hazards (chemical, AMBER, 911 outage) messages",
+        "NWR has more than 1,000 transmitters covering all 50 states and territories",
+        "NWR uses seven VHF frequencies 162.400-162.550 MHz"
+      ],
+      "notes": [
+        "Comms – NOAA Weather Radio and Emergency Alerts",
+        "Communications Hub"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S036"
+    },
+    {
+      "title": "NOAA Weather Radio brochure (NOAA/PA 94062)",
+      "url": "https://www.weather.gov/media/nwr/NWR_Brochure_NOAA_PA_94062.pdf",
+      "publisher": "NOAA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "SAME code numbers are available by calling 888-NWR-SAME (888-697-7263)",
+        "NWR broadcasts continuously 24 hours a day"
+      ],
+      "notes": [
+        "Comms – NOAA Weather Radio and Emergency Alerts"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S037"
+    },
+    {
+      "title": "Using NWR SAME",
+      "url": "https://www.weather.gov/nwr/usingsame",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "communications"
+      ],
+      "claims": [
+        "SAME receivers are programmed with 6-digit county codes; whole-county codes begin with zero",
+        "Programmed receivers sound a 1050 Hz tone before the message"
+      ],
+      "notes": [
+        "Comms – NOAA Weather Radio and Emergency Alerts",
+        "Comms – Household Comms Kit Checklist"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S038"
+    },
+    {
+      "title": "Safety Alert: Portable Generator Hazards (CPSC 5123, 2021)",
+      "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical"
+      ],
+      "claims": [
+        "Never run generators in homes, garages, basements, crawlspaces or sheds even with ventilation",
+        "Backfeeding by plugging a generator into a wall outlet risks electrocuting utility workers and neighbors",
+        "Use heavy-duty outdoor extension cords rated above the connected wattage with three-prong plugs",
+        "Store generator fuel outside living areas in labeled non-glass safety containers away from fuel-burning appliances",
+        "Turn off and let the generator cool before refueling"
+      ],
+      "notes": [
+        "Energy – Generator Safety and Carbon Monoxide",
+        "Energy – Connecting a Generator Safely (Transfer Switches and Backfeed)",
+        "Energy – Fuel Storage and Rotation",
+        "Energy – Generator Operation Checklist"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S039"
+    },
+    {
+      "title": "What to Know About Portable Generators (CPSC 468, 2022)",
+      "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical"
+      ],
+      "claims": [
+        "Operate portable generators outside only, at least 20 feet from the house, exhaust directed away",
+        "Install battery-operated or battery-backup CO alarms outside sleeping areas and on each floor; test monthly",
+        "Some newer generator models have CO shut-off and reduced emissions",
+        "Do not ignore a CO alarm: get outside, then call 911"
+      ],
+      "notes": [
+        "Energy – Generator Safety and Carbon Monoxide",
+        "Energy – Power Outage Checklist",
+        "Energy – Generator Operation Checklist",
+        "Energy – Power Outage Household Plan"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S040"
+    },
+    {
+      "title": "When the Power Goes Out, Keep Your Generator Outside (CDC fact sheet)",
+      "url": "https://stacks.cdc.gov/view/cdc/47902/cdc_47902_DS1.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical"
+      ],
+      "claims": [
+        "Never use a generator inside the home or garage even with doors and windows open",
+        "Use generators outside more than 20 feet from the home, doors and windows",
+        "Install battery-operated or battery-backup CO detectors near every sleeping area"
+      ],
+      "notes": [
+        "Energy – Generator Safety and Carbon Monoxide",
+        "Energy – Power Outage Household Plan",
+        "Energy – Heating Without Grid Power"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S041"
+    },
+    {
+      "title": "Lightning Myths (NWS)",
+      "url": "https://www.weather.gov/safety/lightning-myths",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical",
+        "communications"
+      ],
+      "claims": [
+        "A house is safe in a thunderstorm if you avoid corded phones, appliances, wiring, TV cables, computers, plumbing and metal doors/windows"
+      ],
+      "notes": [
+        "Energy – Lightning and Surge Protection"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S042"
+    },
+    {
+      "title": "Electric Power Transmission – space weather impacts (SWPC)",
+      "url": "https://www.swpc.noaa.gov/impacts/electric-power-transmission",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "energy-electrical",
+        "nbc-emp",
+        "scenarios"
+      ],
+      "claims": [
+        "Geomagnetically induced currents can saturate transformers, trip protection and cause blackouts",
+        "The 13 March 1989 storm caused a nine-hour blackout in Canada and a transformer loss",
+        "Geomagnetic storms induce currents in power grids and can disrupt power"
+      ],
+      "notes": [
+        "NBC – EMP and Geomagnetic Storms – Facts vs Myths",
+        "Scenario – EMP and Long-Term Grid-Down"
+      ],
+      "workers": [
+        "sv-grid",
+        "sv-plan"
+      ],
+      "id": "S043"
+    },
+    {
+      "title": "MSU Extension P4173 (PDF)",
+      "url": "https://extension.msstate.edu/sites/default/files/document/2026-02/P4173_web.pdf",
+      "publisher": "Mississippi State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "When in doubt, leave it out; purslane vs. prostrate spurge; avoid roadsides and runoff"
+      ],
+      "notes": [
+        "Food – Foraging Basics"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S044"
+    },
+    {
+      "title": "MSU Extension — Forgotten Foods: Introduction to Wild Edible Plants",
+      "url": "https://extension.msstate.edu/publications/forgotten-foods-introduction-wild-edible-plants",
+      "publisher": "Mississippi State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Confirm ID with multiple guides; poisonous look-alikes; public-land rules"
+      ],
+      "notes": [
+        "Food – Foraging Basics"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S045"
+    },
+    {
+      "title": "NCHFP — Curing and Smoking",
+      "url": "https://nchfp.uga.edu/how/smoke",
+      "publisher": "National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Curing and smoking literature review and critical points"
+      ],
+      "notes": [
+        "Food Source – Agrodok 12 Preservation of Fish and Meat (2004)",
+        "Food Source – PNW Smoking Fish at Home Safely",
+        "Food – Curing and Smoking Meat and Fish"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S046"
+    },
+    {
+      "title": "NCHFP — Drying",
+      "url": "https://nchfp.uga.edu/how/dry",
+      "publisher": "National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Home drying overview"
+      ],
+      "notes": [
+        "Food Source – USU Home Drying of Food (1994)",
+        "Food – Dehydrating Fruits, Vegetables and Jerky"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S047"
+    },
+    {
+      "title": "NCHFP — Jerky",
+      "url": "https://nchfp.uga.edu/how/dry/jerky",
+      "publisher": "National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Meat must reach 160°F internal; preheat in marinade or post-heat 10 min at 275°F",
+        "Slice ≤ ¼ inch; dry at 140°F",
+        "Treat pork/wild game for Trichinella first"
+      ],
+      "notes": [
+        "Food Hub",
+        "Food Source – USU Home Drying of Food (1994)",
+        "Food – Curing and Smoking Meat and Fish",
+        "Food – Dehydrating Fruits, Vegetables and Jerky"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S048"
+    },
+    {
+      "title": "NCHFP — Sauerkraut",
+      "url": "https://nchfp.uga.edu/how/ferment/sauerkraut",
+      "publisher": "National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "3 tbsp canning salt per 5 lb cabbage",
+        "Ferment 70–75°F about 3–4 weeks; 60–65°F 5–6 weeks; <60°F may not ferment; >75°F may soften"
+      ],
+      "notes": [
+        "Food – Fermenting Vegetables"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S049"
+    },
+    {
+      "title": "Power Outages: Key Tips for Consumers About Food Safety",
+      "url": "https://www.fda.gov/food/food-safety-during-emergencies/power-outages-key-tips-consumers-about-food-safety",
+      "publisher": "U.S. FDA",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "4-hour refrigerator and 48/24-hour freezer guidance"
+      ],
+      "notes": [
+        "Food – Power Outage Food Safety",
+        "Food – Power Outage Fridge and Freezer Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S050"
+    },
+    {
+      "title": "UAF Extension — Vegetable Storage in Root Cellars",
+      "url": "https://www.uaf.edu/ces/publications/database/food/vegetable-storage.php",
+      "publisher": "University of Alaska Fairbanks Cooperative Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Optimum storage temperature for most vegetables 32–40°F"
+      ],
+      "notes": [
+        "Food – Root Cellars and Cold Storage"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S051"
+    },
+    {
+      "title": "USDA Complete Guide to Home Canning — Guide 1 Principles (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/GUIDE01_HomeCan_rev0715.pdf",
+      "publisher": "USDA / National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Low-acid foods (pH > 4.6) must be pressure canned at 240–250°F",
+        "Adjust for altitude ≥ 1,000 ft",
+        "Open-kettle, oven, microwave, dishwasher canning not recommended",
+        "Test dial gauges yearly; vent canner 10 minutes; depressurize naturally",
+        "Store jars 50–70°F; can no more than will be used within a year",
+        "Sterilize jars for products processed < 10 minutes"
+      ],
+      "notes": [
+        "Food Hub",
+        "Food Source – Every Step in Canning (1920)",
+        "Food Source – USDA Complete Guide to Home Canning, Guide 1 (Library Copy)",
+        "Food – Canning Day Safety Checklist",
+        "Food – Home Canning Safety Principles",
+        "Food – Pressure Canning Low-Acid Foods",
+        "Food – Shelf Life and Rotation",
+        "Food – Water-Bath Canning Fruits, Tomatoes, Jams and Pickles"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S052"
+    },
+    {
+      "title": "USDA Complete Guide to Home Canning — Introduction (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/INTRO_HomeCanrev0715.pdf",
+      "publisher": "USDA / National Center for Home Food Preservation",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Use current research-based tested guidelines"
+      ],
+      "notes": [
+        "Food Source – USDA Complete Guide to Home Canning, Guide 1 (Library Copy)",
+        "Food – Home Canning Safety Principles"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S053"
+    },
+    {
+      "title": "USDA Complete Guide — Guide 3 Tomatoes (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/GUIDE03_HomeCan_rev0715.pdf",
+      "publisher": "USDA / NCHFP",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Acidify tomatoes: 2 tbsp bottled lemon juice or ½ tsp citric acid per quart"
+      ],
+      "notes": [
+        "Food – Canning Day Safety Checklist",
+        "Food – Water-Bath Canning Fruits, Tomatoes, Jams and Pickles"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S054"
+    },
+    {
+      "title": "USDA Complete Guide — Guide 4 Vegetables (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/GUIDE04_HomeCan_rev0715.pdf",
+      "publisher": "USDA / NCHFP",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Snap beans: pints 20 min, quarts 25 min; weighted 10/15 lb, dial 11–14 lb by altitude"
+      ],
+      "notes": [
+        "Food – Canning Day Safety Checklist",
+        "Food – Home Canning Safety Principles",
+        "Food – Pressure Canning Low-Acid Foods"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S055"
+    },
+    {
+      "title": "USDA Complete Guide — Guide 5 Poultry, Red Meats, Seafood (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/GUIDE05_HomeCan_rev0715.pdf",
+      "publisher": "USDA / NCHFP",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Tested pressure processes for meats and fish"
+      ],
+      "notes": [
+        "Food – Curing and Smoking Meat and Fish",
+        "Food – Pressure Canning Low-Acid Foods"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S056"
+    },
+    {
+      "title": "USDA Complete Guide — Guide 6 Fermented Foods and Pickles (2015)",
+      "url": "https://nchfp.uga.edu/papers/guide/GUIDE06_HomeCan_rev0715.pdf",
+      "publisher": "USDA / NCHFP",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Use canning/pickling salt; no reduced-sodium salt in fermented recipes",
+        "Discard soft, slimy or off-odor pickles; remove scum/mold"
+      ],
+      "notes": [
+        "Food – Fermenting Vegetables",
+        "Food – Water-Bath Canning Fruits, Tomatoes, Jams and Pickles"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S057"
+    },
+    {
+      "title": "USDA Estimated Calorie Needs per Day",
+      "url": "https://fns-prod.azureedge.us/sites/default/files/EstimatedCalorieNeedsPerDay.pdf",
+      "publisher": "USDA (Food and Nutrition Service / CNPP)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Calorie needs by age, sex and activity (1,000–3,200 kcal/day)"
+      ],
+      "notes": [
+        "Food Hub",
+        "Food Source – LDS Preparedness Manual (2011)",
+        "Food – Building a Household Food Supply",
+        "Food – Calories and Quantities per Person",
+        "Food – Pantry Stocking and Rotation Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S058"
+    },
+    {
+      "title": "USU Extension — Food Storage Packaging",
+      "url": "https://extension.usu.edu/preserve-the-harvest/food-storage-packaging",
+      "publisher": "Utah State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Mylar-type bags, #10 cans, PETE bottles with oxygen absorbers for dry, low-moisture foods",
+        "Removing oxygen increases botulism risk for moist foods"
+      ],
+      "notes": [
+        "Food – Dehydrating Fruits, Vegetables and Jerky",
+        "Food – Packaging Dry Goods for Long-Term Storage",
+        "Food – Shelf Life and Rotation"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S059"
+    },
+    {
+      "title": "University of Arkansas Extension — Getting Started with Long-Term Food Storage",
+      "url": "https://uaex.uada.edu/life-skills-wellness/at-home-with-uaex/posts/food/long-term-food-storage.aspx",
+      "publisher": "University of Arkansas Cooperative Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Steps to start long-term storage: set goals, identify foods that store well, match household preferences, acquire supplies over time",
+        "Gamma lids, Mylar-type bags with heat-impulse sealing, and correctly sized oxygen absorbers (100/300/500cc) for long-term storage"
+      ],
+      "notes": [
+        "Food – Building a Household Food Supply",
+        "Food – Packaging Dry Goods for Long-Term Storage"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S060"
+    },
+    {
+      "title": "University of Missouri Extension MP562 — Storing Fruits and Vegetables",
+      "url": "https://extension.missouri.edu/publications/mp562",
+      "publisher": "University of Missouri Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food"
+      ],
+      "claims": [
+        "Storage groups: cold and very moist 32–40°F 90–95% RH; cool and dry 32–50°F 60–70% RH; warm and dry 50–55°F"
+      ],
+      "notes": [
+        "Food – Root Cellars and Cold Storage"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S061"
+    },
+    {
+      "title": "Carbon Monoxide's Impact on Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+      "publisher": "US EPA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Never use a generator inside a home or garage, even with doors and windows open (CPSC)",
+        "Unvented kerosene and gas space heaters are CO sources; keep combustion appliances properly adjusted",
+        "Never use a portable generator in homes, garages, crawlspaces or sheds",
+        "Unvented kerosene/gas heaters and gas stoves are CO sources"
+      ],
+      "notes": [
+        "Food – Cooking Without Power",
+        "Shelter – Cold-Weather Home Sheltering",
+        "Shelter – Emergency Repairs After a Storm"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-sustain"
+      ],
+      "id": "S062"
+    },
+    {
+      "title": "Food and Water Safety During Power Outages and Floods",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+      "publisher": "U.S. FDA",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food",
+        "water"
+      ],
+      "claims": [
+        "Refrigerator keeps food cold ~4 h unopened; full freezer ~48 h (24 h half full)",
+        "Discard refrigerated perishables above 40°F for 4 h or more",
+        "Refreeze if ice crystals or ≤ 40°F",
+        "50 lb dry ice keeps an 18 cu ft full freezer cold ~2 days",
+        "Discard food that contacted floodwater except undamaged all-metal cans and retort pouches; sanitize by boiling 2 min or 1 cup bleach per 5 gal for 15 min",
+        "Discard damaged cans (swelling, leaking, deep rust, severe dents)"
+      ],
+      "notes": [
+        "Food Hub",
+        "Food – Building a Household Food Supply",
+        "Food – Cooking Without Power",
+        "Food – Pantry Stocking and Rotation Checklist",
+        "Food – Power Outage Food Safety",
+        "Food – Power Outage Fridge and Freezer Checklist",
+        "Food – Shelf Life and Rotation",
+        "Water Hub",
+        "Water – Boil-Water Advisory and Outage Checklist",
+        "Water – Disinfection Methods",
+        "Water – Emergency Water Storage and Rotation",
+        "Water – Finding Water at Home and Outdoors"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S063"
+    },
+    {
+      "title": "USU Extension — Food Storage in the Home",
+      "url": "https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home",
+      "publisher": "Utah State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "food",
+        "water"
+      ],
+      "claims": [
+        "Store between 32°F and 70°F; cooler is longer",
+        "~1,600 kcal per pound of dry matter",
+        "Freeze 1–10 lb of grain 2–3 days to kill insects",
+        "Water stores 5+ years in suitable containers"
+      ],
+      "notes": [
+        "Food Hub",
+        "Food Source – LDS Preparedness Manual (2011)",
+        "Food Source – USU Food Storage in the Home (1995)",
+        "Food – Building a Household Food Supply",
+        "Food – Calories and Quantities per Person",
+        "Food – Packaging Dry Goods for Long-Term Storage",
+        "Food – Pantry Stocking and Rotation Checklist",
+        "Food – Shelf Life and Rotation"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S064"
+    },
+    {
+      "title": "EPA — Composting at Home",
+      "url": "https://www.epa.gov/recycle/composting-home",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Balance browns and greens with moisture and air",
+        "Avoid meat, dairy, fats, diseased plants, pet waste in backyard piles"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading – Planning a Survival Garden",
+        "Homesteading – Soil Testing, Compost and Soil Health"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S065"
+    },
+    {
+      "title": "MSU Extension — How to Collect a Soil Sample",
+      "url": "https://extension.msstate.edu/agriculture/soils/soil-testing/how-collect-soil-sample",
+      "publisher": "Mississippi State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "15–20 plugs from top 4–6 inches; test at least every 3 years"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading – Planning a Survival Garden",
+        "Homesteading – Seasonal Garden and Livestock Checklist",
+        "Homesteading – Soil Testing, Compost and Soil Health"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S066"
+    },
+    {
+      "title": "Oregon State Extension EC1644 — Backyard Chicken Coop Design",
+      "url": "https://extension.oregonstate.edu/catalog/pub/ec1644",
+      "publisher": "Oregon State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "≥ 3 sq ft/bird with run; 8–10 sq ft without outdoor access; ventilation without drafts"
+      ],
+      "notes": [
+        "Homesteading Source – Agrodok 4 Small-Scale Chicken Production",
+        "Homesteading – Backyard Chickens"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S067"
+    },
+    {
+      "title": "Oregon State Extension EC1655 — Raising Rabbits for Meat",
+      "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/ec1655.pdf",
+      "publisher": "Oregon State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Gestation 28–35 days; wean at two months; sanitation"
+      ],
+      "notes": [
+        "Homesteading – Meat Rabbits and Small Livestock"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S068"
+    },
+    {
+      "title": "Penn State Extension — Beekeeping Basics",
+      "url": "https://extension.psu.edu/beekeeping-basics",
+      "publisher": "Penn State Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Beginner guide: colony biology, equipment, starting colonies, inspections"
+      ],
+      "notes": [
+        "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+        "Homesteading – Beekeeping Basics",
+        "Homesteading – Seasonal Garden and Livestock Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S069"
+    },
+    {
+      "title": "Penn State Extension — Love your chickens, but please don't kiss them",
+      "url": "https://www.psu.edu/news/impact/story/penn-state-extension-educator-love-your-chickens-please-dont-kiss-them",
+      "publisher": "Penn State Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        ">1,700 Salmonella cases linked to backyard flocks in 2020; don't kiss poultry"
+      ],
+      "notes": [
+        "Homesteading – Backyard Chickens"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S070"
+    },
+    {
+      "title": "Penn State — Quick Reference Guide to Honey Bee Parasites, Pests, Predators and Diseases",
+      "url": "https://pollinators.psu.edu/assets/uploads/documents/A-Quick-Reference-Guide-to-Honey-Bee-Parasites-Pests-Predators-and-Diseases.pdf",
+      "publisher": "Penn State Center for Pollinator Research / Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Varroa mites and associated viruses; IPM approach"
+      ],
+      "notes": [
+        "Homesteading Source – Backyard Beekeeping (Alabama Extension ANR-135)",
+        "Homesteading – Beekeeping Basics"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S071"
+    },
+    {
+      "title": "TTB — Home Distilling",
+      "url": "https://www.ttb.gov/spirits/home-distilling.shtml",
+      "publisher": "Alcohol and Tobacco Tax and Trade Bureau",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Federal law prohibits producing distilled spirits at home; home wine/beer for personal use allowed"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading – Meat Rabbits and Small Livestock"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S072"
+    },
+    {
+      "title": "USDA National Agroforestry Center — Forest Farming",
+      "url": "https://www.fs.usda.gov/nac/practices/forest-farming.php",
+      "publisher": "USDA Forest Service / National Agroforestry Center",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Forest farming = high-value crops under a managed tree canopy"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading – Permaculture and Food Forests"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S073"
+    },
+    {
+      "title": "USDA National Agroforestry Center — Soil Health",
+      "url": "https://www.fs.usda.gov/nac/topics/soil-health.php",
+      "publisher": "USDA Forest Service / National Agroforestry Center",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "NRCS soil-health principles: diversity, less disturbance, living roots, cover, livestock integration"
+      ],
+      "notes": [
+        "Homesteading – Permaculture and Food Forests",
+        "Homesteading – Soil Testing, Compost and Soil Health"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S074"
+    },
+    {
+      "title": "USU Extension — Rabbit Breeding and Management",
+      "url": "https://extension.usu.edu/small-acreage-livestock/research/rabbit-breeding-and-management-a-guide-for-producers",
+      "publisher": "Utah State University Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Gestation ~28–33 days; kindling days 28–33"
+      ],
+      "notes": [
+        "Homesteading – Meat Rabbits and Small Livestock"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S075"
+    },
+    {
+      "title": "University of Illinois Extension — How to Save Seeds",
+      "url": "https://extension.illinois.edu/sites/default/files/how_to_save_seeds_062021.pdf",
+      "publisher": "University of Illinois Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Isolation: self-pollinators 5–10 ft; insect-pollinated ~200 yards; wind-pollinated ~1 mile"
+      ],
+      "notes": [
+        "Homesteading Source – Saving Your Own Vegetable Seeds (AVRDC)",
+        "Homesteading – Seed Saving"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S076"
+    },
+    {
+      "title": "University of Maine Extension Bulletin #1044 — Backyard Production of Meat Rabbits",
+      "url": "https://extension.umaine.edu/publications/1044e/",
+      "publisher": "University of Maine Cooperative Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Gestation 30–31 days; litters 7–8; wean at 4 weeks; fryers ~4 lb at 8–10 weeks"
+      ],
+      "notes": [
+        "Homesteading – Meat Rabbits and Small Livestock"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S077"
+    },
+    {
+      "title": "University of Minnesota Extension — Raising Chickens for Eggs",
+      "url": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+      "publisher": "University of Minnesota Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Hens lay from ~6 months, peak first 2 years",
+        "3–5 sq ft indoor per bird",
+        "Balanced feed with oyster shell and grit; predator-proof coop"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading Source – Agrodok 4 Small-Scale Chicken Production",
+        "Homesteading Source – The Backyard Homestead (Storey)",
+        "Homesteading – Backyard Chickens",
+        "Homesteading – Seasonal Garden and Livestock Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S078"
+    },
+    {
+      "title": "University of Minnesota Extension — Saving Vegetable Seeds",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+      "publisher": "University of Minnesota Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Save open-pollinated, not hybrid, varieties",
+        "Tomato seed fermentation; dry beans/peas 2 weeks",
+        "Store sealed, dry, 32–41°F"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading Source – Saving Your Own Vegetable Seeds (AVRDC)",
+        "Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)",
+        "Homesteading – Planning a Survival Garden",
+        "Homesteading – Seasonal Garden and Livestock Checklist",
+        "Homesteading – Seed Saving"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S079"
+    },
+    {
+      "title": "Wisconsin DHS — Backyard Poultry",
+      "url": "https://www.dhs.wisconsin.gov/disease/backyard-poultry.htm",
+      "publisher": "Wisconsin Department of Health Services",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "homesteading-farming"
+      ],
+      "claims": [
+        "Wash hands after touching poultry",
+        "Children < 5, older adults, pregnant and immunocompromised people should not touch live poultry"
+      ],
+      "notes": [
+        "Homesteading Hub",
+        "Homesteading Source – The Encyclopedia of Country Living (50th Anniversary Edition)",
+        "Homesteading – Backyard Chickens",
+        "Homesteading – Seasonal Garden and Livestock Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S080"
+    },
+    {
+      "title": "ACS Stop the Bleed - Get Trained",
+      "url": "https://www.stopthebleed.org/training/",
+      "publisher": "American College of Surgeons",
+      "source_type": "standards-body",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Three bleeding-control actions: direct pressure, wound packing, tourniquet",
+        "Bleeding is the number one cause of preventable death after injury"
+      ],
+      "notes": [
+        "Medical – Severe Bleeding and Tourniquets"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S081"
+    },
+    {
+      "title": "About Handwashing",
+      "url": "https://www.cdc.gov/clean-hands/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Scrub at least 20 seconds",
+        "Sanitizer with at least 60% alcohol when soap and water unavailable"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S082"
+    },
+    {
+      "title": "Aloe Vera",
+      "url": "https://www.nccih.nih.gov/health/aloe-vera",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Topical gel generally well tolerated; oral latex causes cramps/diarrhea; leaf extracts linked to hepatitis"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S083"
+    },
+    {
+      "title": "Avoid, Spot, Treat Frostbite & Hypothermia (CS253565-A)",
+      "url": "https://www.cdc.gov/winter-weather/media/pdf/avoid-spot-treat-frostbite.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Frostbite signs: redness/pain, white or grayish-yellow skin, firm or waxy, numb",
+        "Warm-to-touch water; do not walk on frostbitten feet; no fireplace/heat lamp/heating pad; do not rub"
+      ],
+      "notes": [
+        "Medical – Cold Injuries (Hypothermia and Frostbite)"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S084"
+    },
+    {
+      "title": "Bleeding (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000045.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Direct pressure is the most important step for external bleeding",
+        "Do not remove impaled objects; pad around them",
+        "Add dressings over soaked ones rather than removing them",
+        "Tourniquet for life-threatening limb bleeding when pressure fails, 2-3 in above wound, avoid joint"
+      ],
+      "notes": [
+        "Medical – Severe Bleeding and Tourniquets",
+        "Medical – First Aid Priorities and Shock"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S085"
+    },
+    {
+      "title": "Broken bone",
+      "url": "https://medlineplus.gov/ency/article/000001.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Cover open fractures, do not probe",
+        "Check capillary refill (~2 seconds) beyond fracture",
+        "Do not use tourniquet unless bleeding life threatening"
+      ],
+      "notes": [
+        "Medical – Fractures, Sprains and Splinting"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S086"
+    },
+    {
+      "title": "Burns",
+      "url": "https://medlineplus.gov/ency/article/000030.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Cool minor burns with cool (not ice) water 5-30 minutes",
+        "Do not apply butter, oil, ice or household remedies to severe burns",
+        "Do not remove stuck clothing or break blisters; cover with dry sterile dressing"
+      ],
+      "notes": [
+        "Medical – Burns"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S087"
+    },
+    {
+      "title": "CPR - adult and child after onset of puberty",
+      "url": "https://medlineplus.gov/ency/article/000013.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "30 compressions to 2 breaths, about 2 inches deep, 100-120 per minute",
+        "Lay rescuers should not check for a pulse",
+        "Use AED as soon as available; give naloxone for suspected opioid overdose without interrupting CPR"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S088"
+    },
+    {
+      "title": "CPR - infant",
+      "url": "https://medlineplus.gov/ency/article/000011.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Infant CPR steps"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S089"
+    },
+    {
+      "title": "CPR - young child",
+      "url": "https://medlineplus.gov/ency/article/000012.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Child CPR steps for age 1 to puberty"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S090"
+    },
+    {
+      "title": "Childbirth and Miscarriage in an Emergency",
+      "url": "https://www.stjohn.org.nz/First-Aid/First-Aid-Library/Childbirth-and-Miscarriage-in-an-Emergency/",
+      "publisher": "St John New Zealand",
+      "source_type": "practitioner",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Lay-rescuer emergency childbirth and miscarriage first aid; watch for heavy bleeding"
+      ],
+      "notes": [
+        "Medical – Emergency Childbirth"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S091"
+    },
+    {
+      "title": "Choking - adult or child over 1 year",
+      "url": "https://medlineplus.gov/ency/article/000049.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Cycles of 5 back blows then 5 abdominal thrusts",
+        "Chest thrusts for pregnant or obese people",
+        "If unconscious begin CPR and look in mouth before breaths"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S092"
+    },
+    {
+      "title": "Choking - infant under 1 year",
+      "url": "https://medlineplus.gov/ency/article/000048.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Infants: back blows and chest thrusts, no abdominal thrusts"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S093"
+    },
+    {
+      "title": "Cholera Treatment",
+      "url": "https://www.cdc.gov/cholera/treatment/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Rehydration is the most important treatment; start ORS immediately",
+        "ORS mixed with boiled or treated water",
+        "Avoid juice, soft drinks and sports drinks for diarrhea"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S094"
+    },
+    {
+      "title": "Colloidal Silver",
+      "url": "https://www.nccih.nih.gov/health/colloidal-silver",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "FDA: colloidal silver is not safe or effective for any disease",
+        "Can cause argyria"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S095"
+    },
+    {
+      "title": "Coping With Traumatic Events",
+      "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+      "publisher": "National Institute of Mental Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Fear and stress reactions are normal after trauma",
+        "Seek help if symptoms persist or interfere with daily life; call or text 988 in crisis"
+      ],
+      "notes": [
+        "Medical – Disaster Mental Health and Psychological First Aid"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S096"
+    },
+    {
+      "title": "Cuts and puncture wounds",
+      "url": "https://medlineplus.gov/ency/article/000043.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Wash minor cuts with mild soap and water",
+        "Rinse punctures 5 minutes under running water",
+        "Call 911 if bleeding not stopped after 10 minutes of pressure",
+        "Seek care for bites, wounds >1/4 inch deep, embedded objects, infection signs, tetanus >10 years"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S097"
+    },
+    {
+      "title": "Dehydration (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000982.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Signs of dehydration and when to seek care"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S098"
+    },
+    {
+      "title": "Dental Emergencies",
+      "url": "https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies",
+      "publisher": "American Dental Association (MouthHealthy)",
+      "source_type": "practitioner",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Knocked-out permanent tooth: keep moist, reinsert without touching root or store in milk/cheek, see dentist right away",
+        "Do not put aspirin on aching tooth or gums"
+      ],
+      "notes": [
+        "Medical – Dental Emergencies"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S099"
+    },
+    {
+      "title": "Diarrhoeal disease fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "publisher": "World Health Organization",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Treat diarrhoea with ORS; zinc 10-14 days in children shortens duration"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S100"
+    },
+    {
+      "title": "Disaster Distress Helpline",
+      "url": "https://www.samhsa.gov/find-help/disaster-distress-helpline",
+      "publisher": "Substance Abuse and Mental Health Services Administration",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Call or text 1-800-985-5990 for disaster-related distress; 988 for suicide and crisis"
+      ],
+      "notes": [
+        "Medical – Disaster Mental Health and Psychological First Aid"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S101"
+    },
+    {
+      "title": "Echinacea",
+      "url": "https://www.nccih.nih.gov/health/echinacea",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Evidence for colds is mixed; allergic reactions possible"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S102"
+    },
+    {
+      "title": "Emergency Wound Care After a Natural Disaster",
+      "url": "https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Avoid floodwater with open wounds",
+        "Flood wound with bottled/clean running water (saline preferred), clean around with soap",
+        "Leave unclean wounds, bites and punctures open; review every 24 hours",
+        "Seek care for embedded objects, bites, dirty punctures, infection or sepsis signs; tetanus evaluation"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection",
+        "Medical – Austere Medicine When Help Is Not Coming"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S103"
+    },
+    {
+      "title": "Emergency delivery: What to do when baby comes before you can reach the hospital",
+      "url": "https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital",
+      "publisher": "Ohio State University Wexner Medical Center",
+      "source_type": "practitioner",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Call obstetrician/911 and follow dispatcher",
+        "Dry, warm, skin-to-skin; clear mouth and nose",
+        "Do not cut cord ideally; if needed wait until it stops pulsating, tie in two places 6-8 in from baby"
+      ],
+      "notes": [
+        "Medical – Emergency Childbirth"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S104"
+    },
+    {
+      "title": "First aid kit (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/001958.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Household first aid kit contents"
+      ],
+      "notes": [
+        "Medical – Household First Aid Kit Checklist"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S105"
+    },
+    {
+      "title": "Frostbite (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000057.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Rewarm in 104-108 F (40-42.2 C) water for 15-30 minutes when help is far",
+        "Do not thaw if refreezing possible; no rubbing; no direct dry heat",
+        "Treat hypothermia first"
+      ],
+      "notes": [
+        "Medical – Cold Injuries (Hypothermia and Frostbite)"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S106"
+    },
+    {
+      "title": "Head injury - first aid",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Red flags for head injury requiring emergency care"
+      ],
+      "notes": [
+        "Medical – First Aid Priorities and Shock"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S107"
+    },
+    {
+      "title": "Heat emergencies (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000056.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "If alert give sips of sports drink or 1 tsp salt per quart water, half cup every 15 minutes",
+        "No salt tablets, no fever reducers, no alcohol/caffeine, nothing by mouth if vomiting or unconscious"
+      ],
+      "notes": [
+        "Medical – Heat Illness"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S108"
+    },
+    {
+      "title": "Heat-Related Illnesses (What to look for / What to do)",
+      "url": "https://www.cdc.gov/disasters/extremeheat/pdf/Heat_Related_Illness.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Heat stroke: 103 F or higher, call 911, cool, do not give anything to drink",
+        "Heat exhaustion: cool place, loosen clothes, cool cloths, sip water; get help if vomiting or >1 hour"
+      ],
+      "notes": [
+        "Medical – Heat Illness"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S109"
+    },
+    {
+      "title": "Herbs at a Glance",
+      "url": "https://www.nccih.nih.gov/health/herbsataglance",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Index of evidence summaries for individual herbs"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S110"
+    },
+    {
+      "title": "How to make a splint",
+      "url": "https://medlineplus.gov/ency/article/000040.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Splint in position found; include joint above and below",
+        "Pad well; check for swelling, paleness, numbness; loosen if needed",
+        "If no medical help and limb pale and bent, gently realigning may improve circulation"
+      ],
+      "notes": [
+        "Medical – Fractures, Sprains and Splinting",
+        "Medical – Austere Medicine When Help Is Not Coming"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S111"
+    },
+    {
+      "title": "Hypothermia (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000038.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Do not assume a cold motionless person is dead",
+        "No direct heat, no alcohol; warm sweet nonalcoholic drinks only if alert and can swallow",
+        "Move severe hypothermia victims with minimal exertion"
+      ],
+      "notes": [
+        "Medical – Cold Injuries (Hypothermia and Frostbite)"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S112"
+    },
+    {
+      "title": "Information Regarding Insulin Storage and Switching Between Products in an Emergency",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Insulin vials/cartridges may be kept at 59-86 F for up to 28 days",
+        "Do not use frozen insulin; keep cool and out of sunlight; replace heat-exposed insulin when possible"
+      ],
+      "notes": [
+        "Medical – Chronic Conditions and Medication Planning"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S113"
+    },
+    {
+      "title": "Insect bites and stings",
+      "url": "https://medlineplus.gov/ency/article/000033.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Anaphylaxis signs need 911; use epinephrine auto-injector if prescribed"
+      ],
+      "notes": [
+        "Medical – First Aid Priorities and Shock"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S114"
+    },
+    {
+      "title": "Make a First Aid Kit (Anatomy of a First Aid Kit)",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/anatomy-of-a-first-aid-kit.html",
+      "publisher": "American Red Cross",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Recommended contents of a family-of-four first aid kit",
+        "Keep kits at home and in car; check expiry dates and replace used items"
+      ],
+      "notes": [
+        "Medical – Household First Aid Kit Checklist",
+        "Medical Hub"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S115"
+    },
+    {
+      "title": "People with Disabilities",
+      "url": "https://www.ready.gov/disability",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Keep a medication list with dosage and allergies; cooler and chemical ice packs for refrigerated medicine",
+        "Record device model/serial numbers; extra batteries; plan for power-dependent equipment; know more than one dialysis facility"
+      ],
+      "notes": [
+        "Medical – Chronic Conditions and Medication Planning",
+        "Medical – Medication and Medical Device Go-Bag Checklist"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S116"
+    },
+    {
+      "title": "Psychological first aid: Guide for field workers",
+      "url": "https://www.who.int/publications/i/item/9789241548205",
+      "publisher": "World Health Organization",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Psychological first aid is humane, supportive, practical help to people in serious crisis events"
+      ],
+      "notes": [
+        "Medical – Disaster Mental Health and Psychological First Aid"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S117"
+    },
+    {
+      "title": "Safe Drug Use After a Natural Disaster",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Keep a medicine list and copy of prescriptions; obtain early refills; waterproof containers",
+        "Discard medicines exposed to floodwater, except lifesaving drugs that look unchanged until replaced",
+        "Reconstitute only with purified or bottled water"
+      ],
+      "notes": [
+        "Medical – Chronic Conditions and Medication Planning"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S118"
+    },
+    {
+      "title": "Shock",
+      "url": "https://medlineplus.gov/ency/article/000039.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Shock position: lay flat, raise legs ~12 in unless head/neck/spine/leg injury",
+        "Nothing by mouth; keep warm; recheck breathing every 5 minutes",
+        "Log roll if vomiting with suspected spinal injury"
+      ],
+      "notes": [
+        "Medical – First Aid Priorities and Shock",
+        "Medical – Severe Bleeding and Tourniquets"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S119"
+    },
+    {
+      "title": "Snake bites",
+      "url": "https://medlineplus.gov/ency/article/000031.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Do not cut, suck, apply tourniquet or ice to snakebites"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S120"
+    },
+    {
+      "title": "Sprains",
+      "url": "https://medlineplus.gov/ency/article/000041.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Sprains: ice wrapped in cloth, rest the joint, wrap firmly but not tightly, splint if needed"
+      ],
+      "notes": [
+        "Medical – Fractures, Sprains and Splinting"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S121"
+    },
+    {
+      "title": "Tea Tree Oil",
+      "url": "https://www.nccih.nih.gov/health/tea-tree-oil",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Never swallow tea tree oil; small evidence for acne and athlete's foot"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S122"
+    },
+    {
+      "title": "Toothaches (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/003067.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "OTC pain medicine if dentist unavailable; seek care for severe pain, pain >1-2 days, fever"
+      ],
+      "notes": [
+        "Medical – Dental Emergencies"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S123"
+    },
+    {
+      "title": "Unconsciousness - first aid",
+      "url": "https://medlineplus.gov/ency/article/000022.htm",
+      "publisher": "NIH National Library of Medicine (MedlinePlus)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Check airway and breathing; recovery position if breathing and no spinal injury"
+      ],
+      "notes": [
+        "Medical – First Aid Priorities and Shock"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S124"
+    },
+    {
+      "title": "Updated CPR guidelines tackle choking response, opioid-related emergencies and a revised Chain of Survival",
+      "url": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival",
+      "publisher": "American Heart Association",
+      "source_type": "standards-body",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "2025 AHA guidelines: alternate 5 back blows and 5 abdominal thrusts for conscious choking adults and children",
+        "Infants: 5 back blows and 5 chest thrusts; no abdominal thrusts",
+        "First lay-public naloxone guidance",
+        "Delay newborn cord clamping at least 60 seconds"
+      ],
+      "notes": [
+        "Medical – CPR, Choking and Recovery Position",
+        "Medical – Emergency Childbirth"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S125"
+    },
+    {
+      "title": "Using Dietary Supplements Wisely",
+      "url": "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely",
+      "publisher": "NIH National Center for Complementary and Integrative Health",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Supplements can interact with medicines and raise bleeding risk around surgery"
+      ],
+      "notes": [
+        "Medical – Herbal and Bush Medicine Evidence"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S126"
+    },
+    {
+      "title": "What to Do to Prevent Getting Hurt or Sick After a Disaster",
+      "url": "https://www.cdc.gov/natural-disasters/response/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical"
+      ],
+      "claims": [
+        "Do not let a wound touch floodwater",
+        "Generators outdoors at least 20 feet from home",
+        "Wash hands with soap and boiled or disinfected water during cleanup"
+      ],
+      "notes": [
+        "Medical – Wound Care and Infection",
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S127"
+    },
+    {
+      "title": "Build a Kit",
+      "url": "https://www.ready.gov/kit",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical",
+        "planning"
+      ],
+      "claims": [
+        "Keep a supply of prescription medicines; glasses and contact solution; first aid kit",
+        "One gallon of water per person per day"
+      ],
+      "notes": [
+        "Medical – Medication and Medical Device Go-Bag Checklist",
+        "Medical – Chronic Conditions and Medication Planning"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S128"
+    },
+    {
+      "title": "Don't Be Tempted to Use Expired Medicines",
+      "url": "https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical",
+        "planning-checklists"
+      ],
+      "claims": [
+        "Expired medicines can be less effective or risky due to chemical change or loss of strength; some carry bacterial-growth risk",
+        "Store medicines cool and dry; dispose via take-back or FDA flush-list/trash instructions",
+        "Expired medicines may be less effective or risky; sub-potent antibiotics can fail and drive resistance"
+      ],
+      "notes": [
+        "Household Inventory – Medical Box",
+        "Medical – Austere Medicine When Help Is Not Coming",
+        "Medical – Chronic Conditions and Medication Planning"
+      ],
+      "workers": [
+        "orchestrator",
+        "sv-med"
+      ],
+      "id": "S129"
+    },
+    {
+      "title": "Preventing Hypothermia",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical",
+        "scenarios"
+      ],
+      "claims": [
+        "Body temperature below 95 F is an emergency",
+        "Hypothermia can occur above 40 F when wet",
+        "Perform CPR even if the person appears dead",
+        "Hypothermia can occur above 40°F if wet",
+        "Temperature below 95°F: get medical attention immediately",
+        "Frostbite: do not rub; do not warm with heater/stove"
+      ],
+      "notes": [
+        "Medical – Cold Injuries (Hypothermia and Frostbite)",
+        "Scenario – Alert Levels and Trigger Quick Card",
+        "Scenario – Winter Storm and Extreme Cold"
+      ],
+      "workers": [
+        "sv-med",
+        "sv-plan"
+      ],
+      "id": "S130"
+    },
+    {
+      "title": "Water and hygiene during an emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "medical",
+        "water"
+      ],
+      "claims": [
+        "Use bottled, boiled or treated water for handwashing and hygiene when supply is unsafe",
+        "Boil 1 minute (3 minutes above 6,500 ft)",
+        "Bleach 8 drops per gallon of 5-9% sodium hypochlorite, wait 30 minutes"
+      ],
+      "notes": [
+        "Medical – Sanitation, Hygiene and Diarrheal Disease"
+      ],
+      "workers": [
+        "sv-med"
+      ],
+      "id": "S131"
+    },
+    {
+      "title": "Army Field Manuals product map",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals"
+      ],
+      "claims": [
+        "FM 21-76, FM 3-05.70, FM 5-426, FM 5-428 are not listed among active FMs"
+      ],
+      "notes": [
+        "Military Manuals Hub"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S132"
+    },
+    {
+      "title": "TC 3-25.150 Combatives (APD record)",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1002122",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals"
+      ],
+      "claims": [
+        "TC 3-25.150 (2017-03-31) superseded TC 3-25.150 (2009)"
+      ],
+      "notes": [
+        "Military Manuals Hub"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S133"
+    },
+    {
+      "title": "TC 3-97.61 Military Mountaineering (APD record)",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1032223",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals"
+      ],
+      "claims": [
+        "TC 3-97.61 (2025-11-26) superseded TC 3-97.61 (2012)"
+      ],
+      "notes": [
+        "Military Manuals Hub"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S134"
+    },
+    {
+      "title": "ATP 3-50.21 Survival (APD record)",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1005316",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals",
+        "bushcraft-wilderness"
+      ],
+      "claims": [
+        "ATP 3-50.21 Survival dated 2018-09-18 is the active Army survival publication"
+      ],
+      "notes": [
+        "Military Manuals Hub",
+        "FM 21-76 US Army Survival Manual"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S135"
+    },
+    {
+      "title": "TC 3-25.26 Map Reading and Land Navigation (APD record)",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=103749",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals",
+        "navigation-maps"
+      ],
+      "claims": [
+        "TC 3-25.26 (2013-11-15) superseded FM 3-25.26 (2005)"
+      ],
+      "notes": [
+        "Military Manuals Hub",
+        "Map Reading and Land Navigation (FM 3-25.26)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S136"
+    },
+    {
+      "title": "ATP 3-39.32 Physical Security (APD record)",
+      "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1024566",
+      "publisher": "Army Publishing Directorate",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "military-manuals",
+        "security-defense"
+      ],
+      "claims": [
+        "ATP 3-39.32 (2022, Change 1 2025) superseded ATP 3-39.32 (2014); distribution restricted (CUI)"
+      ],
+      "notes": [
+        "Military Manuals Hub"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S137"
+    },
+    {
+      "title": "Finding Your Way with Map and Compass (FS 079-99)",
+      "url": "https://pubs.usgs.gov/fs/0079-99/report.pdf",
+      "publisher": "USGS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Contours, index contours, contour interval in margin; bearings with compass; declination correction"
+      ],
+      "notes": [
+        "Navigation – Map and Compass Basics",
+        "Navigation – Topographic Map Reading"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S138"
+    },
+    {
+      "title": "NOAA NCEI Magnetic Field Calculator (WMM-2025) result for 40.65N 74.35W",
+      "url": "https://www.ngdc.noaa.gov/geomag-web/calculators/calculateDeclination?lat1=40.65&lon1=-74.35&key=zNEw7&resultFormat=json",
+      "publisher": "NOAA NCEI",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Declination at central NJ (40.65N, 74.35W) on 2026.94 is about 12.3 deg W, changing ~0.04 deg/yr, uncertainty ~0.37 deg"
+      ],
+      "notes": [
+        "Navigation – Magnetic Declination",
+        "Navigation – New Jersey Field Notes"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S139"
+    },
+    {
+      "title": "Topographic Map Symbols",
+      "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+      "publisher": "USGS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Standard symbols and colors on USGS topographic maps"
+      ],
+      "notes": [
+        "Navigation – Topographic Map Reading"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S140"
+    },
+    {
+      "title": "Topographic Map fact sheet (FS 2001-0035)",
+      "url": "https://pubs.usgs.gov/fs/2001/0035/report.pdf",
+      "publisher": "USGS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Topographic maps show shape and elevation of terrain using contour lines"
+      ],
+      "notes": [
+        "Navigation – Topographic Map Reading"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S141"
+    },
+    {
+      "title": "US Topo: Maps for America",
+      "url": "https://www.usgs.gov/programs/national-geospatial-program/us-topo-maps-america",
+      "publisher": "USGS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "US Topo is the current-generation USGS 7.5-minute topographic quadrangle series"
+      ],
+      "notes": [
+        "Navigation – Topographic Map Reading",
+        "Maps Library Index (NJ Quads)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S142"
+    },
+    {
+      "title": "What is declination?",
+      "url": "https://www.usgs.gov/faqs/what-declination",
+      "publisher": "USGS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Declination varies with location and time",
+        "USGS map collar shows declination for the year the map was made; NOAA calculator gives current value"
+      ],
+      "notes": [
+        "Navigation – Magnetic Declination"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S143"
+    },
+    {
+      "title": "World Magnetic Model (WMM)",
+      "url": "https://www.ncei.noaa.gov/products/world-magnetic-model",
+      "publisher": "NOAA NCEI",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "WMM2025 released Dec 17 2024, valid until late 2029; declination changes with location and time"
+      ],
+      "notes": [
+        "Navigation – Magnetic Declination"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S144"
+    },
+    {
+      "title": "topoView",
+      "url": "https://ngmdb.usgs.gov/topoview/",
+      "publisher": "USGS National Geologic Map Database",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "navigation-maps"
+      ],
+      "claims": [
+        "Free download of current and historical USGS topographic maps"
+      ],
+      "notes": [
+        "Maps Library Index (NJ Quads)"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S145"
+    },
+    {
+      "title": "Emergency Planning Zones (NRC)",
+      "url": "https://www.nrc.gov/about-nrc/emerg-preparedness/about-emerg-preparedness/planning-zones.html",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "Ingestion pathway EPZ actions include bans on contaminated food and water"
+      ],
+      "notes": [
+        "NBC – Nuclear Power Plant Emergencies"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S146"
+    },
+    {
+      "title": "Emergency Preparedness at Nuclear Power Plants (NRC fact sheet)",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/emerg-plan-prep-nuc-power.html",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "Plume exposure EPZ about 10 miles; ingestion EPZ about 50 miles",
+        "General Emergency: typically evacuate a 2-mile ring and 5 miles downwind (keyhole); rest of 10-mile zone goes indoors and monitors EAS"
+      ],
+      "notes": [
+        "NBC – Nuclear Power Plant Emergencies"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S147"
+    },
+    {
+      "title": "Frequently Asked Questions on Potassium Iodide (KI)",
+      "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "KI only blocks thyroid uptake of radioactive iodine; it is not a general radioprotective agent",
+        "KI should not be taken as a preventative before exposure; follow local public health officials",
+        "Higher or more frequent doses give no more protection and can cause severe illness or death",
+        "KI protects about 24 hours; infants, children, pregnant and nursing women are priority groups",
+        "Only FDA-approved KI products may be legally marketed; approved 65 mg and 130 mg tablets are non-prescription",
+        "People with iodine sensitivity, dermatitis herpetiformis, hypocomplementemic vasculitis or nodular thyroid with heart disease should not take KI"
+      ],
+      "notes": [
+        "NBC – Potassium Iodide (KI)",
+        "NBC – Radiation Emergency First-Hour Checklist",
+        "NBC – Shelter-in-Place Kit Checklist"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S148"
+    },
+    {
+      "title": "Nuclear Detonation: Medical Planning and Response (REMM)",
+      "url": "https://remm.hhs.gov/nuclearexplosion.htm",
+      "publisher": "U.S. HHS / ASPR Radiation Emergency Medical Management",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "Fallout decays rapidly: in a 10 kt example exposure rates fall to 20% at 3 h, 10% at 8 h, 1% at 48 h; sheltering for the first hours saves lives",
+        "Shelter in place at least 24 hours when possible in a building with a high protection factor",
+        "Brick buildings protect better than brick veneer, which beats frame; interior and below-ground locations raise the protection factor; middle floors of tall buildings beat ground and top floors",
+        "External decontamination should be performed as soon as feasible; ingestion of fallout is a bigger concern than inhalation"
+      ],
+      "notes": [
+        "NBC – Nuclear Detonation – Get Inside, Stay Inside, Stay Tuned",
+        "NBC – Fallout and Radiation Basics (Time, Distance, Shielding)",
+        "NBC – Fallout Shelter Selection and Improvised Shielding",
+        "NBC – Radiological Self-Decontamination",
+        "NBC – Radiation Emergency First-Hour Checklist"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S149"
+    },
+    {
+      "title": "Potassium Iodide (KI) – FDA",
+      "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/potassium-iodide-ki",
+      "publisher": "U.S. Food and Drug Administration",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "FDA guidance addresses KI dosing and thresholds as an adjunct to other protective measures"
+      ],
+      "notes": [
+        "NBC – Potassium Iodide (KI)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S150"
+    },
+    {
+      "title": "Protective Action Guides (PAGs) – EPA",
+      "url": "https://www.epa.gov/radiation/protective-action-guides-pags",
+      "publisher": "U.S. Environmental Protection Agency",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "EPA PAGs set radiation dose levels that trigger evacuation or staying indoors"
+      ],
+      "notes": [
+        "NBC – Nuclear Power Plant Emergencies",
+        "NBC – Fallout and Radiation Basics (Time, Distance, Shielding)"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S151"
+    },
+    {
+      "title": "Use of Potassium Iodide (NRC)",
+      "url": "https://www.nrc.gov/about-nrc/emerg-preparedness/about-emerg-preparedness/potassium-iodide-use.html",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp"
+      ],
+      "claims": [
+        "States with population in the 10-mile EPZ must consider KI; NRC supplies KI on request",
+        "Supplemental KI is not recommended for people outside 10 miles but within the 50-mile ingestion zone",
+        "Follow state or local instructions on evacuation, sheltering or KI"
+      ],
+      "notes": [
+        "NBC – Potassium Iodide (KI)",
+        "NBC – Nuclear Power Plant Emergencies"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S152"
+    },
+    {
+      "title": "Geomagnetic Storms (SWPC)",
+      "url": "https://www.swpc.noaa.gov/phenomena/geomagnetic-storms",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp",
+        "energy-electrical"
+      ],
+      "claims": [
+        "CMEs usually take several days to reach Earth, the fastest about 18 hours",
+        "Geomagnetic storms can disrupt GNSS and drive geomagnetically induced currents in power grids and pipelines"
+      ],
+      "notes": [
+        "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S153"
+    },
+    {
+      "title": "NOAA Space Weather Scales",
+      "url": "https://www.swpc.noaa.gov/noaa-scales-explanation",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "nbc-emp",
+        "energy-electrical"
+      ],
+      "claims": [
+        "G5 (Kp=9) storms occur about 4 times per 11-year cycle and can cause grid collapse and transformer damage; G4 about 100 per cycle"
+      ],
+      "notes": [
+        "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
+      ],
+      "workers": [
+        "sv-grid"
+      ],
+      "id": "S154"
+    },
+    {
+      "title": "About Heat and Your Health",
+      "url": "https://www.cdc.gov/heat-health/about/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Use fans only if indoor temperature below 90°F",
+        "Call 2-1-1 to find cooling centers",
+        "Plan for refrigerated medicine and devices in outages"
+      ],
+      "notes": [
+        "Scenario – Extreme Heat",
+        "Planning – Kids, Older Adults and Access and Functional Needs"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S155"
+    },
+    {
+      "title": "Be Prepared: Pet Safety in Emergencies",
+      "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Many evacuation centers do not accept pets other than service animals",
+        "Microchip and register; collars and tags",
+        "Buddy system with neighbour; practise transport and catching pets"
+      ],
+      "notes": [
+        "Planning – Pets in Emergencies",
+        "Scenario – Evacuation"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S156"
+    },
+    {
+      "title": "Carbon Monoxide (CO) Poisoning Basics",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Operate generator outdoors more than 20 ft from windows, doors and vents",
+        "Never use generator in home or garage even with doors open",
+        "CO detectors near every sleeping area; replace per maker or every 5 years",
+        "Service heating systems annually"
+      ],
+      "notes": [
+        "Scenario – Extended Power Outage",
+        "Planning – Inventory and Shelf-Life Rotation",
+        "Planning – Home Disaster Supplies Checklist",
+        "Source – Winter Power Failures Self-Help Advice"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S157"
+    },
+    {
+      "title": "Chemicals and Hazardous Materials Incidents",
+      "url": "https://www.ready.gov/chemical",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Follow officials on shelter vs evacuate; some chemicals are odorless",
+        "Shelter: interior room, close vents and dampers, ventilation to 100% recirculation; seal gaps only if officials advise",
+        "Outdoors: move upwind",
+        "Do not leave shelter to help others until authorities say it is safe"
+      ],
+      "notes": [
+        "Scenario – Chemical Spill and Hazmat",
+        "Planning – Shelter-in-Place vs Evacuate Decision"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S158"
+    },
+    {
+      "title": "Create a Clean Room to Protect Indoor Air Quality During a Wildfire",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire",
+      "publisher": "US EPA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "At least a 5-day supply of food and medication",
+        "Clean room with portable air cleaner; MERV 13+ HVAC filter; DIY box-fan filter as fallback"
+      ],
+      "notes": [
+        "Scenario – Wildfire and Smoke",
+        "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+        "Source – Wildfire (National Disaster Education Coalition)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S159"
+    },
+    {
+      "title": "Emergency Kit Checklist: Pregnant Women, Infants, and Children",
+      "url": "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Check kit expiration and functionality every six months",
+        "Prescription medications at least 2 weeks supply",
+        "Water at least 1 gallon per person per day for several days",
+        "Emergency cash, copies of documents in waterproof/fireproof portable container",
+        "Family photos to aid reunification; ID tags for young children"
+      ],
+      "notes": [
+        "Planning – Kids, Older Adults and Access and Functional Needs",
+        "Planning – Documents, Cash and Insurance",
+        "Planning – Bug-Out Bag",
+        "Planning – Home Disaster Supplies Checklist"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S160"
+    },
+    {
+      "title": "Extreme Heat",
+      "url": "https://www.ready.gov/heat",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Extreme heat: above 90°F with high humidity for at least 2–3 days",
+        "Do not rely on a fan as primary cooling device",
+        "Heat stroke: body temperature above 103°F; call 911",
+        "Never leave people or pets in a closed car"
+      ],
+      "notes": [
+        "Scenario – Extreme Heat",
+        "Planning – Pets in Emergencies"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S161"
+    },
+    {
+      "title": "Flood Safety — During",
+      "url": "https://www.weather.gov/safety/flood-during",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Evacuate immediately when told",
+        "Don't enter rooms where water covers outlets"
+      ],
+      "notes": [
+        "Scenario – Hurricane and Flood",
+        "Scenario – Evacuation"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S162"
+    },
+    {
+      "title": "Floods",
+      "url": "https://www.ready.gov/floods",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Homeowner's insurance does not cover flooding; NFIP policy can take up to 30 days",
+        "Keep 1 or more days of food and water; documents in waterproof containers with password-protected digital copies",
+        "If trapped in car with water rising inside, get on the roof"
+      ],
+      "notes": [
+        "Scenario – Hurricane and Flood",
+        "Planning – Documents, Cash and Insurance",
+        "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S163"
+    },
+    {
+      "title": "How to Create an Emergency Water Supply",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Store at least 1 gallon per person per day for 3 days; 2-week supply if possible",
+        "More for pregnant women, sick people, pets, hot climates",
+        "Replace self-stored water every 6 months; store at 50–70°F",
+        "Keep unscented bleach 5–9% sodium hypochlorite"
+      ],
+      "notes": [
+        "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+        "Planning – Inventory and Shelf-Life Rotation",
+        "Planning – Home Disaster Supplies Checklist"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S164"
+    },
+    {
+      "title": "Keep Food Safe After a Disaster or Emergency",
+      "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Food safe up to 4 h fridge, 48 h full freezer, 24 h half-full freezer if doors closed",
+        "Fridge ≤40°F, freezer ≤0°F",
+        "Discard food touched by floodwater, cardboard containers, home-canned foods"
+      ],
+      "notes": [
+        "Scenario – Extended Power Outage",
+        "Scenario – Hurricane and Flood",
+        "Scenario – Alert Levels and Trigger Quick Card",
+        "Source – Winter Power Failures Self-Help Advice"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S165"
+    },
+    {
+      "title": "Pandemics",
+      "url": "https://www.ready.gov/pandemic",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Gather supplies for several days or weeks; buy slowly so everyone can get what they need",
+        "Prepare for school/workplace closures",
+        "Wash hands 20 s or sanitizer ≥60% alcohol",
+        "Keep password-protected digital copies of documents"
+      ],
+      "notes": [
+        "Scenario – Pandemic",
+        "Source – Last Minute Preparations Pandemic Shopping List",
+        "Planning – Household Emergency Plan Template"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S166"
+    },
+    {
+      "title": "Power Outages",
+      "url": "https://www.ready.gov/power-outages",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Generators, camp stoves and charcoal grills only outdoors, at least 20 ft from windows, doors and attached garages",
+        "Never use a gas stove or oven to heat the home",
+        "Battery-backup CO detectors on every level",
+        "Fridge keeps food cold about 4 hours; full freezer about 48 hours",
+        "Discard food at 40°F or higher for 2+ hours",
+        "If power out more than a day, discard refrigerated medication unless label says otherwise"
+      ],
+      "notes": [
+        "Scenario – Extended Power Outage",
+        "Planning – Kids, Older Adults and Access and Functional Needs",
+        "Scenario – Alert Levels and Trigger Quick Card",
+        "Source – Winter Power Failures Self-Help Advice"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S167"
+    },
+    {
+      "title": "Prepare! Don't Let a Winter Storm Take You by Surprise",
+      "url": "https://www.weather.gov/safety/winter-before",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Refuel heating fuel before empty",
+        "Test smoke alarms monthly",
+        "Winter Storm Survival Kit for vehicles",
+        "Keep gas tank near full"
+      ],
+      "notes": [
+        "Planning – Vehicle Emergency Kit",
+        "Planning – Drills and Exercises",
+        "Scenario – Winter Storm and Extreme Cold",
+        "Source – Montana Take-Along Winter Survival Handbook"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S168"
+    },
+    {
+      "title": "Preparing for Earthquakes",
+      "url": "https://www.cdc.gov/earthquakes/safety/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Practise earthquake drills",
+        "Store supplies for at least 3 days",
+        "Floor plan with exits, utility shutoffs and outdoor meeting place",
+        "Know school emergency procedures"
+      ],
+      "notes": [
+        "Scenario – Earthquake",
+        "Planning – Household Emergency Plan Template",
+        "Planning – Drills and Exercises",
+        "Planning – Rally Points and Family Communication",
+        "Source – BC Earthquake Preparedness Before, During and After"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S169"
+    },
+    {
+      "title": "Preparing for Floods",
+      "url": "https://www.cdc.gov/floods/safety/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Out-of-state family contact; practise flood evacuation route",
+        "Inform authorities of special needs",
+        "Turn off gas, power, water before evacuating"
+      ],
+      "notes": [
+        "Scenario – Hurricane and Flood",
+        "Planning – Rally Points and Family Communication"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S170"
+    },
+    {
+      "title": "Preparing for Hurricanes or Other Tropical Storms",
+      "url": "https://www.cdc.gov/hurricanes/safety/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Hurricane watch ~48 h and warning ~36 h before tropical-storm-force winds",
+        "Season May 15 N. Pacific, June 1 Atlantic, ends Nov 30",
+        "Fill water containers; move cars under cover"
+      ],
+      "notes": [
+        "Scenario – Hurricane and Flood",
+        "Planning – Vehicle Emergency Kit"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S171"
+    },
+    {
+      "title": "Preparing for Wildfires",
+      "url": "https://www.cdc.gov/wildfires/safety/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Find several ways to leave your area; drive routes",
+        "NIOSH-approved respirators; children ≥2 can wear masks",
+        "Room closed off from outside air with portable air cleaner"
+      ],
+      "notes": [
+        "Scenario – Wildfire and Smoke",
+        "Scenario – Evacuation",
+        "Source – Wildfire (National Disaster Education Coalition)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S172"
+    },
+    {
+      "title": "Radiation Emergencies (also served at /nuclear-explosion)",
+      "url": "https://www.ready.gov/radiation",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Get inside, stay inside, stay tuned",
+        "10 minutes or more before fallout arrives after a detonation",
+        "Shelter at least 24 hours in basement or centre of building",
+        "Removing outer clothing can remove up to 90% of radioactive material",
+        "Kit: spare clothes and trash bag for contaminated clothing"
+      ],
+      "notes": [
+        "Scenario – Nuclear or Radiological Incident",
+        "Planning – Shelter-in-Place vs Evacuate Decision",
+        "Planning – Bug-Out Bag",
+        "Source – FEMA Planning Guidance for Response to a Nuclear Detonation (2022)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S173"
+    },
+    {
+      "title": "Space Weather",
+      "url": "https://www.ready.gov/space-weather",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Space weather can cause power outages",
+        "Keep car fuel tank at least half full",
+        "Refrigerated medication can stay in closed fridge for several hours",
+        "Avoid phone use unless necessary"
+      ],
+      "notes": [
+        "Scenario – EMP and Long-Term Grid-Down",
+        "Planning – Vehicle Emergency Kit",
+        "Planning – Rally Points and Family Communication"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S174"
+    },
+    {
+      "title": "Turn Around Don't Drown",
+      "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "6 in of fast water knocks over an adult",
+        "12 in carries away most cars; 2 ft carries SUVs and trucks"
+      ],
+      "notes": [
+        "Scenario – Hurricane and Flood",
+        "Planning – Vehicle Emergency Kit",
+        "Planning – Get-Home Bag"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S175"
+    },
+    {
+      "title": "What to Do Before the Tropical Storm or Hurricane",
+      "url": "https://www.weather.gov/safety/hurricane-plan",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Know your zone; family emergency plan: how to contact each other, where to go, what to do"
+      ],
+      "notes": [
+        "Planning – Household Emergency Plan Template",
+        "Scenario – Hurricane and Flood"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S176"
+    },
+    {
+      "title": "What to Do: Get Inside (Radiation Emergencies)",
+      "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Stay inside at least 24 hours",
+        "Stay where you are — do not go out to collect loved ones; schools have plans",
+        "Bring pets inside; sealed pet food safe"
+      ],
+      "notes": [
+        "Scenario – Nuclear or Radiological Incident",
+        "Planning – Get-Home Bag",
+        "Planning – Pets in Emergencies",
+        "Source – FEMA Planning Guidance for Response to a Nuclear Detonation (2022)"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S177"
+    },
+    {
+      "title": "Winter Weather",
+      "url": "https://www.ready.gov/winter-weather",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios"
+      ],
+      "claims": [
+        "Winter Storm Warning: find shelter right away",
+        "Car kit: jumper cables, sand, flashlight, warm clothes, blankets, water, snacks; full tank",
+        "Body temperature below 95°F is an emergency",
+        "Frostbite: do not massage or use heating pad"
+      ],
+      "notes": [
+        "Scenario – Winter Storm and Extreme Cold",
+        "Planning – Vehicle Emergency Kit",
+        "Source – Montana Take-Along Winter Survival Handbook"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S178"
+    },
+    {
+      "title": "Earthquakes | Ready.gov",
+      "url": "https://www.ready.gov/earthquakes",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Drop, Cover, Hold On",
+        "Secure bookcases, refrigerators, water heaters, TVs, wall-hung objects",
+        "Drop, Cover, and Hold On; do not run outside or stand in doorways",
+        "Standard homeowner's insurance does not cover earthquake damage",
+        "If trapped, text or bang on pipe/wall, use whistle",
+        "In tsunami areas go inland/higher ground after shaking stops"
+      ],
+      "notes": [
+        "Planning – Documents, Cash and Insurance",
+        "Planning – Drills and Exercises",
+        "Scenario – Earthquake",
+        "Shelter – Home Hardening by Hazard",
+        "Source – BC Earthquake Preparedness Before, During and After"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-plan"
+      ],
+      "id": "S179"
+    },
+    {
+      "title": "Hurricanes | Ready.gov",
+      "url": "https://www.ready.gov/hurricanes",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Clear drains/gutters, bring in outside furniture, consider hurricane shutters",
+        "Take refuge in a storm shelter or interior room for high winds",
+        "If told to evacuate in a mandatory zone, do so immediately",
+        "Storm surge is historically the leading cause of hurricane deaths",
+        "If trapped by flooding go to highest level, not a closed attic",
+        "Text instead of calling; photograph damage; contact insurer"
+      ],
+      "notes": [
+        "Planning – Shelter-in-Place vs Evacuate Decision",
+        "Scenario – Evacuation",
+        "Scenario – Hurricane and Flood",
+        "Shelter – Home Hardening by Hazard"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-plan"
+      ],
+      "id": "S180"
+    },
+    {
+      "title": "Wildfires | Ready.gov",
+      "url": "https://www.ready.gov/wildfires",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Use fire-resistant materials; 30-ft zone free of leaves/debris",
+        "Designate a room that can be closed off from outside air",
+        "Keep a fire-resistant zone at least 30 ft from the home",
+        "Evacuate immediately if authorities say so",
+        "Smoke: sealable room with portable air cleaner; HVAC recirculate",
+        "Do not return home until authorities say it is safe"
+      ],
+      "notes": [
+        "Scenario – Evacuation",
+        "Scenario – Wildfire and Smoke",
+        "Shelter – Home Hardening by Hazard",
+        "Source – Wildfire (National Disaster Education Coalition)"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-plan"
+      ],
+      "id": "S181"
+    },
+    {
+      "title": "Winter Weather Safety - During",
+      "url": "https://www.weather.gov/safety/winter-during",
+      "publisher": "National Weather Service (NOAA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "planning-checklists",
+        "scenarios",
+        "shelter-construction"
+      ],
+      "claims": [
+        "Put portable generators outside; never use them in homes, garages, crawlspaces or sheds",
+        "Stay with stuck vehicle",
+        "Run engine about 10 minutes per hour; keep exhaust clear; window cracked"
+      ],
+      "notes": [
+        "Planning – Get-Home Bag",
+        "Planning – Vehicle Emergency Kit",
+        "Shelter – Cold-Weather Home Sheltering",
+        "Source – Montana Take-Along Winter Survival Handbook"
+      ],
+      "workers": [
+        "sv-field",
+        "sv-plan"
+      ],
+      "id": "S182"
+    },
+    {
+      "title": "Electromagnetic Pulse",
+      "url": "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance",
+      "publisher": "CISA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "HEMP from high-altitude nuclear detonation is main grid concern",
+        "EO 13865 (2019) charges DHS with EMP/GMD resilience coordination",
+        "Page offers no household guidance"
+      ],
+      "notes": [
+        "Scenario – EMP and Long-Term Grid-Down"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S183"
+    },
+    {
+      "title": "Heat Cramps, Exhaustion, Stroke",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Heat stroke: body temp above 103°F; call 911; do not give fluids",
+        "Heat exhaustion: seek care if vomiting or symptoms over 1 hour"
+      ],
+      "notes": [
+        "Scenario – Extreme Heat"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S184"
+    },
+    {
+      "title": "Heat Safety Tips and Resources",
+      "url": "https://www.weather.gov/safety/heat",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Never safe to leave child, disabled person or pet in a car",
+        "Child can die in a hot car in 10 minutes"
+      ],
+      "notes": [
+        "Scenario – Extreme Heat"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S185"
+    },
+    {
+      "title": "Mass Gathering Incidents",
+      "url": "https://www.ready.gov/public-spaces",
+      "publisher": "Ready.gov (FEMA)",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Run, hide, fight as last resort",
+        "When law enforcement arrives keep hands visible and empty and follow instructions"
+      ],
+      "notes": [
+        "Scenario – Civil Unrest"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S186"
+    },
+    {
+      "title": "What to Do in Radiation Emergencies",
+      "url": "https://www.cdc.gov/radiation-emergencies/response/index.html",
+      "publisher": "CDC",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Get inside, stay inside, stay tuned",
+        "Drink bottled water and eat food in sealed containers"
+      ],
+      "notes": [
+        "Scenario – Nuclear or Radiological Incident"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S187"
+    },
+    {
+      "title": "Winter Weather Warnings, Watches and Advisories",
+      "url": "https://www.weather.gov/safety/winter-ww",
+      "publisher": "NOAA National Weather Service",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "scenarios"
+      ],
+      "claims": [
+        "Blizzard Warning: gusts ≥35 mph with visibility <1/4 mile for ≥3 h",
+        "Ice Storm Warning: ~1/4 in ice"
+      ],
+      "notes": [
+        "Scenario – Winter Storm and Extreme Cold",
+        "Scenario – Alert Levels and Trigger Quick Card"
+      ],
+      "workers": [
+        "sv-plan"
+      ],
+      "id": "S188"
+    },
+    {
+      "title": "A Personal Guide to Safer Living (NCJRS 122423)",
+      "url": "https://www.ojp.gov/pdffiles1/Digitization/122423NCJRS.pdf",
+      "publisher": "US Department of Justice (NCJRS)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "security-defense"
+      ],
+      "claims": [
+        "One-inch deadbolt on each exterior door; strike plate screws at least 3 inches",
+        "Metal or solid-core exterior doors; secure garage-to-house door; 190-degree viewer",
+        "Do not use a charlie bar as the only security for sliding doors",
+        "If someone may be inside, don't go in; call police from a neighbor's"
+      ],
+      "notes": [
+        "Security – Doors, Locks and Windows",
+        "Security – Home Security Basics",
+        "Security – Responding to an Intruder or Violent Incident"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S189"
+    },
+    {
+      "title": "Employee Vigilance - Power of Hello",
+      "url": "https://www.cisa.gov/topics/physical-security/non-confrontational-techniques/power-hello",
+      "publisher": "CISA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "security-defense"
+      ],
+      "claims": [
+        "OHNO: Observe, Initiate a Hello, Navigate the Risk, Obtain Help",
+        "Call 911 for emergencies"
+      ],
+      "notes": [
+        "Security – Situational Awareness"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S190"
+    },
+    {
+      "title": "If You See Something, Say Something",
+      "url": "https://www.dhs.gov/see-something-say-something",
+      "publisher": "DHS",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "security-defense"
+      ],
+      "claims": [
+        "Report suspicious activity to local law enforcement; call 911 in an emergency"
+      ],
+      "notes": [
+        "Security – Situational Awareness"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S191"
+    },
+    {
+      "title": "Mass Gathering Incidents (served at /active-shooter)",
+      "url": "https://www.ready.gov/active-shooter",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "security-defense"
+      ],
+      "claims": [
+        "Run to safety first; hide if you cannot evacuate; fight only as a last resort"
+      ],
+      "notes": [
+        "Security – Situational Awareness"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S192"
+    },
+    {
+      "title": "NIJ crime-prevention booklet (NCJRS 103765, 1986)",
+      "url": "https://www.ojp.gov/pdffiles1/Digitization/103765NCJRS.pdf",
+      "publisher": "US Department of Justice / National Institute of Justice (NCJRS)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "security-defense"
+      ],
+      "claims": [
+        "Light timers or photocells; trim shrubbery near doors and windows; leave a car in the driveway when away",
+        "If you find evidence of a break-in, do not enter; call police"
+      ],
+      "notes": [
+        "Security – Home Security Basics",
+        "Security – Household Privacy and Low Profile"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S193"
+    },
+    {
+      "title": "Falling Off Ladders Can Kill: Use Them Safely (OSHA 3625)",
+      "url": "https://www.osha.gov/sites/default/files/publications/OSHA3625.pdf",
+      "publisher": "OSHA",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction"
+      ],
+      "claims": [
+        "Maintain 3 points of contact; inspect ladders; extension ladders extend 3 ft above landing"
+      ],
+      "notes": [
+        "Shelter – Workshop and Tool Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S194"
+    },
+    {
+      "title": "Hand and Power Tools (OSHA 3080)",
+      "url": "https://www.osha.gov/sites/default/files/publications/osha3080.pdf",
+      "publisher": "OSHA",
+      "source_type": "regulator",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction"
+      ],
+      "claims": [
+        "Keep tools in good condition, use the right tool, inspect before use, wear PPE, guards in place"
+      ],
+      "notes": [
+        "Shelter – Workshop and Tool Safety"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S195"
+    },
+    {
+      "title": "Safe Room Publications and Resources",
+      "url": "https://www.fema.gov/emergency-managers/risk-management/safe-rooms/resources",
+      "publisher": "FEMA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction"
+      ],
+      "claims": [
+        "P-320 'Taking Shelter from the Storm' is the residential safe room guide; ICC 500 is the storm shelter standard"
+      ],
+      "notes": [
+        "Shelter – Safe Rooms and Storm Shelters"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S196"
+    },
+    {
+      "title": "Safe Rooms | FEMA.gov",
+      "url": "https://www.fema.gov/emergency-managers/risk-management/safe-rooms",
+      "publisher": "FEMA",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction"
+      ],
+      "claims": [
+        "A safe room is a hardened structure meeting FEMA criteria for extreme-wind protection",
+        "FEMA P-361 (5th ed.) criteria; P-320 for residential safe rooms"
+      ],
+      "notes": [
+        "Shelter – Safe Rooms and Storm Shelters"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S197"
+    },
+    {
+      "title": "Shelter | Ready.gov",
+      "url": "https://www.ready.gov/shelter",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction"
+      ],
+      "claims": [
+        "Shelter in place in an interior room with few windows",
+        "Sealing a room requires pre-planned plastic sheeting and duct tape",
+        "Mass care shelters provide life-sustaining services"
+      ],
+      "notes": [
+        "Shelter – Shelter in Place"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S198"
+    },
+    {
+      "title": "Home Fires | Ready.gov",
+      "url": "https://www.ready.gov/home-fires",
+      "publisher": "FEMA / Ready.gov",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "shelter-construction",
+        "security-defense"
+      ],
+      "claims": [
+        "Two ways out of each room; practice escape plan twice a year",
+        "Replace alarm batteries twice a year unless 10-year lithium"
+      ],
+      "notes": [
+        "Shelter – Home Hardening by Hazard",
+        "Security – Home Security Basics"
+      ],
+      "workers": [
+        "sv-field"
+      ],
+      "id": "S199"
+    },
+    {
+      "title": "EPA — Soak Up the Rain: Rain Barrels",
+      "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Roof runoff can carry bacteria and roof chemicals — consider before edible irrigation (archived page)"
+      ],
+      "notes": [
+        "Water – Rainwater Catchment and Cisterns"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S200"
+    },
+    {
+      "title": "Emergency Disinfection of Drinking Water",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Boil 1 minute; 3 minutes above 5,000 ft (1,000 m)",
+        "Bleach 8 drops 6% or 6 drops 8.25% per gallon; wait 30 minutes; double for cloudy/cold water",
+        "Iodine 2%: 5 drops per quart, 10 if cloudy, wait 30 minutes",
+        "HTH calcium hypochlorite stock solution method",
+        "Household water sources: water heater, pipes, ice; flowing water preferred over stagnant",
+        "Boiling/disinfection does not remove chemicals or metals"
+      ],
+      "notes": [
+        "Water Hub",
+        "Water Source – EPA Emergency Disinfection of Drinking Water (2006 Library Copy)",
+        "Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)",
+        "Water Source – Hesperian Water for Life (2005)",
+        "Water Source – Survival Water Purification (Jiyani)",
+        "Water – Boil-Water Advisory and Outage Checklist",
+        "Water – Disinfection Methods",
+        "Water – Emergency Water Storage and Rotation",
+        "Water – Filtration and Clarification",
+        "Water – Finding Water at Home and Outdoors",
+        "Water – Solar Disinfection (SODIS) and Distillation",
+        "Water – Storage and Treatment Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S201"
+    },
+    {
+      "title": "Protect Your Home's Water (private wells)",
+      "url": "https://www.epa.gov/privatewells/protect-your-homes-water",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Test private wells annually for total coliform, nitrates, TDS and pH",
+        "Test immediately after floods, land disturbance, nearby construction",
+        "Use certified labs; inspect casing; keep contaminants away"
+      ],
+      "notes": [
+        "Water Hub",
+        "Water – Private Wells, Testing and Flood Recovery",
+        "Water – Pumps and Moving Water Without Power",
+        "Water – Storage and Treatment Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S202"
+    },
+    {
+      "title": "SODIS Manual 2016",
+      "url": "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+      "publisher": "Eawag / Sandec (Swiss Federal Institute of Aquatic Science and Technology)",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Colorless PET bottles ≤ 2 L",
+        "≥ 6 h direct sun including midday; 2 days if > 50% cloud; not in continuous rain",
+        "Water should not be very turbid"
+      ],
+      "notes": [
+        "Water Hub",
+        "Water – Filtration and Clarification",
+        "Water – Solar Disinfection (SODIS) and Distillation"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S203"
+    },
+    {
+      "title": "TWDB — Rainwater Harvesting program",
+      "url": "https://www.twdb.texas.gov/innovativewater/rainwater/",
+      "publisher": "Texas Water Development Board",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Texas sales-tax exemption for rainwater equipment; HOAs cannot ban installations"
+      ],
+      "notes": [
+        "Water Source – Texas Manual on Rainwater Harvesting (TWDB, 3rd Edition)",
+        "Water – Rainwater Catchment and Cisterns"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S204"
+    },
+    {
+      "title": "Texas Manual on Rainwater Harvesting (3rd ed.)",
+      "url": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/RainwaterHarvestingManual_3rdedition.pdf",
+      "publisher": "Texas Water Development Board",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "~0.62 gal per sq ft per inch of rain",
+        "First flush ≥ 10 gal per 1,000 sq ft",
+        "Potable rainwater requires filtration and disinfection"
+      ],
+      "notes": [
+        "Water Hub",
+        "Water Source – Texas Manual on Rainwater Harvesting (TWDB, 3rd Edition)",
+        "Water – Pumps and Moving Water Without Power",
+        "Water – Rainwater Catchment and Cisterns"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S205"
+    },
+    {
+      "title": "UGA Extension — Preparing an Emergency Food Supply: Storing Water Supplies",
+      "url": "https://www.fcs.uga.edu/extension/preparing-an-emergency-food-supply-storing-water-supplies",
+      "publisher": "University of Georgia Extension",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "med",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "1 gallon/person/day; ≥ 2 quarts drinking",
+        "Household sources: water heater, pipes, toilet tank",
+        "Gives 10-minute boil and 5.25% bleach doses (older than EPA's current figures)"
+      ],
+      "notes": [
+        "Water – Disinfection Methods",
+        "Water – Emergency Water Storage and Rotation",
+        "Water – Finding Water at Home and Outdoors"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S206"
+    },
+    {
+      "title": "Utah DEQ — Emergency Water Storage",
+      "url": "https://deq.utah.gov/ddw/emergency-water-storage",
+      "publisher": "Utah Department of Environmental Quality, Division of Drinking Water",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "1 gallon/person/day for 2 weeks",
+        "Food-grade containers; avoid milk jugs",
+        "Rotate every 1–2 years"
+      ],
+      "notes": [
+        "Water Hub",
+        "Water Source – FEMA and Red Cross Food and Water in an Emergency (2004)",
+        "Water – Emergency Water Storage and Rotation",
+        "Water – Storage and Treatment Checklist"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S207"
+    },
+    {
+      "title": "What to Do After the Flood (EPA 816-F-05-021)",
+      "url": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Do not turn on flooded pump until wiring checked",
+        "Wells >10 years old or <50 ft deep likely contaminated",
+        "Shock chlorination with ~1 gallon bleach; wait 6–24 h; flush",
+        "Test for bacteria 7–10 days after disinfection"
+      ],
+      "notes": [
+        "Water – Boil-Water Advisory and Outage Checklist",
+        "Water – Private Wells, Testing and Flood Recovery"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S208"
+    },
+    {
+      "title": "What to Do With Your Private Well After a Flood",
+      "url": "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood",
+      "publisher": "U.S. EPA",
+      "source_type": "government",
+      "retrieved": "2026-12-09",
+      "refresh_due": "2027-03-09",
+      "confidence": "high",
+      "subjects": [
+        "water"
+      ],
+      "claims": [
+        "Landing page for flooded-well guidance (PDF 816-F-05-021)"
+      ],
+      "notes": [
+        "Water – Private Wells, Testing and Flood Recovery"
+      ],
+      "workers": [
+        "sv-sustain"
+      ],
+      "id": "S209"
+    }
+  ]
+}

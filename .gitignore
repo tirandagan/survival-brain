@@ -1,0 +1,34 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+!.env.example
+.raw/secrets/
+*.secret
+
+
+node_modules/
+tools/obsidian-node-card/main.js
+tools/obsidian-graph-glyphs/main.js
+
+# --- Survival Brain privacy & size boundaries ------------------------------
+# Extracted library text (copyrighted books, GBs) and private household extracts.
+# `cache` is a symlink to ../survival-brain-cache, so no trailing slash.
+/cache
+/cache/
+# Private household notes (family names, locations, medications, callsigns).
+**/wiki/private/
+# Obsidian per-device UI state and the repo-root vault config (open `vaults/` instead).
+**/.obsidian/workspace*.json
+/.obsidian/
+# Plugin build outputs in tools/ (installed copies live in vaults/.obsidian/plugins/).
+tools/*/main.js
+

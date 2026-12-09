@@ -1,0 +1,119 @@
+# Brainstein spec v3 — Survival & Emergency Readiness Brain
+spec_version: 3
+slug: "survival-brain"
+title: "Survival Brain"
+domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
+buyer: "A household preparedness lead (and their family) who needs source-cited, offline-capable answers, checklists, and plans for emergencies, grid-down scenarios, evacuation, sheltering in place, and long-term self-reliance."
+owner: "Tiran Dagan"
+repo_url: "local-only"
+license_name: "Private - personal use"
+research_refresh_cadence: "quarterly for official agency guidance (FEMA/Ready.gov, CDC, USDA/NCHFP, Red Cross, HHS/REMM, FCC/ARRL); before any change to medical, water-treatment, food-preservation, or radiation guidance"
+workflows:
+  - "Library intake: catalog the offline Preparedness library and extract text with provenance"
+  - "Domain synthesis: water, food, medical, shelter, fire, energy, comms, navigation, security, NBC/EMP, homesteading"
+  - "Guidance verification: check legacy book claims against current official sources"
+  - "Checklists and kits: bug-out bag, EDC, home supplies, vehicle, medical, last-minute"
+  - "Family emergency plan review: contacts, rally points, evacuation routes, comms plan"
+  - "Inventory gap analysis: compare personal prep inventory against checklists and shelf life"
+  - "Scenario playbooks: power outage, winter storm, hurricane/flood, wildfire, pandemic, nuclear/radiological, civil unrest, EMP/grid-down"
+raw_sources:
+  - "Offline Preparedness library on Dropbox (Knowledge Libraries, Survival Library, Military Manuals, Maps, Training, Software) referenced by path via references/library-catalog, never copied"
+  - "Personal Prep Inventory spreadsheets, Access DB, and box-content reports (private)"
+  - "Family emergency planning and training decks (private)"
+  - "LoRa / Meshtastic communication project technical data"
+enrichment_sources:
+  - "Ready.gov / FEMA preparedness guidance"
+  - "CDC emergency water, food safety, and disaster health guidance"
+  - "USDA / National Center for Home Food Preservation canning and food storage guidance"
+  - "American Red Cross first aid and disaster preparedness"
+  - "HHS REMM, EPA, and NRC radiological emergency guidance"
+  - "FCC / ARRL / NOAA emergency communications and weather radio"
+  - "U.S. Army field manuals (public domain) for fieldcraft"
+deliverables:
+  - "Readiness scorecard (by domain)"
+  - "Kit and supply checklists with shelf-life tracking"
+  - "Scenario playbooks"
+  - "Family emergency plan"
+  - "Inventory gap report"
+  - "Guidance conflict register (legacy book vs. current official guidance)"
+refusal_rules:
+  - "No medication dosing, antibiotic, surgical, or treatment instruction without a current authoritative source and an explicit 'seek professional care when available' note"
+  - "No water-treatment, canning, or food-preservation procedure stated as safe unless it matches current CDC/EPA/USDA-NCHFP guidance"
+  - "No radiation, chemical, or biological protective-action claim without current HHS/REMM, EPA, CDC, or NRC sourcing"
+  - "No weapons manufacture, explosives, or offensive harm instructions; security content limited to lawful defensive preparedness"
+  - "No private family data (inventory, contacts, addresses, radio configs) in sample vaults, packages, or anything published"
+  - "No unsourced claims; legacy library claims are cited by file and page and marked 'legacy' until verified"
+safety_risks:
+  - "Outdated or dangerous guidance in older prepper books (pre-2015 medical, canning, water, radiation advice)"
+  - "Folklore survival tips (e.g., drinking urine, sucking snakebite venom) presented as fact"
+  - "Personal family data in raw inputs"
+  - "Overconfident synthesis from a single book source"
+  - "Copyrighted library content reproduced at length instead of summarized with citation"
+playbook_steps:
+  - "Catalog and extract library text with path provenance"
+  - "Synthesize each domain with citations to library files and current official sources"
+  - "Verify high-stakes claims against current official guidance; log conflicts"
+  - "Build checklists and scenario playbooks from verified notes"
+  - "Run inventory gap analysis against checklists"
+audit_focus:
+  - "medical and water/food-safety claim verification"
+  - "source-ledger freshness for official guidance"
+  - "private-data exclusion from packages"
+  - "citation coverage of deliverables"
+next_action_signals:
+  - "official guidance refresh_due exceeded"
+  - "domain without verified notes"
+  - "inventory item past shelf life"
+  - "open guidance conflict not resolved"
+claim_ledger_policy: "single-source marked; second source preferred"
+second_source_policy: "required for medical, water, food-safety, radiation, numeric, and high-stakes claims"
+source_refresh_days: 90
+confidence_policy: "evidence-based, practitioner, contested, folklore"
+canon_seed_count: 12
+canon_targets:
+canon_fold_targets:
+note_line_floor: 60
+wikilink_target: 8
+seed_gaps:
+  - "Which legacy library claims conflict with current official guidance?"
+  - "Which inventory items are missing or expired relative to checklists?"
+seed_questions:
+  - "What is the current official water-disinfection procedure (boil, bleach ratios, filtration) and does the library agree?"
+  - "What are the current shelter-in-place and potassium iodide guidelines for a radiological emergency?"
+  - "What does a 72-hour vs. 2-week vs. 3-month household supply look like for this family?"
+seed_experiments:
+  - "Source-to-claim spot-check probe on 20 medical claims"
+  - "Inventory vs. checklist diff"
+flow_playbooks:
+  - "Claim Verification Flow"
+  - "Multi-Agent Fan-Out Research Flow"
+  - "Context Compaction Routine"
+verification_modes:
+  - "tool-result audit"
+  - "fresh-context verifier"
+  - "claim-ledger review"
+eval_seed_count: 20
+secretary_mode: "single"
+curator_themes:
+publish_surface: "none-private"
+public_exclude_patterns:
+  - ".raw"
+  - ".obsidian"
+  - "hot.md"
+  - "log.md"
+  - "wiki/private"
+  - "cache"
+  - "references/source-ledger.json"
+  - "references/claim-ledger.md"
+public_content_policy: "not published; private household brain"
+corpus_scope_policy: "each corpus note states source file, date, and non-scope"
+context_budget_policy: "hot cache plus progress file plus just-in-time retrieval"
+retrieval_pattern: "wiki plus ripgrep over extracted text cache plus graph traversal"
+provenance_trace_policy: "source file/page to claim to note to checklist/playbook"
+memory_governance_policy: "write, store, retrieve, execute, share, forget, rollback"
+mutation_policy: "advisory-read-only-v1"
+adapter_domain_depth: "schemas plus importers plus synthesis plus renderers plus fixtures plus tests"
+live_api_spend_cap_usd: 0
+answer_engine_policy: "useful primary-source passages, no GEO hacks"
+substance_profile: "fable-grade"
+uncertainty_eval_policy: "reward no data; penalize confident unsupported answers"

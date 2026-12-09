@@ -1,0 +1,8 @@
+{
+  "showRibbon": false,
+  "cssTheme": "Darkyan",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "brain"
+  ]
+}

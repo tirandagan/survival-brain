@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-node-card",
+  "version": "0.1.0",
+  "description": "Open a rendered note card instead of the note when clicking nodes in Graph view / Canvas.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "install-vault": "node scripts/install-to-vault.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "0.25.12",
+    "monkey-around": "3.0.0",
+    "obsidian": "1.16.0",
+    "typescript": "5.9.3"
+  }
+}

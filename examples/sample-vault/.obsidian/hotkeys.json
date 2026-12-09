@@ -1,0 +1,21 @@
+{
+  "graph:open": [{ "modifiers": ["Alt"], "key": "G" }],
+  "graph:open-local": [{ "modifiers": ["Alt"], "key": "L" }],
+  "global-search:open": [{ "modifiers": ["Alt"], "key": "F" }],
+  "switcher:open": [{ "modifiers": ["Alt"], "key": "Q" }],
+  "command-palette:open": [{ "modifiers": ["Alt"], "key": "P" }],
+  "backlink:open": [{ "modifiers": ["Alt"], "key": "B" }],
+  "outgoing-links:open": [{ "modifiers": ["Alt"], "key": "K" }],
+  "outline:open": [{ "modifiers": ["Alt"], "key": "O" }],
+  "tag-pane:open": [{ "modifiers": ["Alt"], "key": "T" }],
+  "file-explorer:open": [{ "modifiers": ["Alt"], "key": "E" }],
+  "file-explorer:reveal-active-file": [{ "modifiers": ["Alt"], "key": "R" }],
+  "bookmarks:open": [{ "modifiers": ["Alt"], "key": "M" }],
+  "canvas:new-file": [{ "modifiers": ["Alt"], "key": "C" }],
+  "daily-notes": [{ "modifiers": ["Alt"], "key": "D" }],
+  "markdown:toggle-preview": [{ "modifiers": ["Alt"], "key": "V" }],
+  "app:toggle-left-sidebar": [{ "modifiers": ["Alt"], "key": "[" }],
+  "app:toggle-right-sidebar": [{ "modifiers": ["Alt"], "key": "]" }],
+  "app:go-back": [{ "modifiers": ["Alt"], "key": "ArrowLeft" }],
+  "app:go-forward": [{ "modifiers": ["Alt"], "key": "ArrowRight" }]
+}

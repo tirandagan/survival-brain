@@ -1,0 +1,984 @@
+[
+ {
+  "title": "Bleeding (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/000045.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Direct pressure is the most important step for external bleeding",
+   "Do not remove impaled objects; pad around them",
+   "Add dressings over soaked ones rather than removing them",
+   "Tourniquet for life-threatening limb bleeding when pressure fails, 2-3 in above wound, avoid joint"
+  ],
+  "notes": [
+   "Medical – Severe Bleeding and Tourniquets",
+   "Medical – First Aid Priorities and Shock"
+  ]
+ },
+ {
+  "title": "Cuts and puncture wounds",
+  "url": "https://medlineplus.gov/ency/article/000043.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Wash minor cuts with mild soap and water",
+   "Rinse punctures 5 minutes under running water",
+   "Call 911 if bleeding not stopped after 10 minutes of pressure",
+   "Seek care for bites, wounds >1/4 inch deep, embedded objects, infection signs, tetanus >10 years"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection"
+  ]
+ },
+ {
+  "title": "How to make a splint",
+  "url": "https://medlineplus.gov/ency/article/000040.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Splint in position found; include joint above and below",
+   "Pad well; check for swelling, paleness, numbness; loosen if needed",
+   "If no medical help and limb pale and bent, gently realigning may improve circulation"
+  ],
+  "notes": [
+   "Medical – Fractures, Sprains and Splinting",
+   "Medical – Austere Medicine When Help Is Not Coming"
+  ]
+ },
+ {
+  "title": "Broken bone",
+  "url": "https://medlineplus.gov/ency/article/000001.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Cover open fractures, do not probe",
+   "Check capillary refill (~2 seconds) beyond fracture",
+   "Do not use tourniquet unless bleeding life threatening"
+  ],
+  "notes": [
+   "Medical – Fractures, Sprains and Splinting"
+  ]
+ },
+ {
+  "title": "Sprains",
+  "url": "https://medlineplus.gov/ency/article/000041.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Sprains: ice wrapped in cloth, rest the joint, wrap firmly but not tightly, splint if needed"
+  ],
+  "notes": [
+   "Medical – Fractures, Sprains and Splinting"
+  ]
+ },
+ {
+  "title": "Shock",
+  "url": "https://medlineplus.gov/ency/article/000039.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Shock position: lay flat, raise legs ~12 in unless head/neck/spine/leg injury",
+   "Nothing by mouth; keep warm; recheck breathing every 5 minutes",
+   "Log roll if vomiting with suspected spinal injury"
+  ],
+  "notes": [
+   "Medical – First Aid Priorities and Shock",
+   "Medical – Severe Bleeding and Tourniquets"
+  ]
+ },
+ {
+  "title": "Burns",
+  "url": "https://medlineplus.gov/ency/article/000030.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Cool minor burns with cool (not ice) water 5-30 minutes",
+   "Do not apply butter, oil, ice or household remedies to severe burns",
+   "Do not remove stuck clothing or break blisters; cover with dry sterile dressing"
+  ],
+  "notes": [
+   "Medical – Burns"
+  ]
+ },
+ {
+  "title": "CPR - adult and child after onset of puberty",
+  "url": "https://medlineplus.gov/ency/article/000013.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "30 compressions to 2 breaths, about 2 inches deep, 100-120 per minute",
+   "Lay rescuers should not check for a pulse",
+   "Use AED as soon as available; give naloxone for suspected opioid overdose without interrupting CPR"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position"
+  ]
+ },
+ {
+  "title": "CPR - young child",
+  "url": "https://medlineplus.gov/ency/article/000012.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Child CPR steps for age 1 to puberty"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position"
+  ]
+ },
+ {
+  "title": "CPR - infant",
+  "url": "https://medlineplus.gov/ency/article/000011.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Infant CPR steps"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position"
+  ]
+ },
+ {
+  "title": "Choking - adult or child over 1 year",
+  "url": "https://medlineplus.gov/ency/article/000049.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Cycles of 5 back blows then 5 abdominal thrusts",
+   "Chest thrusts for pregnant or obese people",
+   "If unconscious begin CPR and look in mouth before breaths"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position"
+  ]
+ },
+ {
+  "title": "Choking - infant under 1 year",
+  "url": "https://medlineplus.gov/ency/article/000048.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Infants: back blows and chest thrusts, no abdominal thrusts"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position"
+  ]
+ },
+ {
+  "title": "Updated CPR guidelines tackle choking response, opioid-related emergencies and a revised Chain of Survival",
+  "url": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival",
+  "publisher": "American Heart Association",
+  "source_type": "standards-body",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "2025 AHA guidelines: alternate 5 back blows and 5 abdominal thrusts for conscious choking adults and children",
+   "Infants: 5 back blows and 5 chest thrusts; no abdominal thrusts",
+   "First lay-public naloxone guidance",
+   "Delay newborn cord clamping at least 60 seconds"
+  ],
+  "notes": [
+   "Medical – CPR, Choking and Recovery Position",
+   "Medical – Emergency Childbirth"
+  ]
+ },
+ {
+  "title": "Hypothermia (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/000038.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Do not assume a cold motionless person is dead",
+   "No direct heat, no alcohol; warm sweet nonalcoholic drinks only if alert and can swallow",
+   "Move severe hypothermia victims with minimal exertion"
+  ],
+  "notes": [
+   "Medical – Cold Injuries (Hypothermia and Frostbite)"
+  ]
+ },
+ {
+  "title": "Frostbite (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/000057.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Rewarm in 104-108 F (40-42.2 C) water for 15-30 minutes when help is far",
+   "Do not thaw if refreezing possible; no rubbing; no direct dry heat",
+   "Treat hypothermia first"
+  ],
+  "notes": [
+   "Medical – Cold Injuries (Hypothermia and Frostbite)"
+  ]
+ },
+ {
+  "title": "Preventing Hypothermia",
+  "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Body temperature below 95 F is an emergency",
+   "Hypothermia can occur above 40 F when wet",
+   "Perform CPR even if the person appears dead"
+  ],
+  "notes": [
+   "Medical – Cold Injuries (Hypothermia and Frostbite)"
+  ]
+ },
+ {
+  "title": "Avoid, Spot, Treat Frostbite & Hypothermia (CS253565-A)",
+  "url": "https://www.cdc.gov/winter-weather/media/pdf/avoid-spot-treat-frostbite.pdf",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Frostbite signs: redness/pain, white or grayish-yellow skin, firm or waxy, numb",
+   "Warm-to-touch water; do not walk on frostbitten feet; no fireplace/heat lamp/heating pad; do not rub"
+  ],
+  "notes": [
+   "Medical – Cold Injuries (Hypothermia and Frostbite)"
+  ]
+ },
+ {
+  "title": "Heat-Related Illnesses (What to look for / What to do)",
+  "url": "https://www.cdc.gov/disasters/extremeheat/pdf/Heat_Related_Illness.pdf",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Heat stroke: 103 F or higher, call 911, cool, do not give anything to drink",
+   "Heat exhaustion: cool place, loosen clothes, cool cloths, sip water; get help if vomiting or >1 hour"
+  ],
+  "notes": [
+   "Medical – Heat Illness"
+  ]
+ },
+ {
+  "title": "Heat emergencies (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/000056.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "If alert give sips of sports drink or 1 tsp salt per quart water, half cup every 15 minutes",
+   "No salt tablets, no fever reducers, no alcohol/caffeine, nothing by mouth if vomiting or unconscious"
+  ],
+  "notes": [
+   "Medical – Heat Illness"
+  ]
+ },
+ {
+  "title": "Emergency Wound Care After a Natural Disaster",
+  "url": "https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Avoid floodwater with open wounds",
+   "Flood wound with bottled/clean running water (saline preferred), clean around with soap",
+   "Leave unclean wounds, bites and punctures open; review every 24 hours",
+   "Seek care for embedded objects, bites, dirty punctures, infection or sepsis signs; tetanus evaluation"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection",
+   "Medical – Austere Medicine When Help Is Not Coming"
+  ]
+ },
+ {
+  "title": "What to Do to Prevent Getting Hurt or Sick After a Disaster",
+  "url": "https://www.cdc.gov/natural-disasters/response/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Do not let a wound touch floodwater",
+   "Generators outdoors at least 20 feet from home",
+   "Wash hands with soap and boiled or disinfected water during cleanup"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection",
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "About Handwashing",
+  "url": "https://www.cdc.gov/clean-hands/about/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Scrub at least 20 seconds",
+   "Sanitizer with at least 60% alcohol when soap and water unavailable"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Water and hygiene during an emergency",
+  "url": "https://www.cdc.gov/water-emergency/about/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical",
+   "water"
+  ],
+  "claims": [
+   "Use bottled, boiled or treated water for handwashing and hygiene when supply is unsafe",
+   "Boil 1 minute (3 minutes above 6,500 ft)",
+   "Bleach 8 drops per gallon of 5-9% sodium hypochlorite, wait 30 minutes"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Cholera Treatment",
+  "url": "https://www.cdc.gov/cholera/treatment/index.html",
+  "publisher": "Centers for Disease Control and Prevention",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Rehydration is the most important treatment; start ORS immediately",
+   "ORS mixed with boiled or treated water",
+   "Avoid juice, soft drinks and sports drinks for diarrhea"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Diarrhoeal disease fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+  "publisher": "World Health Organization",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Treat diarrhoea with ORS; zinc 10-14 days in children shortens duration"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Dehydration (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/000982.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Signs of dehydration and when to seek care"
+  ],
+  "notes": [
+   "Medical – Sanitation, Hygiene and Diarrheal Disease"
+  ]
+ },
+ {
+  "title": "Make a First Aid Kit (Anatomy of a First Aid Kit)",
+  "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/anatomy-of-a-first-aid-kit.html",
+  "publisher": "American Red Cross",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Recommended contents of a family-of-four first aid kit",
+   "Keep kits at home and in car; check expiry dates and replace used items"
+  ],
+  "notes": [
+   "Medical – Household First Aid Kit Checklist",
+   "Medical Hub"
+  ]
+ },
+ {
+  "title": "First aid kit (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/001958.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Household first aid kit contents"
+  ],
+  "notes": [
+   "Medical – Household First Aid Kit Checklist"
+  ]
+ },
+ {
+  "title": "ACS Stop the Bleed - Get Trained",
+  "url": "https://www.stopthebleed.org/training/",
+  "publisher": "American College of Surgeons",
+  "source_type": "standards-body",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Three bleeding-control actions: direct pressure, wound packing, tourniquet",
+   "Bleeding is the number one cause of preventable death after injury"
+  ],
+  "notes": [
+   "Medical – Severe Bleeding and Tourniquets"
+  ]
+ },
+ {
+  "title": "Build a Kit",
+  "url": "https://www.ready.gov/kit",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical",
+   "planning"
+  ],
+  "claims": [
+   "Keep a supply of prescription medicines; glasses and contact solution; first aid kit",
+   "One gallon of water per person per day"
+  ],
+  "notes": [
+   "Medical – Medication and Medical Device Go-Bag Checklist",
+   "Medical – Chronic Conditions and Medication Planning"
+  ]
+ },
+ {
+  "title": "People with Disabilities",
+  "url": "https://www.ready.gov/disability",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Keep a medication list with dosage and allergies; cooler and chemical ice packs for refrigerated medicine",
+   "Record device model/serial numbers; extra batteries; plan for power-dependent equipment; know more than one dialysis facility"
+  ],
+  "notes": [
+   "Medical – Chronic Conditions and Medication Planning",
+   "Medical – Medication and Medical Device Go-Bag Checklist"
+  ]
+ },
+ {
+  "title": "Information Regarding Insulin Storage and Switching Between Products in an Emergency",
+  "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+  "publisher": "U.S. Food and Drug Administration",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Insulin vials/cartridges may be kept at 59-86 F for up to 28 days",
+   "Do not use frozen insulin; keep cool and out of sunlight; replace heat-exposed insulin when possible"
+  ],
+  "notes": [
+   "Medical – Chronic Conditions and Medication Planning"
+  ]
+ },
+ {
+  "title": "Safe Drug Use After a Natural Disaster",
+  "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+  "publisher": "U.S. Food and Drug Administration",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Keep a medicine list and copy of prescriptions; obtain early refills; waterproof containers",
+   "Discard medicines exposed to floodwater, except lifesaving drugs that look unchanged until replaced",
+   "Reconstitute only with purified or bottled water"
+  ],
+  "notes": [
+   "Medical – Chronic Conditions and Medication Planning"
+  ]
+ },
+ {
+  "title": "Don't Be Tempted to Use Expired Medicines",
+  "url": "https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines",
+  "publisher": "U.S. Food and Drug Administration",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Expired medicines may be less effective or risky; sub-potent antibiotics can fail and drive resistance"
+  ],
+  "notes": [
+   "Medical – Chronic Conditions and Medication Planning",
+   "Medical – Austere Medicine When Help Is Not Coming"
+  ]
+ },
+ {
+  "title": "Colloidal Silver",
+  "url": "https://www.nccih.nih.gov/health/colloidal-silver",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "FDA: colloidal silver is not safe or effective for any disease",
+   "Can cause argyria"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Echinacea",
+  "url": "https://www.nccih.nih.gov/health/echinacea",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Evidence for colds is mixed; allergic reactions possible"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Aloe Vera",
+  "url": "https://www.nccih.nih.gov/health/aloe-vera",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Topical gel generally well tolerated; oral latex causes cramps/diarrhea; leaf extracts linked to hepatitis"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Tea Tree Oil",
+  "url": "https://www.nccih.nih.gov/health/tea-tree-oil",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Never swallow tea tree oil; small evidence for acne and athlete's foot"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Using Dietary Supplements Wisely",
+  "url": "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Supplements can interact with medicines and raise bleeding risk around surgery"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Herbs at a Glance",
+  "url": "https://www.nccih.nih.gov/health/herbsataglance",
+  "publisher": "NIH National Center for Complementary and Integrative Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Index of evidence summaries for individual herbs"
+  ],
+  "notes": [
+   "Medical – Herbal and Bush Medicine Evidence"
+  ]
+ },
+ {
+  "title": "Disaster Distress Helpline",
+  "url": "https://www.samhsa.gov/find-help/disaster-distress-helpline",
+  "publisher": "Substance Abuse and Mental Health Services Administration",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Call or text 1-800-985-5990 for disaster-related distress; 988 for suicide and crisis"
+  ],
+  "notes": [
+   "Medical – Disaster Mental Health and Psychological First Aid"
+  ]
+ },
+ {
+  "title": "Coping With Traumatic Events",
+  "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+  "publisher": "National Institute of Mental Health",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Fear and stress reactions are normal after trauma",
+   "Seek help if symptoms persist or interfere with daily life; call or text 988 in crisis"
+  ],
+  "notes": [
+   "Medical – Disaster Mental Health and Psychological First Aid"
+  ]
+ },
+ {
+  "title": "Psychological first aid: Guide for field workers",
+  "url": "https://www.who.int/publications/i/item/9789241548205",
+  "publisher": "World Health Organization",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Psychological first aid is humane, supportive, practical help to people in serious crisis events"
+  ],
+  "notes": [
+   "Medical – Disaster Mental Health and Psychological First Aid"
+  ]
+ },
+ {
+  "title": "Dental Emergencies",
+  "url": "https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies",
+  "publisher": "American Dental Association (MouthHealthy)",
+  "source_type": "practitioner",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Knocked-out permanent tooth: keep moist, reinsert without touching root or store in milk/cheek, see dentist right away",
+   "Do not put aspirin on aching tooth or gums"
+  ],
+  "notes": [
+   "Medical – Dental Emergencies"
+  ]
+ },
+ {
+  "title": "Toothaches (Medical Encyclopedia)",
+  "url": "https://medlineplus.gov/ency/article/003067.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "OTC pain medicine if dentist unavailable; seek care for severe pain, pain >1-2 days, fever"
+  ],
+  "notes": [
+   "Medical – Dental Emergencies"
+  ]
+ },
+ {
+  "title": "Emergency delivery: What to do when baby comes before you can reach the hospital",
+  "url": "https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital",
+  "publisher": "Ohio State University Wexner Medical Center",
+  "source_type": "practitioner",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "med",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Call obstetrician/911 and follow dispatcher",
+   "Dry, warm, skin-to-skin; clear mouth and nose",
+   "Do not cut cord ideally; if needed wait until it stops pulsating, tie in two places 6-8 in from baby"
+  ],
+  "notes": [
+   "Medical – Emergency Childbirth"
+  ]
+ },
+ {
+  "title": "Childbirth and Miscarriage in an Emergency",
+  "url": "https://www.stjohn.org.nz/First-Aid/First-Aid-Library/Childbirth-and-Miscarriage-in-an-Emergency/",
+  "publisher": "St John New Zealand",
+  "source_type": "practitioner",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "med",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Lay-rescuer emergency childbirth and miscarriage first aid; watch for heavy bleeding"
+  ],
+  "notes": [
+   "Medical – Emergency Childbirth"
+  ]
+ },
+ {
+  "title": "Unconsciousness - first aid",
+  "url": "https://medlineplus.gov/ency/article/000022.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Check airway and breathing; recovery position if breathing and no spinal injury"
+  ],
+  "notes": [
+   "Medical – First Aid Priorities and Shock"
+  ]
+ },
+ {
+  "title": "Head injury - first aid",
+  "url": "https://medlineplus.gov/ency/article/000028.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Red flags for head injury requiring emergency care"
+  ],
+  "notes": [
+   "Medical – First Aid Priorities and Shock"
+  ]
+ },
+ {
+  "title": "Snake bites",
+  "url": "https://medlineplus.gov/ency/article/000031.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Do not cut, suck, apply tourniquet or ice to snakebites"
+  ],
+  "notes": [
+   "Medical – Wound Care and Infection"
+  ]
+ },
+ {
+  "title": "Insect bites and stings",
+  "url": "https://medlineplus.gov/ency/article/000033.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "medical"
+  ],
+  "claims": [
+   "Anaphylaxis signs need 911; use epinephrine auto-injector if prescribed"
+  ],
+  "notes": [
+   "Medical – First Aid Priorities and Shock"
+  ]
+ }
+]

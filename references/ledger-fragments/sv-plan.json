@@ -1,0 +1,816 @@
+[
+  {
+    "title": "Power Outages",
+    "url": "https://www.ready.gov/power-outages",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Generators, camp stoves and charcoal grills only outdoors, at least 20 ft from windows, doors and attached garages",
+      "Never use a gas stove or oven to heat the home",
+      "Battery-backup CO detectors on every level",
+      "Fridge keeps food cold about 4 hours; full freezer about 48 hours",
+      "Discard food at 40°F or higher for 2+ hours",
+      "If power out more than a day, discard refrigerated medication unless label says otherwise"
+    ],
+    "notes": [
+      "Scenario – Extended Power Outage",
+      "Planning – Kids, Older Adults and Access and Functional Needs",
+      "Scenario – Alert Levels and Trigger Quick Card",
+      "Source – Winter Power Failures Self-Help Advice"
+    ]
+  },
+  {
+    "title": "Winter Weather",
+    "url": "https://www.ready.gov/winter-weather",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Winter Storm Warning: find shelter right away",
+      "Car kit: jumper cables, sand, flashlight, warm clothes, blankets, water, snacks; full tank",
+      "Body temperature below 95°F is an emergency",
+      "Frostbite: do not massage or use heating pad"
+    ],
+    "notes": [
+      "Scenario – Winter Storm and Extreme Cold",
+      "Planning – Vehicle Emergency Kit",
+      "Source – Montana Take-Along Winter Survival Handbook"
+    ]
+  },
+  {
+    "title": "Extreme Heat",
+    "url": "https://www.ready.gov/heat",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Extreme heat: above 90°F with high humidity for at least 2–3 days",
+      "Do not rely on a fan as primary cooling device",
+      "Heat stroke: body temperature above 103°F; call 911",
+      "Never leave people or pets in a closed car"
+    ],
+    "notes": [
+      "Scenario – Extreme Heat",
+      "Planning – Pets in Emergencies"
+    ]
+  },
+  {
+    "title": "Hurricanes",
+    "url": "https://www.ready.gov/hurricanes",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "If told to evacuate in a mandatory zone, do so immediately",
+      "Storm surge is historically the leading cause of hurricane deaths",
+      "If trapped by flooding go to highest level, not a closed attic",
+      "Text instead of calling; photograph damage; contact insurer"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Scenario – Evacuation",
+      "Planning – Shelter-in-Place vs Evacuate Decision"
+    ]
+  },
+  {
+    "title": "Floods",
+    "url": "https://www.ready.gov/floods",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Homeowner's insurance does not cover flooding; NFIP policy can take up to 30 days",
+      "Keep 1 or more days of food and water; documents in waterproof containers with password-protected digital copies",
+      "If trapped in car with water rising inside, get on the roof"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Planning – Documents, Cash and Insurance",
+      "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)"
+    ]
+  },
+  {
+    "title": "Wildfires",
+    "url": "https://www.ready.gov/wildfires",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Keep a fire-resistant zone at least 30 ft from the home",
+      "Evacuate immediately if authorities say so",
+      "Smoke: sealable room with portable air cleaner; HVAC recirculate",
+      "Do not return home until authorities say it is safe"
+    ],
+    "notes": [
+      "Scenario – Wildfire and Smoke",
+      "Scenario – Evacuation",
+      "Source – Wildfire (National Disaster Education Coalition)"
+    ]
+  },
+  {
+    "title": "Earthquakes",
+    "url": "https://www.ready.gov/earthquakes",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Drop, Cover, and Hold On; do not run outside or stand in doorways",
+      "Standard homeowner's insurance does not cover earthquake damage",
+      "If trapped, text or bang on pipe/wall, use whistle",
+      "In tsunami areas go inland/higher ground after shaking stops"
+    ],
+    "notes": [
+      "Scenario – Earthquake",
+      "Planning – Drills and Exercises",
+      "Planning – Documents, Cash and Insurance",
+      "Source – BC Earthquake Preparedness Before, During and After"
+    ]
+  },
+  {
+    "title": "Pandemics",
+    "url": "https://www.ready.gov/pandemic",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Gather supplies for several days or weeks; buy slowly so everyone can get what they need",
+      "Prepare for school/workplace closures",
+      "Wash hands 20 s or sanitizer ≥60% alcohol",
+      "Keep password-protected digital copies of documents"
+    ],
+    "notes": [
+      "Scenario – Pandemic",
+      "Source – Last Minute Preparations Pandemic Shopping List",
+      "Planning – Household Emergency Plan Template"
+    ]
+  },
+  {
+    "title": "Radiation Emergencies (also served at /nuclear-explosion)",
+    "url": "https://www.ready.gov/radiation",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Get inside, stay inside, stay tuned",
+      "10 minutes or more before fallout arrives after a detonation",
+      "Shelter at least 24 hours in basement or centre of building",
+      "Removing outer clothing can remove up to 90% of radioactive material",
+      "Kit: spare clothes and trash bag for contaminated clothing"
+    ],
+    "notes": [
+      "Scenario – Nuclear or Radiological Incident",
+      "Planning – Shelter-in-Place vs Evacuate Decision",
+      "Planning – Bug-Out Bag",
+      "Source – FEMA Planning Guidance for Response to a Nuclear Detonation (2022)"
+    ]
+  },
+  {
+    "title": "Chemicals and Hazardous Materials Incidents",
+    "url": "https://www.ready.gov/chemical",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Follow officials on shelter vs evacuate; some chemicals are odorless",
+      "Shelter: interior room, close vents and dampers, ventilation to 100% recirculation; seal gaps only if officials advise",
+      "Outdoors: move upwind",
+      "Do not leave shelter to help others until authorities say it is safe"
+    ],
+    "notes": [
+      "Scenario – Chemical Spill and Hazmat",
+      "Planning – Shelter-in-Place vs Evacuate Decision"
+    ]
+  },
+  {
+    "title": "Space Weather",
+    "url": "https://www.ready.gov/space-weather",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Space weather can cause power outages",
+      "Keep car fuel tank at least half full",
+      "Refrigerated medication can stay in closed fridge for several hours",
+      "Avoid phone use unless necessary"
+    ],
+    "notes": [
+      "Scenario – EMP and Long-Term Grid-Down",
+      "Planning – Vehicle Emergency Kit",
+      "Planning – Rally Points and Family Communication"
+    ]
+  },
+  {
+    "title": "Mass Gathering Incidents",
+    "url": "https://www.ready.gov/public-spaces",
+    "publisher": "Ready.gov (FEMA)",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Run, hide, fight as last resort",
+      "When law enforcement arrives keep hands visible and empty and follow instructions"
+    ],
+    "notes": [
+      "Scenario – Civil Unrest"
+    ]
+  },
+  {
+    "title": "Electromagnetic Pulse",
+    "url": "https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance",
+    "publisher": "CISA",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "HEMP from high-altitude nuclear detonation is main grid concern",
+      "EO 13865 (2019) charges DHS with EMP/GMD resilience coordination",
+      "Page offers no household guidance"
+    ],
+    "notes": [
+      "Scenario – EMP and Long-Term Grid-Down"
+    ]
+  },
+  {
+    "title": "Electric Power Transmission (space weather impacts)",
+    "url": "https://www.swpc.noaa.gov/impacts/electric-power-transmission",
+    "publisher": "NOAA Space Weather Prediction Center",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Geomagnetic storms induce currents in power grids and can disrupt power"
+    ],
+    "notes": [
+      "Scenario – EMP and Long-Term Grid-Down"
+    ]
+  },
+  {
+    "title": "Carbon Monoxide (CO) Poisoning Basics",
+    "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Operate generator outdoors more than 20 ft from windows, doors and vents",
+      "Never use generator in home or garage even with doors open",
+      "CO detectors near every sleeping area; replace per maker or every 5 years",
+      "Service heating systems annually"
+    ],
+    "notes": [
+      "Scenario – Extended Power Outage",
+      "Planning – Inventory and Shelf-Life Rotation",
+      "Planning – Home Disaster Supplies Checklist",
+      "Source – Winter Power Failures Self-Help Advice"
+    ]
+  },
+  {
+    "title": "Preventing Hypothermia",
+    "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Hypothermia can occur above 40°F if wet",
+      "Temperature below 95°F: get medical attention immediately",
+      "Frostbite: do not rub; do not warm with heater/stove"
+    ],
+    "notes": [
+      "Scenario – Winter Storm and Extreme Cold",
+      "Scenario – Alert Levels and Trigger Quick Card"
+    ]
+  },
+  {
+    "title": "About Heat and Your Health",
+    "url": "https://www.cdc.gov/heat-health/about/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Use fans only if indoor temperature below 90°F",
+      "Call 2-1-1 to find cooling centers",
+      "Plan for refrigerated medicine and devices in outages"
+    ],
+    "notes": [
+      "Scenario – Extreme Heat",
+      "Planning – Kids, Older Adults and Access and Functional Needs"
+    ]
+  },
+  {
+    "title": "How to Create an Emergency Water Supply",
+    "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Store at least 1 gallon per person per day for 3 days; 2-week supply if possible",
+      "More for pregnant women, sick people, pets, hot climates",
+      "Replace self-stored water every 6 months; store at 50–70°F",
+      "Keep unscented bleach 5–9% sodium hypochlorite"
+    ],
+    "notes": [
+      "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+      "Planning – Inventory and Shelf-Life Rotation",
+      "Planning – Home Disaster Supplies Checklist"
+    ]
+  },
+  {
+    "title": "Emergency Kit Checklist: Pregnant Women, Infants, and Children",
+    "url": "https://www.cdc.gov/children-and-school-preparedness/resources/emergency-kit-checklist-pregnant-women-infants-and-children.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Check kit expiration and functionality every six months",
+      "Prescription medications at least 2 weeks supply",
+      "Water at least 1 gallon per person per day for several days",
+      "Emergency cash, copies of documents in waterproof/fireproof portable container",
+      "Family photos to aid reunification; ID tags for young children"
+    ],
+    "notes": [
+      "Planning – Kids, Older Adults and Access and Functional Needs",
+      "Planning – Documents, Cash and Insurance",
+      "Planning – Bug-Out Bag",
+      "Planning – Home Disaster Supplies Checklist"
+    ]
+  },
+  {
+    "title": "Be Prepared: Pet Safety in Emergencies",
+    "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Many evacuation centers do not accept pets other than service animals",
+      "Microchip and register; collars and tags",
+      "Buddy system with neighbour; practise transport and catching pets"
+    ],
+    "notes": [
+      "Planning – Pets in Emergencies",
+      "Scenario – Evacuation"
+    ]
+  },
+  {
+    "title": "Keep Food Safe After a Disaster or Emergency",
+    "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Food safe up to 4 h fridge, 48 h full freezer, 24 h half-full freezer if doors closed",
+      "Fridge ≤40°F, freezer ≤0°F",
+      "Discard food touched by floodwater, cardboard containers, home-canned foods"
+    ],
+    "notes": [
+      "Scenario – Extended Power Outage",
+      "Scenario – Hurricane and Flood",
+      "Scenario – Alert Levels and Trigger Quick Card",
+      "Source – Winter Power Failures Self-Help Advice"
+    ]
+  },
+  {
+    "title": "Preparing for Earthquakes",
+    "url": "https://www.cdc.gov/earthquakes/safety/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Practise earthquake drills",
+      "Store supplies for at least 3 days",
+      "Floor plan with exits, utility shutoffs and outdoor meeting place",
+      "Know school emergency procedures"
+    ],
+    "notes": [
+      "Scenario – Earthquake",
+      "Planning – Household Emergency Plan Template",
+      "Planning – Drills and Exercises",
+      "Planning – Rally Points and Family Communication",
+      "Source – BC Earthquake Preparedness Before, During and After"
+    ]
+  },
+  {
+    "title": "Preparing for Hurricanes or Other Tropical Storms",
+    "url": "https://www.cdc.gov/hurricanes/safety/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Hurricane watch ~48 h and warning ~36 h before tropical-storm-force winds",
+      "Season May 15 N. Pacific, June 1 Atlantic, ends Nov 30",
+      "Fill water containers; move cars under cover"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Planning – Vehicle Emergency Kit"
+    ]
+  },
+  {
+    "title": "Preparing for Floods",
+    "url": "https://www.cdc.gov/floods/safety/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Out-of-state family contact; practise flood evacuation route",
+      "Inform authorities of special needs",
+      "Turn off gas, power, water before evacuating"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Planning – Rally Points and Family Communication"
+    ]
+  },
+  {
+    "title": "Preparing for Wildfires",
+    "url": "https://www.cdc.gov/wildfires/safety/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Find several ways to leave your area; drive routes",
+      "NIOSH-approved respirators; children ≥2 can wear masks",
+      "Room closed off from outside air with portable air cleaner"
+    ],
+    "notes": [
+      "Scenario – Wildfire and Smoke",
+      "Scenario – Evacuation",
+      "Source – Wildfire (National Disaster Education Coalition)"
+    ]
+  },
+  {
+    "title": "What to Do in Radiation Emergencies",
+    "url": "https://www.cdc.gov/radiation-emergencies/response/index.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Get inside, stay inside, stay tuned",
+      "Drink bottled water and eat food in sealed containers"
+    ],
+    "notes": [
+      "Scenario – Nuclear or Radiological Incident"
+    ]
+  },
+  {
+    "title": "What to Do: Get Inside (Radiation Emergencies)",
+    "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html",
+    "publisher": "CDC",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Stay inside at least 24 hours",
+      "Stay where you are — do not go out to collect loved ones; schools have plans",
+      "Bring pets inside; sealed pet food safe"
+    ],
+    "notes": [
+      "Scenario – Nuclear or Radiological Incident",
+      "Planning – Get-Home Bag",
+      "Planning – Pets in Emergencies",
+      "Source – FEMA Planning Guidance for Response to a Nuclear Detonation (2022)"
+    ]
+  },
+  {
+    "title": "Turn Around Don't Drown",
+    "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "6 in of fast water knocks over an adult",
+      "12 in carries away most cars; 2 ft carries SUVs and trucks"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Planning – Vehicle Emergency Kit",
+      "Planning – Get-Home Bag"
+    ]
+  },
+  {
+    "title": "Heat Safety Tips and Resources",
+    "url": "https://www.weather.gov/safety/heat",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Never safe to leave child, disabled person or pet in a car",
+      "Child can die in a hot car in 10 minutes"
+    ],
+    "notes": [
+      "Scenario – Extreme Heat"
+    ]
+  },
+  {
+    "title": "Heat Cramps, Exhaustion, Stroke",
+    "url": "https://www.weather.gov/safety/heat-illness",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Heat stroke: body temp above 103°F; call 911; do not give fluids",
+      "Heat exhaustion: seek care if vomiting or symptoms over 1 hour"
+    ],
+    "notes": [
+      "Scenario – Extreme Heat"
+    ]
+  },
+  {
+    "title": "Winter Weather Warnings, Watches and Advisories",
+    "url": "https://www.weather.gov/safety/winter-ww",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "scenarios"
+    ],
+    "claims": [
+      "Blizzard Warning: gusts ≥35 mph with visibility <1/4 mile for ≥3 h",
+      "Ice Storm Warning: ~1/4 in ice"
+    ],
+    "notes": [
+      "Scenario – Winter Storm and Extreme Cold",
+      "Scenario – Alert Levels and Trigger Quick Card"
+    ]
+  },
+  {
+    "title": "Prepare! Don't Let a Winter Storm Take You by Surprise",
+    "url": "https://www.weather.gov/safety/winter-before",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Refuel heating fuel before empty",
+      "Test smoke alarms monthly",
+      "Winter Storm Survival Kit for vehicles",
+      "Keep gas tank near full"
+    ],
+    "notes": [
+      "Planning – Vehicle Emergency Kit",
+      "Planning – Drills and Exercises",
+      "Scenario – Winter Storm and Extreme Cold",
+      "Source – Montana Take-Along Winter Survival Handbook"
+    ]
+  },
+  {
+    "title": "What To Do If You're Caught in a Winter Storm",
+    "url": "https://www.weather.gov/safety/winter-during",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Stay with stuck vehicle",
+      "Run engine about 10 minutes per hour; keep exhaust clear; window cracked"
+    ],
+    "notes": [
+      "Planning – Vehicle Emergency Kit",
+      "Planning – Get-Home Bag",
+      "Source – Montana Take-Along Winter Survival Handbook"
+    ]
+  },
+  {
+    "title": "Flood Safety — During",
+    "url": "https://www.weather.gov/safety/flood-during",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Evacuate immediately when told",
+      "Don't enter rooms where water covers outlets"
+    ],
+    "notes": [
+      "Scenario – Hurricane and Flood",
+      "Scenario – Evacuation"
+    ]
+  },
+  {
+    "title": "What to Do Before the Tropical Storm or Hurricane",
+    "url": "https://www.weather.gov/safety/hurricane-plan",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "Know your zone; family emergency plan: how to contact each other, where to go, what to do"
+    ],
+    "notes": [
+      "Planning – Household Emergency Plan Template",
+      "Scenario – Hurricane and Flood"
+    ]
+  },
+  {
+    "title": "Create a Clean Room to Protect Indoor Air Quality During a Wildfire",
+    "url": "https://www.epa.gov/indoor-air-quality-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire",
+    "publisher": "US EPA",
+    "source_type": "official",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "planning-checklists",
+      "scenarios"
+    ],
+    "claims": [
+      "At least a 5-day supply of food and medication",
+      "Clean room with portable air cleaner; MERV 13+ HVAC filter; DIY box-fan filter as fallback"
+    ],
+    "notes": [
+      "Scenario – Wildfire and Smoke",
+      "Planning – Supply Levels (72-Hour, 2-Week, 3-Month)",
+      "Source – Wildfire (National Disaster Education Coalition)"
+    ]
+  }
+]

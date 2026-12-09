@@ -1,0 +1,916 @@
+[
+ {
+  "title": "The Ten Essentials",
+  "url": "https://www.nps.gov/articles/10essentials.htm",
+  "publisher": "National Park Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "navigation-maps"
+  ],
+  "claims": [
+   "Carry the Ten Essentials (navigation, light, sun protection, first aid, knife, fire, shelter, extra food, extra water, extra clothes) on outings"
+  ],
+  "notes": [
+   "Bushcraft – Ten Essentials and Day Kit",
+   "Navigation – Map and Compass Basics"
+  ]
+ },
+ {
+  "title": "Hiking Safety",
+  "url": "https://www.nps.gov/articles/hiking-safety.htm",
+  "publisher": "National Park Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "navigation-maps"
+  ],
+  "claims": [
+   "Plan ahead, tell someone your itinerary, carry the Ten Essentials"
+  ],
+  "notes": [
+   "Bushcraft – Lost-Person Response (STOP)"
+  ]
+ },
+ {
+  "title": "Leave No Trace Seven Principles",
+  "url": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+  "publisher": "National Park Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Minimize campfire impacts; use established fire rings; keep fires small"
+  ],
+  "notes": [
+   "Bushcraft – Fire Making and Campfire Safety"
+  ]
+ },
+ {
+  "title": "Fire | Know Before You Go",
+  "url": "https://www.fs.usda.gov/visit/know-before-you-go/fire",
+  "publisher": "USDA Forest Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Campfire must be fully extinguished and cold to the touch before leaving",
+   "Check with the forest/ranger district for fire restrictions"
+  ],
+  "notes": [
+   "Bushcraft – Fire Making and Campfire Safety"
+  ]
+ },
+ {
+  "title": "Campfire Safety (Smokey Bear)",
+  "url": "https://smokeybear.com/en/prevention-how-tos/campfire-safety",
+  "publisher": "USDA Forest Service / NASF / Ad Council (Smokey Bear program)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Drown, stir, drown, and feel to extinguish",
+   "Pit about 1 ft deep, 10-ft cleared diameter, 15 ft from tents/vegetation"
+  ],
+  "notes": [
+   "Bushcraft – Fire Making and Campfire Safety"
+  ]
+ },
+ {
+  "title": "Snakes | Know Before You Go",
+  "url": "https://www.fs.usda.gov/visit/know-before-you-go/snakes",
+  "publisher": "USDA Forest Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Snakebite: call 911, keep bitten part still and just below heart level",
+   "Do NOT apply tourniquet, slash the wound, suck venom, apply ice, drink alcohol"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "Ticks (Superior National Forest)",
+  "url": "https://www.fs.usda.gov/r09/superior/safety-ethics/ticks",
+  "publisher": "USDA Forest Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Remove ticks with fine-tipped tweezers, steady upward pressure, no twisting",
+   "Avoid folk remedies (hot matches, petroleum jelly, nail polish)",
+   "Treat clothing with permethrin"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "Tick Safety (Rocky Mountain NP)",
+  "url": "https://www.nps.gov/romo/planyourvisit/tick-safety.htm",
+  "publisher": "National Park Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Fine-tipped tweezers close to skin, pull upward steadily",
+   "Repellent with DEET or permethrin"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "How to remove a tick",
+  "url": "https://magazine.medlineplus.gov/article/how-to-remove-a-tick/",
+  "publisher": "NIH National Library of Medicine (MedlinePlus Magazine)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Tweezers close to skin, steady even pressure; don't twist or jerk"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "Poison ivy - oak - sumac rash",
+  "url": "https://medlineplus.gov/ency/article/000027.htm",
+  "publisher": "NIH National Library of Medicine (MedlinePlus)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Wash skin with soap and water, ideally within 30 minutes",
+   "Wash clothing/shoes; clean tools with dilute bleach or rubbing alcohol",
+   "Rash is not spread by blister fluid"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "Outsmarting Poison Ivy and Its Relatives (0767-2313P-MTDC)",
+  "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm07672313/index.htm",
+  "publisher": "USDA Forest Service MTDC",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "med",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Alternate method: rubbing alcohol within 10 minutes, then cold water without soap"
+  ],
+  "notes": [
+   "Bushcraft – Plant and Animal Hazards"
+  ]
+ },
+ {
+  "title": "Lightning Tips",
+  "url": "https://www.weather.gov/safety/lightning-tips",
+  "publisher": "National Weather Service (NOAA)",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "shelter-construction"
+  ],
+  "claims": [
+   "If you hear thunder, move to a substantial building or hard-topped vehicle",
+   "Wait 30 minutes after last thunder; never shelter under an isolated tree"
+  ],
+  "notes": [
+   "Bushcraft – Weather Hazards Outdoors"
+  ]
+ },
+ {
+  "title": "During Extremely Cold Weather",
+  "url": "https://www.weather.gov/safety/cold-during",
+  "publisher": "National Weather Service (NOAA)",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "shelter-construction"
+  ],
+  "claims": [
+   "Frostbite signs: redness/pain, white or grayish-yellow skin, firm/waxy skin, numbness",
+   "Hypothermia: body temperature below 95F; seek medical care"
+  ],
+  "notes": [
+   "Bushcraft – Weather Hazards Outdoors",
+   "Bushcraft – Wilderness Shelters"
+  ]
+ },
+ {
+  "title": "Shelter | Ready.gov",
+  "url": "https://www.ready.gov/shelter",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Shelter in place in an interior room with few windows",
+   "Sealing a room requires pre-planned plastic sheeting and duct tape",
+   "Mass care shelters provide life-sustaining services"
+  ],
+  "notes": [
+   "Shelter – Shelter in Place"
+  ]
+ },
+ {
+  "title": "Safe Rooms | FEMA.gov",
+  "url": "https://www.fema.gov/emergency-managers/risk-management/safe-rooms",
+  "publisher": "FEMA",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "A safe room is a hardened structure meeting FEMA criteria for extreme-wind protection",
+   "FEMA P-361 (5th ed.) criteria; P-320 for residential safe rooms"
+  ],
+  "notes": [
+   "Shelter – Safe Rooms and Storm Shelters"
+  ]
+ },
+ {
+  "title": "Safe Room Publications and Resources",
+  "url": "https://www.fema.gov/emergency-managers/risk-management/safe-rooms/resources",
+  "publisher": "FEMA",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "P-320 'Taking Shelter from the Storm' is the residential safe room guide; ICC 500 is the storm shelter standard"
+  ],
+  "notes": [
+   "Shelter – Safe Rooms and Storm Shelters"
+  ]
+ },
+ {
+  "title": "Home Fires | Ready.gov",
+  "url": "https://www.ready.gov/home-fires",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction",
+   "security-defense"
+  ],
+  "claims": [
+   "Two ways out of each room; practice escape plan twice a year",
+   "Replace alarm batteries twice a year unless 10-year lithium"
+  ],
+  "notes": [
+   "Shelter – Home Hardening by Hazard",
+   "Security – Home Security Basics"
+  ]
+ },
+ {
+  "title": "Wildfires | Ready.gov",
+  "url": "https://www.ready.gov/wildfires",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Use fire-resistant materials; 30-ft zone free of leaves/debris",
+   "Designate a room that can be closed off from outside air"
+  ],
+  "notes": [
+   "Shelter – Home Hardening by Hazard"
+  ]
+ },
+ {
+  "title": "Earthquakes | Ready.gov",
+  "url": "https://www.ready.gov/earthquakes",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Drop, Cover, Hold On",
+   "Secure bookcases, refrigerators, water heaters, TVs, wall-hung objects"
+  ],
+  "notes": [
+   "Shelter – Home Hardening by Hazard"
+  ]
+ },
+ {
+  "title": "Hurricanes | Ready.gov",
+  "url": "https://www.ready.gov/hurricanes",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Clear drains/gutters, bring in outside furniture, consider hurricane shutters",
+   "Take refuge in a storm shelter or interior room for high winds"
+  ],
+  "notes": [
+   "Shelter – Home Hardening by Hazard"
+  ]
+ },
+ {
+  "title": "Mass Gathering Incidents (served at /active-shooter)",
+  "url": "https://www.ready.gov/active-shooter",
+  "publisher": "FEMA / Ready.gov",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "security-defense"
+  ],
+  "claims": [
+   "Run to safety first; hide if you cannot evacuate; fight only as a last resort"
+  ],
+  "notes": [
+   "Security – Situational Awareness"
+  ]
+ },
+ {
+  "title": "Employee Vigilance - Power of Hello",
+  "url": "https://www.cisa.gov/topics/physical-security/non-confrontational-techniques/power-hello",
+  "publisher": "CISA",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "security-defense"
+  ],
+  "claims": [
+   "OHNO: Observe, Initiate a Hello, Navigate the Risk, Obtain Help",
+   "Call 911 for emergencies"
+  ],
+  "notes": [
+   "Security – Situational Awareness"
+  ]
+ },
+ {
+  "title": "If You See Something, Say Something",
+  "url": "https://www.dhs.gov/see-something-say-something",
+  "publisher": "DHS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "security-defense"
+  ],
+  "claims": [
+   "Report suspicious activity to local law enforcement; call 911 in an emergency"
+  ],
+  "notes": [
+   "Security – Situational Awareness"
+  ]
+ },
+ {
+  "title": "Trapping Regulations - New Jersey Hunting (eRegulations)",
+  "url": "https://www.eregulations.com/newjersey/hunting/trapping-regulations",
+  "publisher": "NJ DEP Division of Fish & Wildlife (via eRegulations)",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Coil-spring, longspring and jump (steel-jaw leghold) traps are prohibited in NJ",
+   "Cable restraints need relaxing locks; trapping banned in Delaware Water Gap NRA"
+  ],
+  "notes": [
+   "Bushcraft – Trapping and Snaring (Legal Basics)"
+  ]
+ },
+ {
+  "title": "NJ Hunting & Trapping Digest 2025-2026, trapping segment",
+  "url": "https://dep.nj.gov/wp-content/uploads/njfw/digest-hunting-and-trapping-2025-2026-segment-66-68.pdf",
+  "publisher": "NJ DEP Division of Fish & Wildlife",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Trapping license requires Trapper Education card; Snare Course card needed for cable restraints; minimum age 12"
+  ],
+  "notes": [
+   "Bushcraft – Trapping and Snaring (Legal Basics)"
+  ]
+ },
+ {
+  "title": "36 CFR 2.1 Preservation of natural, cultural and archeological resources",
+  "url": "https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.1",
+  "publisher": "eCFR (National Park Service regulation)",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "In national parks, gathering natural products is prohibited unless the superintendent designates fruits/berries/nuts for personal use"
+  ],
+  "notes": [
+   "Bushcraft – Trapping and Snaring (Legal Basics)",
+   "Bushcraft Hub"
+  ]
+ },
+ {
+  "title": "What is declination?",
+  "url": "https://www.usgs.gov/faqs/what-declination",
+  "publisher": "USGS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Declination varies with location and time",
+   "USGS map collar shows declination for the year the map was made; NOAA calculator gives current value"
+  ],
+  "notes": [
+   "Navigation – Magnetic Declination"
+  ]
+ },
+ {
+  "title": "NOAA NCEI Magnetic Field Calculator (WMM-2025) result for 40.65N 74.35W",
+  "url": "https://www.ngdc.noaa.gov/geomag-web/calculators/calculateDeclination?lat1=40.65&lon1=-74.35&key=zNEw7&resultFormat=json",
+  "publisher": "NOAA NCEI",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Declination at central NJ (40.65N, 74.35W) on 2026.94 is about 12.3 deg W, changing ~0.04 deg/yr, uncertainty ~0.37 deg"
+  ],
+  "notes": [
+   "Navigation – Magnetic Declination",
+   "Navigation – New Jersey Field Notes"
+  ]
+ },
+ {
+  "title": "World Magnetic Model (WMM)",
+  "url": "https://www.ncei.noaa.gov/products/world-magnetic-model",
+  "publisher": "NOAA NCEI",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "WMM2025 released Dec 17 2024, valid until late 2029; declination changes with location and time"
+  ],
+  "notes": [
+   "Navigation – Magnetic Declination"
+  ]
+ },
+ {
+  "title": "US Topo: Maps for America",
+  "url": "https://www.usgs.gov/programs/national-geospatial-program/us-topo-maps-america",
+  "publisher": "USGS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "US Topo is the current-generation USGS 7.5-minute topographic quadrangle series"
+  ],
+  "notes": [
+   "Navigation – Topographic Map Reading",
+   "Maps Library Index (NJ Quads)"
+  ]
+ },
+ {
+  "title": "topoView",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "publisher": "USGS National Geologic Map Database",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Free download of current and historical USGS topographic maps"
+  ],
+  "notes": [
+   "Maps Library Index (NJ Quads)"
+  ]
+ },
+ {
+  "title": "Topographic Map Symbols",
+  "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+  "publisher": "USGS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Standard symbols and colors on USGS topographic maps"
+  ],
+  "notes": [
+   "Navigation – Topographic Map Reading"
+  ]
+ },
+ {
+  "title": "Finding Your Way with Map and Compass (FS 079-99)",
+  "url": "https://pubs.usgs.gov/fs/0079-99/report.pdf",
+  "publisher": "USGS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Contours, index contours, contour interval in margin; bearings with compass; declination correction"
+  ],
+  "notes": [
+   "Navigation – Map and Compass Basics",
+   "Navigation – Topographic Map Reading"
+  ]
+ },
+ {
+  "title": "Topographic Map fact sheet (FS 2001-0035)",
+  "url": "https://pubs.usgs.gov/fs/2001/0035/report.pdf",
+  "publisher": "USGS",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "navigation-maps"
+  ],
+  "claims": [
+   "Topographic maps show shape and elevation of terrain using contour lines"
+  ],
+  "notes": [
+   "Navigation – Topographic Map Reading"
+  ]
+ },
+ {
+  "title": "Hand and Power Tools (OSHA 3080)",
+  "url": "https://www.osha.gov/sites/default/files/publications/osha3080.pdf",
+  "publisher": "OSHA",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Keep tools in good condition, use the right tool, inspect before use, wear PPE, guards in place"
+  ],
+  "notes": [
+   "Shelter – Workshop and Tool Safety"
+  ]
+ },
+ {
+  "title": "Falling Off Ladders Can Kill: Use Them Safely (OSHA 3625)",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHA3625.pdf",
+  "publisher": "OSHA",
+  "source_type": "regulator",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Maintain 3 points of contact; inspect ladders; extension ladders extend 3 ft above landing"
+  ],
+  "notes": [
+   "Shelter – Workshop and Tool Safety"
+  ]
+ },
+ {
+  "title": "ATP 3-50.21 Survival (APD record)",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1005316",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals",
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "ATP 3-50.21 Survival dated 2018-09-18 is the active Army survival publication"
+  ],
+  "notes": [
+   "Military Manuals Hub",
+   "FM 21-76 US Army Survival Manual"
+  ]
+ },
+ {
+  "title": "TC 3-25.26 Map Reading and Land Navigation (APD record)",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=103749",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals",
+   "navigation-maps"
+  ],
+  "claims": [
+   "TC 3-25.26 (2013-11-15) superseded FM 3-25.26 (2005)"
+  ],
+  "notes": [
+   "Military Manuals Hub",
+   "Map Reading and Land Navigation (FM 3-25.26)"
+  ]
+ },
+ {
+  "title": "TC 3-25.150 Combatives (APD record)",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1002122",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals"
+  ],
+  "claims": [
+   "TC 3-25.150 (2017-03-31) superseded TC 3-25.150 (2009)"
+  ],
+  "notes": [
+   "Military Manuals Hub"
+  ]
+ },
+ {
+  "title": "ATP 3-39.32 Physical Security (APD record)",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1024566",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals",
+   "security-defense"
+  ],
+  "claims": [
+   "ATP 3-39.32 (2022, Change 1 2025) superseded ATP 3-39.32 (2014); distribution restricted (CUI)"
+  ],
+  "notes": [
+   "Military Manuals Hub"
+  ]
+ },
+ {
+  "title": "TC 3-97.61 Military Mountaineering (APD record)",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details_Printer.aspx?PUB_ID=1032223",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals"
+  ],
+  "claims": [
+   "TC 3-97.61 (2025-11-26) superseded TC 3-97.61 (2012)"
+  ],
+  "notes": [
+   "Military Manuals Hub"
+  ]
+ },
+ {
+  "title": "Army Field Manuals product map",
+  "url": "https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx",
+  "publisher": "Army Publishing Directorate",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "military-manuals"
+  ],
+  "claims": [
+   "FM 21-76, FM 3-05.70, FM 5-426, FM 5-428 are not listed among active FMs"
+  ],
+  "notes": [
+   "Military Manuals Hub"
+  ]
+ },
+ {
+  "title": "If You Get Lost",
+  "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+  "publisher": "USDA Forest Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness",
+   "navigation-maps"
+  ],
+  "claims": [
+   "As soon as you realize you may be lost: stop, stay calm, stay put",
+   "Following a drainage downhill is a very last resort and dangerous"
+  ],
+  "notes": [
+   "Bushcraft – Lost-Person Response (STOP)"
+  ]
+ },
+ {
+  "title": "Outdoor Emergency Plan",
+  "url": "https://www.nps.gov/articles/gtgemergencyplan.htm",
+  "publisher": "National Park Service",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "bushcraft-wilderness"
+  ],
+  "claims": [
+   "Retrace steps if safe; call 911; stay put unless immediate threat",
+   "Whistle; SOS flashlight pattern; Hug-a-Tree for children"
+  ],
+  "notes": [
+   "Bushcraft – Lost-Person Response (STOP)",
+   "Bushcraft – Signaling for Rescue"
+  ]
+ },
+ {
+  "title": "Carbon Monoxide's Impact on Indoor Air Quality",
+  "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+  "publisher": "US EPA",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Never use a generator inside a home or garage, even with doors and windows open (CPSC)",
+   "Unvented kerosene and gas space heaters are CO sources; keep combustion appliances properly adjusted"
+  ],
+  "notes": [
+   "Shelter – Cold-Weather Home Sheltering",
+   "Shelter – Emergency Repairs After a Storm"
+  ]
+ },
+ {
+  "title": "Winter Weather Safety - During",
+  "url": "https://www.weather.gov/safety/winter-during",
+  "publisher": "National Weather Service (NOAA)",
+  "source_type": "official",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "high",
+  "subjects": [
+   "shelter-construction"
+  ],
+  "claims": [
+   "Put portable generators outside; never use them in homes, garages, crawlspaces or sheds"
+  ],
+  "notes": [
+   "Shelter – Cold-Weather Home Sheltering"
+  ]
+ },
+ {
+  "title": "A Personal Guide to Safer Living (NCJRS 122423)",
+  "url": "https://www.ojp.gov/pdffiles1/Digitization/122423NCJRS.pdf",
+  "publisher": "US Department of Justice (NCJRS)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "med",
+  "subjects": [
+   "security-defense"
+  ],
+  "claims": [
+   "One-inch deadbolt on each exterior door; strike plate screws at least 3 inches",
+   "Metal or solid-core exterior doors; secure garage-to-house door; 190-degree viewer",
+   "Do not use a charlie bar as the only security for sliding doors",
+   "If someone may be inside, don't go in; call police from a neighbor's"
+  ],
+  "notes": [
+   "Security – Doors, Locks and Windows",
+   "Security – Home Security Basics",
+   "Security – Responding to an Intruder or Violent Incident"
+  ]
+ },
+ {
+  "title": "NIJ crime-prevention booklet (NCJRS 103765, 1986)",
+  "url": "https://www.ojp.gov/pdffiles1/Digitization/103765NCJRS.pdf",
+  "publisher": "US Department of Justice / National Institute of Justice (NCJRS)",
+  "source_type": "government",
+  "retrieved": "2026-12-09",
+  "refresh_due": "2027-03-09",
+  "confidence": "med",
+  "subjects": [
+   "security-defense"
+  ],
+  "claims": [
+   "Light timers or photocells; trim shrubbery near doors and windows; leave a car in the driveway when away",
+   "If you find evidence of a break-in, do not enter; call police"
+  ],
+  "notes": [
+   "Security – Home Security Basics",
+   "Security – Household Privacy and Low Profile"
+  ]
+ }
+]

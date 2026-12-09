@@ -1,0 +1,17 @@
+/* Node Card — Phase 1 minimal styles. */
+.modal.node-card {
+	width: min(860px, 92vw);
+	max-height: 80vh;
+	display: flex;
+	flex-direction: column;
+}
+.modal.node-card .modal-content {
+	overflow-y: auto;
+	flex: 1 1 auto;
+}
+.modal.node-card .node-card-footer {
+	order: 10;
+	display: flex;
+	justify-content: flex-end;
+	padding-top: var(--size-4-3);
+}

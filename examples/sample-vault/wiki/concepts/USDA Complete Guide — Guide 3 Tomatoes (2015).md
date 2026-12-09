@@ -1,0 +1,55 @@
+---
+type: "concept"
+title: "USDA Complete Guide \u2014 Guide 3 Tomatoes (2015)"
+domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
+status: "active"
+created: "2026-12-09"
+updated: "2026-12-09"
+tags:
+  - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
+  - "#type/concept"
+  - "#confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+  - "[[Index]]"
+  - "[[Dashboard]]"
+  - "[[CONVENTIONS]]"
+  - "[[Tag Taxonomy]]"
+  - "[[Source Intake Workflow]]"
+  - "[[Research Refresh Workflow]]"
+  - "[[Synthesis Workflow]]"
+  - "[[Reporting Workflow]]"
+  - "[[Source Manifest Guide]]"
+  - "[[Best Practices Kernel]]"
+  - "[[Health Scorecard]]"
+  - "[[Action Roadmap]]"
+  - "[[Weekly Report]]"
+  - "[[Approval Queue]]"
+source_urls:
+  - "https://nchfp.uga.edu/papers/guide/GUIDE03_HomeCan_rev0715.pdf"
+---
+
+# USDA Complete Guide — Guide 3 Tomatoes (2015)
+
+## What It Says
+
+- Acidify tomatoes: 2 tbsp bottled lemon juice or ½ tsp citric acid per quart
+
+## Source
+
+Source: [USDA Complete Guide — Guide 3 Tomatoes (2015)](https://nchfp.uga.edu/papers/guide/GUIDE03_HomeCan_rev0715.pdf); type official; retrieved 2026-12-09; refresh_due 2027-03-09.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [references/canon/054-usda-complete-guide-guide-3-tomatoes-2015.md](../../../../references/canon/054-usda-complete-guide-guide-3-tomatoes-2015.md)
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

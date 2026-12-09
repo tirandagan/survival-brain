@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survival-brain"
+version = "0.1.0"
+description = "Survival Brain Obsidian brain template and script layer."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Private - personal use"}
+authors = [{name = "Tiran Dagan"}]
+dependencies = []
+
+[project.scripts]
+survival-brain = "survival_brain.cli:main"
+
+[tool.setuptools]
+packages = ["survival_brain"]

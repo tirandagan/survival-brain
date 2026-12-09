@@ -1,0 +1,643 @@
+[
+  {
+    "title": "What to Know About Portable Generators (CPSC 468, 2022)",
+    "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical"
+    ],
+    "claims": [
+      "Operate portable generators outside only, at least 20 feet from the house, exhaust directed away",
+      "Install battery-operated or battery-backup CO alarms outside sleeping areas and on each floor; test monthly",
+      "Some newer generator models have CO shut-off and reduced emissions",
+      "Do not ignore a CO alarm: get outside, then call 911"
+    ],
+    "notes": [
+      "Energy – Generator Safety and Carbon Monoxide",
+      "Energy – Power Outage Checklist",
+      "Energy – Generator Operation Checklist",
+      "Energy – Power Outage Household Plan"
+    ]
+  },
+  {
+    "title": "Safety Alert: Portable Generator Hazards (CPSC 5123, 2021)",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical"
+    ],
+    "claims": [
+      "Never run generators in homes, garages, basements, crawlspaces or sheds even with ventilation",
+      "Backfeeding by plugging a generator into a wall outlet risks electrocuting utility workers and neighbors",
+      "Use heavy-duty outdoor extension cords rated above the connected wattage with three-prong plugs",
+      "Store generator fuel outside living areas in labeled non-glass safety containers away from fuel-burning appliances",
+      "Turn off and let the generator cool before refueling"
+    ],
+    "notes": [
+      "Energy – Generator Safety and Carbon Monoxide",
+      "Energy – Connecting a Generator Safely (Transfer Switches and Backfeed)",
+      "Energy – Fuel Storage and Rotation",
+      "Energy – Generator Operation Checklist"
+    ]
+  },
+  {
+    "title": "When the Power Goes Out, Keep Your Generator Outside (CDC fact sheet)",
+    "url": "https://stacks.cdc.gov/view/cdc/47902/cdc_47902_DS1.pdf",
+    "publisher": "Centers for Disease Control and Prevention",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical"
+    ],
+    "claims": [
+      "Never use a generator inside the home or garage even with doors and windows open",
+      "Use generators outside more than 20 feet from the home, doors and windows",
+      "Install battery-operated or battery-backup CO detectors near every sleeping area"
+    ],
+    "notes": [
+      "Energy – Generator Safety and Carbon Monoxide",
+      "Energy – Power Outage Household Plan",
+      "Energy – Heating Without Grid Power"
+    ]
+  },
+  {
+    "title": "Lightning Myths (NWS)",
+    "url": "https://www.weather.gov/safety/lightning-myths",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "energy-electrical",
+      "communications"
+    ],
+    "claims": [
+      "A house is safe in a thunderstorm if you avoid corded phones, appliances, wiring, TV cables, computers, plumbing and metal doors/windows"
+    ],
+    "notes": [
+      "Energy – Lightning and Surge Protection"
+    ]
+  },
+  {
+    "title": "NOAA Weather Radio All Hazards",
+    "url": "https://www.weather.gov/nwr/",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "NWR broadcasts NWS warnings 24/7 and, with the FCC Emergency Alert System, all-hazards (chemical, AMBER, 911 outage) messages",
+      "NWR has more than 1,000 transmitters covering all 50 states and territories",
+      "NWR uses seven VHF frequencies 162.400-162.550 MHz"
+    ],
+    "notes": [
+      "Comms – NOAA Weather Radio and Emergency Alerts",
+      "Communications Hub"
+    ]
+  },
+  {
+    "title": "Using NWR SAME",
+    "url": "https://www.weather.gov/nwr/usingsame",
+    "publisher": "NOAA National Weather Service",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "SAME receivers are programmed with 6-digit county codes; whole-county codes begin with zero",
+      "Programmed receivers sound a 1050 Hz tone before the message"
+    ],
+    "notes": [
+      "Comms – NOAA Weather Radio and Emergency Alerts",
+      "Comms – Household Comms Kit Checklist"
+    ]
+  },
+  {
+    "title": "NOAA Weather Radio brochure (NOAA/PA 94062)",
+    "url": "https://www.weather.gov/media/nwr/NWR_Brochure_NOAA_PA_94062.pdf",
+    "publisher": "NOAA",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "SAME code numbers are available by calling 888-NWR-SAME (888-697-7263)",
+      "NWR broadcasts continuously 24 hours a day"
+    ],
+    "notes": [
+      "Comms – NOAA Weather Radio and Emergency Alerts"
+    ]
+  },
+  {
+    "title": "Getting Licensed (ARRL)",
+    "url": "https://www.arrl.org/getting-licensed",
+    "publisher": "ARRL, the National Association for Amateur Radio",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Technician licence requires one 35-question exam and grants all amateur privileges above 30 MHz plus limited HF",
+      "General licence requires a further 35-question exam; Amateur Extra a 50-question exam",
+      "Exams are given in person and by remote video by Volunteer Examiners"
+    ],
+    "notes": [
+      "Comms – Amateur (Ham) Radio Licensing and Emergency Role"
+    ]
+  },
+  {
+    "title": "47 CFR 95.563 FRS channels",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.563",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "FRS has 22 channels at 462.5500-462.7250 and 467.5625-467.7125 MHz"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios",
+      "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+    ]
+  },
+  {
+    "title": "47 CFR 95.567 FRS transmit power limit",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.567",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "FRS ERP may not exceed 0.5 W on channels 8-14 and 2.0 W on channels 1-7 and 15-22"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios"
+    ]
+  },
+  {
+    "title": "47 CFR 95.587 FRS additional requirements",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.587",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "FRS transmitters must have a non-removable integral antenna and transmit only on FRS channels"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios"
+    ]
+  },
+  {
+    "title": "47 CFR 95.1705 GMRS individual licences and family operation",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.1705",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "GMRS licensees must be at least 18",
+      "A GMRS licensee may allow immediate family members (spouse, children, grandchildren, parents, grandparents, siblings, aunts, uncles, nieces, nephews, in-laws, step-relations) to operate"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios",
+      "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+    ]
+  },
+  {
+    "title": "47 CFR 95.1767 GMRS transmitting power limits",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.1767",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "GMRS mobile/repeater/base output may not exceed 50 W on main channels; 5 W ERP on 462 MHz interstitials; 0.5 W ERP for handhelds on 467 MHz interstitials"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios"
+    ]
+  },
+  {
+    "title": "47 CFR 95.963 CB channel frequencies",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.963",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "CB has 40 channels from 26.965 to 27.405 MHz; 27.368, 27.378 and 27.425 MHz are not CB channels"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios",
+      "Comms – Radio Check-in Schedules (3-3-3 and Similar)"
+    ]
+  },
+  {
+    "title": "47 CFR 95.2763 MURS channel frequencies",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.2763",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "MURS uses 151.820, 151.880, 151.940, 154.570 and 154.600 MHz"
+    ],
+    "notes": [
+      "Comms – FRS, GMRS, MURS and CB Radios"
+    ]
+  },
+  {
+    "title": "47 CFR 97.113 Prohibited transmissions",
+    "url": "https://www.law.cornell.edu/cfr/text/47/97.113",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Amateur stations may not transmit messages encoded to obscure their meaning"
+    ],
+    "notes": [
+      "Comms – Amateur (Ham) Radio Licensing and Emergency Role",
+      "Comms – Meshtastic LoRa Mesh Network (Household Project)",
+      "Comms – Radio Procedures and Message Discipline"
+    ]
+  },
+  {
+    "title": "47 CFR 97.119 Station identification",
+    "url": "https://www.law.cornell.edu/cfr/text/47/97.119",
+    "publisher": "FCC (47 CFR via Cornell LII)",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Amateur stations must transmit their call sign at the end of each communication and at least every 10 minutes during it"
+    ],
+    "notes": [
+      "Comms – Amateur (Ham) Radio Licensing and Emergency Role",
+      "Comms – Radio Procedures and Message Discipline"
+    ]
+  },
+  {
+    "title": "Meshtastic LoRa configuration",
+    "url": "https://meshtastic.org/docs/configuration/radio/lora/",
+    "publisher": "Meshtastic project",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "US region is 902.0-928.0 MHz",
+      "Default modem preset is LONG_FAST; nodes need identical region and preset to communicate",
+      "Max hops default 3, cannot exceed 7"
+    ],
+    "notes": [
+      "Comms – Meshtastic LoRa Mesh Network (Household Project)",
+      "Comms – T-Beam Hardware, Cases and Power"
+    ]
+  },
+  {
+    "title": "Meshtastic user configuration (licensed operator)",
+    "url": "https://meshtastic.org/docs/configuration/radio/user/",
+    "publisher": "Meshtastic project",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Enabling licensed (ham) mode sets the call sign and removes encryption"
+    ],
+    "notes": [
+      "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+    ]
+  },
+  {
+    "title": "Meshtastic FAQ",
+    "url": "https://meshtastic.org/docs/faq/",
+    "publisher": "Meshtastic project",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Latest beta firmware recommended for most users",
+      "On amateur bands encryption is illegal and call sign must be sent at least every 10 minutes",
+      "Europe has a 10% hourly duty-cycle limit"
+    ],
+    "notes": [
+      "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+    ]
+  },
+  {
+    "title": "Meshtastic channel configuration",
+    "url": "https://meshtastic.org/docs/configuration/radio/channels/",
+    "publisher": "Meshtastic project",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "Channel 0 is the primary channel; secondary channels use their own name and pre-shared key (PSK) for encryption"
+    ],
+    "notes": [
+      "Comms – Meshtastic LoRa Mesh Network (Household Project)"
+    ]
+  },
+  {
+    "title": "Meshtastic LilyGo T-Beam device page",
+    "url": "https://meshtastic.org/docs/hardware/devices/lilygo/tbeam/",
+    "publisher": "Meshtastic project",
+    "source_type": "primary",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "med",
+    "subjects": [
+      "communications"
+    ],
+    "claims": [
+      "T-Beam 18650 holders fit only unprotected flat-top 18650 cells",
+      "Do not proceed unless an antenna is connected to avoid damaging the radio",
+      "Current T-Beams use SX1262 at 915 MHz; T-Beam 1W reaches about 32 dBm with AXP2101 power management"
+    ],
+    "notes": [
+      "Comms – T-Beam Hardware, Cases and Power",
+      "Comms – Household Comms Kit Checklist"
+    ]
+  },
+  {
+    "title": "Nuclear Detonation: Medical Planning and Response (REMM)",
+    "url": "https://remm.hhs.gov/nuclearexplosion.htm",
+    "publisher": "U.S. HHS / ASPR Radiation Emergency Medical Management",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "Fallout decays rapidly: in a 10 kt example exposure rates fall to 20% at 3 h, 10% at 8 h, 1% at 48 h; sheltering for the first hours saves lives",
+      "Shelter in place at least 24 hours when possible in a building with a high protection factor",
+      "Brick buildings protect better than brick veneer, which beats frame; interior and below-ground locations raise the protection factor; middle floors of tall buildings beat ground and top floors",
+      "External decontamination should be performed as soon as feasible; ingestion of fallout is a bigger concern than inhalation"
+    ],
+    "notes": [
+      "NBC – Nuclear Detonation – Get Inside, Stay Inside, Stay Tuned",
+      "NBC – Fallout and Radiation Basics (Time, Distance, Shielding)",
+      "NBC – Fallout Shelter Selection and Improvised Shielding",
+      "NBC – Radiological Self-Decontamination",
+      "NBC – Radiation Emergency First-Hour Checklist"
+    ]
+  },
+  {
+    "title": "Frequently Asked Questions on Potassium Iodide (KI)",
+    "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+    "publisher": "U.S. Food and Drug Administration",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "KI only blocks thyroid uptake of radioactive iodine; it is not a general radioprotective agent",
+      "KI should not be taken as a preventative before exposure; follow local public health officials",
+      "Higher or more frequent doses give no more protection and can cause severe illness or death",
+      "KI protects about 24 hours; infants, children, pregnant and nursing women are priority groups",
+      "Only FDA-approved KI products may be legally marketed; approved 65 mg and 130 mg tablets are non-prescription",
+      "People with iodine sensitivity, dermatitis herpetiformis, hypocomplementemic vasculitis or nodular thyroid with heart disease should not take KI"
+    ],
+    "notes": [
+      "NBC – Potassium Iodide (KI)",
+      "NBC – Radiation Emergency First-Hour Checklist",
+      "NBC – Shelter-in-Place Kit Checklist"
+    ]
+  },
+  {
+    "title": "Potassium Iodide (KI) – FDA",
+    "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/potassium-iodide-ki",
+    "publisher": "U.S. Food and Drug Administration",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "FDA guidance addresses KI dosing and thresholds as an adjunct to other protective measures"
+    ],
+    "notes": [
+      "NBC – Potassium Iodide (KI)"
+    ]
+  },
+  {
+    "title": "Use of Potassium Iodide (NRC)",
+    "url": "https://www.nrc.gov/about-nrc/emerg-preparedness/about-emerg-preparedness/potassium-iodide-use.html",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "States with population in the 10-mile EPZ must consider KI; NRC supplies KI on request",
+      "Supplemental KI is not recommended for people outside 10 miles but within the 50-mile ingestion zone",
+      "Follow state or local instructions on evacuation, sheltering or KI"
+    ],
+    "notes": [
+      "NBC – Potassium Iodide (KI)",
+      "NBC – Nuclear Power Plant Emergencies"
+    ]
+  },
+  {
+    "title": "Emergency Preparedness at Nuclear Power Plants (NRC fact sheet)",
+    "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/emerg-plan-prep-nuc-power.html",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "Plume exposure EPZ about 10 miles; ingestion EPZ about 50 miles",
+      "General Emergency: typically evacuate a 2-mile ring and 5 miles downwind (keyhole); rest of 10-mile zone goes indoors and monitors EAS"
+    ],
+    "notes": [
+      "NBC – Nuclear Power Plant Emergencies"
+    ]
+  },
+  {
+    "title": "Emergency Planning Zones (NRC)",
+    "url": "https://www.nrc.gov/about-nrc/emerg-preparedness/about-emerg-preparedness/planning-zones.html",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "source_type": "regulator",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "Ingestion pathway EPZ actions include bans on contaminated food and water"
+    ],
+    "notes": [
+      "NBC – Nuclear Power Plant Emergencies"
+    ]
+  },
+  {
+    "title": "Protective Action Guides (PAGs) – EPA",
+    "url": "https://www.epa.gov/radiation/protective-action-guides-pags",
+    "publisher": "U.S. Environmental Protection Agency",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp"
+    ],
+    "claims": [
+      "EPA PAGs set radiation dose levels that trigger evacuation or staying indoors"
+    ],
+    "notes": [
+      "NBC – Nuclear Power Plant Emergencies",
+      "NBC – Fallout and Radiation Basics (Time, Distance, Shielding)"
+    ]
+  },
+  {
+    "title": "Geomagnetic Storms (SWPC)",
+    "url": "https://www.swpc.noaa.gov/phenomena/geomagnetic-storms",
+    "publisher": "NOAA Space Weather Prediction Center",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp",
+      "energy-electrical"
+    ],
+    "claims": [
+      "CMEs usually take several days to reach Earth, the fastest about 18 hours",
+      "Geomagnetic storms can disrupt GNSS and drive geomagnetically induced currents in power grids and pipelines"
+    ],
+    "notes": [
+      "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
+    ]
+  },
+  {
+    "title": "NOAA Space Weather Scales",
+    "url": "https://www.swpc.noaa.gov/noaa-scales-explanation",
+    "publisher": "NOAA Space Weather Prediction Center",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp",
+      "energy-electrical"
+    ],
+    "claims": [
+      "G5 (Kp=9) storms occur about 4 times per 11-year cycle and can cause grid collapse and transformer damage; G4 about 100 per cycle"
+    ],
+    "notes": [
+      "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
+    ]
+  },
+  {
+    "title": "Electric Power Transmission – space weather impacts (SWPC)",
+    "url": "https://www.swpc.noaa.gov/impacts/electric-power-transmission",
+    "publisher": "NOAA Space Weather Prediction Center",
+    "source_type": "government",
+    "retrieved": "2026-12-09",
+    "refresh_due": "2027-03-09",
+    "confidence": "high",
+    "subjects": [
+      "nbc-emp",
+      "energy-electrical"
+    ],
+    "claims": [
+      "Geomagnetically induced currents can saturate transformers, trip protection and cause blackouts",
+      "The 13 March 1989 storm caused a nine-hour blackout in Canada and a transformer loss"
+    ],
+    "notes": [
+      "NBC – EMP and Geomagnetic Storms – Facts vs Myths"
+    ]
+  }
+]
