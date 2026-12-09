@@ -1,8 +1,8 @@
 {
   "id": "node-card",
   "name": "Node Card",
-  "version": "0.1.0",
-  "minAppVersion": "1.5.7",
+  "version": "0.2.0",
+  "minAppVersion": "1.7.2",
   "description": "Clicking a node in Graph view, local graph or Canvas opens a rendered card of the note instead of the note itself.",
   "author": "Survival Brain",
   "isDesktopOnly": false

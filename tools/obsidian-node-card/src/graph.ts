@@ -1,6 +1,6 @@
-import { TFile, WorkspaceLeaf } from "obsidian";
+import { Notice, TFile, WorkspaceLeaf } from "obsidian";
 import type NodeCardPlugin from "./main";
-import type { GraphLikeView, GraphNodeClickHandler, GraphRenderer } from "./internals";
+import type { GraphLikeView, GraphNodeClickHandler, GraphRenderer, GraphRendererNode } from "./internals";
 
 export const GRAPH_VIEW_TYPES = ["graph", "localgraph"];
 
@@ -66,4 +66,70 @@ export class GraphAdapter {
 		if (f instanceof TFile) return f;
 		return metadataCache.getFirstLinkpathDest(id, "");
 	}
+
+	/** True when a renderer exposes everything "Reveal in graph" needs (UNDOCUMENTED members). */
+	static canReveal(r: GraphRenderer | undefined): r is Required<Pick<GraphRenderer, "nodeLookup" | "setPan" | "changed">> & GraphRenderer {
+		return !!r && typeof r.setPan === "function" && typeof r.changed === "function" && !!r.nodeLookup && typeof r.scale === "number";
+	}
+
+	/**
+	 * Focus `file`'s node in a graph view: the card's source graph if the node is in it, else the global graph
+	 * (opened through the core command if needed). Returns false when it could not be done.
+	 */
+	async reveal(file: TFile, preferLeaf?: WorkspaceLeaf | null): Promise<boolean> {
+		const { workspace } = this.plugin.app;
+		const nodeIn = (leaf: WorkspaceLeaf | null | undefined) => {
+			const r = (leaf?.view as GraphLikeView | undefined)?.renderer;
+			return GraphAdapter.canReveal(r) ? r.nodeLookup[file.path] ?? null : null;
+		};
+		let leaf: WorkspaceLeaf | null = null;
+		if (preferLeaf && GRAPH_VIEW_TYPES.includes(preferLeaf.view.getViewType()) && nodeIn(preferLeaf)) leaf = preferLeaf;
+		if (!leaf) leaf = workspace.getLeavesOfType("graph")[0] ?? null;
+		if (!leaf) {
+			const commands = (this.plugin.app as unknown as { commands?: { executeCommandById(id: string): boolean } }).commands;
+			if (!commands?.executeCommandById("graph:open")) return false;
+			for (let i = 0; i < 20 && !leaf; i++) {
+				await sleep(100);
+				leaf = workspace.getLeavesOfType("graph")[0] ?? null;
+			}
+			if (!leaf) return false;
+		}
+		await workspace.revealLeaf(leaf);
+		// The simulation may still be placing nodes right after the view opens; retry briefly.
+		for (let i = 0; i < 15; i++) {
+			const r = (leaf.view as GraphLikeView).renderer;
+			if (!GraphAdapter.canReveal(r)) {
+				new Notice("Node Card: this Obsidian version does not expose the graph internals needed to reveal a node.");
+				return false;
+			}
+			const node = r.nodeLookup[file.path];
+			if (node && Number.isFinite(node.x) && Number.isFinite(node.y) && (r.width ?? 0) > 0) {
+				this.centreOn(r, node);
+				return true;
+			}
+			await sleep(120);
+		}
+		new Notice(`Node Card: "${file.basename}" is not in the graph (hidden by filters?).`);
+		return false;
+	}
+
+	private centreOn(r: GraphRenderer, node: GraphRendererNode): void {
+		const dpr = window.devicePixelRatio || 1;
+		// Zoom in far enough for labels to show (Obsidian fades labels in above ~0.5), never zoom out.
+		const scale = Math.max(r.scale ?? 1, 0.9);
+		if (scale !== r.scale && typeof (r as { setScale?: (s: number) => void }).setScale === "function") {
+			(r as { setScale: (s: number) => void }).setScale(scale);
+		}
+		r.targetScale = r.scale;
+		r.panvX = 0;
+		r.panvY = 0;
+		const s = r.scale ?? scale;
+		r.setPan!(((r.width ?? 0) / 2) * dpr - node.x * s, ((r.height ?? 0) / 2) * dpr - node.y * s);
+		r.highlightNode = node;
+		r.changed!();
+	}
+}
+
+function sleep(ms: number): Promise<void> {
+	return new Promise((resolve) => window.setTimeout(resolve, ms));
 }
