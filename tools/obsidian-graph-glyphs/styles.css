@@ -1,0 +1,28 @@
+/* Graph Glyphs: settings tab only. Graph badges are drawn in PIXI, not CSS. */
+.graph-glyphs-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: var(--size-4-2);
+	font-size: var(--font-ui-small);
+}
+.graph-glyphs-table th,
+.graph-glyphs-table td {
+	padding: var(--size-2-2) var(--size-4-2);
+	border-bottom: 1px solid var(--background-modifier-border);
+	text-align: left;
+	vertical-align: middle;
+}
+.graph-glyphs-badge {
+	width: 28px;
+	height: 28px;
+	display: block;
+}
+.graph-glyphs-swatch {
+	display: inline-block;
+	width: 0.9em;
+	height: 0.9em;
+	border-radius: 50%;
+	vertical-align: -0.1em;
+	background: var(--gg-swatch);
+	border: 1px solid var(--background-modifier-border);
+}

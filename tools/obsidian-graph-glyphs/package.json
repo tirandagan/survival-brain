@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-graph-glyphs",
+  "version": "0.1.0",
+  "description": "Draw subject badges (filled disc + icon) on Obsidian Graph view and local graph nodes.",
+  "main": "main.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production && node scripts/build-preview.mjs",
+    "preview": "node scripts/build-preview.mjs",
+    "install-vault": "node scripts/install-to-vault.mjs",
+    "test:harness": "node scripts/test-harness.mjs --pixi"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  }
+}

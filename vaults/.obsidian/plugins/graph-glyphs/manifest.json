@@ -1,0 +1,9 @@
+{
+	"id": "graph-glyphs",
+	"name": "Graph Glyphs",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Draws a subject badge (filled disc with an icon) on each Graph view and local graph node, chosen by the note's first frontmatter tag.",
+	"author": "Survival Brain",
+	"isDesktopOnly": false
+}
