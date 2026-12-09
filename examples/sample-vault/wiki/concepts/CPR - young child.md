@@ -45,7 +45,7 @@ Source: [CPR - young child](https://medlineplus.gov/ency/article/000012.htm); ty
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/090-cpr-young-child.md](../../../../references/canon/090-cpr-young-child.md)
+- Canon ledger entry: [references/canon/095-cpr-young-child.md](../../../../references/canon/095-cpr-young-child.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

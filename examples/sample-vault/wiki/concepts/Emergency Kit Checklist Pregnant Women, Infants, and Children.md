@@ -49,7 +49,7 @@ Source: [Emergency Kit Checklist Pregnant Women, Infants, and Children](https://
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/160-emergency-kit-checklist-pregnant-women-infants-and-children.md](../../../../references/canon/160-emergency-kit-checklist-pregnant-women-infants-and-children.md)
+- Canon ledger entry: [references/canon/168-emergency-kit-checklist-pregnant-women-infants-and-children.md](../../../../references/canon/168-emergency-kit-checklist-pregnant-women-infants-and-children.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

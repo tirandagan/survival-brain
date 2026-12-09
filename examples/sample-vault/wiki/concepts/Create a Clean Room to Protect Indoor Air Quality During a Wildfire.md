@@ -46,7 +46,7 @@ Source: [Create a Clean Room to Protect Indoor Air Quality During a Wildfire](ht
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/159-create-a-clean-room-to-protect-indoor-air-quality-during-a-wildf.md](../../../../references/canon/159-create-a-clean-room-to-protect-indoor-air-quality-during-a-wildf.md)
+- Canon ledger entry: [references/canon/167-create-a-clean-room-to-protect-indoor-air-quality-during-a-wildf.md](../../../../references/canon/167-create-a-clean-room-to-protect-indoor-air-quality-during-a-wildf.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -45,7 +45,7 @@ Source: [What to Do Before the Tropical Storm or Hurricane](https://www.weather.
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/176-what-to-do-before-the-tropical-storm-or-hurricane.md](../../../../references/canon/176-what-to-do-before-the-tropical-storm-or-hurricane.md)
+- Canon ledger entry: [references/canon/184-what-to-do-before-the-tropical-storm-or-hurricane.md](../../../../references/canon/184-what-to-do-before-the-tropical-storm-or-hurricane.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

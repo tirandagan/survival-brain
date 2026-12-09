@@ -46,7 +46,7 @@ Source: [Wisconsin DHS — Backyard Poultry](https://www.dhs.wisconsin.gov/disea
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/080-wisconsin-dhs-backyard-poultry.md](../../../../references/canon/080-wisconsin-dhs-backyard-poultry.md)
+- Canon ledger entry: [references/canon/083-wisconsin-dhs-backyard-poultry.md](../../../../references/canon/083-wisconsin-dhs-backyard-poultry.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

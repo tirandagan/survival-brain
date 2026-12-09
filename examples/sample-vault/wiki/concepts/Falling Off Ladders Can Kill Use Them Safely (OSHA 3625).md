@@ -45,7 +45,7 @@ Source: [Falling Off Ladders Can Kill Use Them Safely (OSHA 3625)](https://www.o
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/194-falling-off-ladders-can-kill-use-them-safely-osha-3625.md](../../../../references/canon/194-falling-off-ladders-can-kill-use-them-safely-osha-3625.md)
+- Canon ledger entry: [references/canon/204-falling-off-ladders-can-kill-use-them-safely-osha-3625.md](../../../../references/canon/204-falling-off-ladders-can-kill-use-them-safely-osha-3625.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

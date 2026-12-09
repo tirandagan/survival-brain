@@ -45,7 +45,7 @@ Source: [USDA National Agroforestry Center — Forest Farming](https://www.fs.us
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/073-usda-national-agroforestry-center-forest-farming.md](../../../../references/canon/073-usda-national-agroforestry-center-forest-farming.md)
+- Canon ledger entry: [references/canon/076-usda-national-agroforestry-center-forest-farming.md](../../../../references/canon/076-usda-national-agroforestry-center-forest-farming.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

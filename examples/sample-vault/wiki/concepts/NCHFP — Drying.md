@@ -45,7 +45,7 @@ Source: [NCHFP — Drying](https://nchfp.uga.edu/how/dry); type official; retrie
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/047-nchfp-drying.md](../../../../references/canon/047-nchfp-drying.md)
+- Canon ledger entry: [references/canon/050-nchfp-drying.md](../../../../references/canon/050-nchfp-drying.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

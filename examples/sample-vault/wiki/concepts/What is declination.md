@@ -46,7 +46,7 @@ Source: [What is declination](https://www.usgs.gov/faqs/what-declination); type 
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/143-what-is-declination.md](../../../../references/canon/143-what-is-declination.md)
+- Canon ledger entry: [references/canon/151-what-is-declination.md](../../../../references/canon/151-what-is-declination.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

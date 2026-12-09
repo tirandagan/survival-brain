@@ -47,7 +47,7 @@ Source: [Floods](https://www.ready.gov/floods); type official; retrieved 2026-12
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/163-floods.md](../../../../references/canon/163-floods.md)
+- Canon ledger entry: [references/canon/171-floods.md](../../../../references/canon/171-floods.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

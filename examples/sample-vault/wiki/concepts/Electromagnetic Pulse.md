@@ -48,7 +48,7 @@ Source: [Electromagnetic Pulse](https://www.cisa.gov/topics/risk-management/elec
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/183-electromagnetic-pulse.md](../../../../references/canon/183-electromagnetic-pulse.md)
+- Canon ledger entry: [references/canon/192-electromagnetic-pulse.md](../../../../references/canon/192-electromagnetic-pulse.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

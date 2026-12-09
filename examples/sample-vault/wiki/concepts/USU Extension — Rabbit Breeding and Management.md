@@ -45,7 +45,7 @@ Source: [USU Extension — Rabbit Breeding and Management](https://extension.usu
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/075-usu-extension-rabbit-breeding-and-management.md](../../../../references/canon/075-usu-extension-rabbit-breeding-and-management.md)
+- Canon ledger entry: [references/canon/078-usu-extension-rabbit-breeding-and-management.md](../../../../references/canon/078-usu-extension-rabbit-breeding-and-management.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

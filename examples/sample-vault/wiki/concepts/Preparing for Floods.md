@@ -47,7 +47,7 @@ Source: [Preparing for Floods](https://www.cdc.gov/floods/safety/index.html); ty
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/170-preparing-for-floods.md](../../../../references/canon/170-preparing-for-floods.md)
+- Canon ledger entry: [references/canon/178-preparing-for-floods.md](../../../../references/canon/178-preparing-for-floods.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

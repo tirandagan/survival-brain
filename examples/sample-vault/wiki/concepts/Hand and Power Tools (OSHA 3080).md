@@ -45,7 +45,7 @@ Source: [Hand and Power Tools (OSHA 3080)](https://www.osha.gov/sites/default/fi
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/195-hand-and-power-tools-osha-3080.md](../../../../references/canon/195-hand-and-power-tools-osha-3080.md)
+- Canon ledger entry: [references/canon/205-hand-and-power-tools-osha-3080.md](../../../../references/canon/205-hand-and-power-tools-osha-3080.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

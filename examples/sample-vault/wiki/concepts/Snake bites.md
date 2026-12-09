@@ -45,7 +45,7 @@ Source: [Snake bites](https://medlineplus.gov/ency/article/000031.htm); type gov
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/120-snake-bites.md](../../../../references/canon/120-snake-bites.md)
+- Canon ledger entry: [references/canon/126-snake-bites.md](../../../../references/canon/126-snake-bites.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

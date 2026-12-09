@@ -45,7 +45,7 @@ Source: [University of Maine Extension Bulletin #1044 — Backyard Production of
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/077-university-of-maine-extension-bulletin-1044-backyard-production.md](../../../../references/canon/077-university-of-maine-extension-bulletin-1044-backyard-production.md)
+- Canon ledger entry: [references/canon/080-university-of-maine-extension-bulletin-1044-backyard-production.md](../../../../references/canon/080-university-of-maine-extension-bulletin-1044-backyard-production.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

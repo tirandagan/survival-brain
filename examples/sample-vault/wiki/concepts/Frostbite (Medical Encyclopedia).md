@@ -47,7 +47,7 @@ Source: [Frostbite (Medical Encyclopedia)](https://medlineplus.gov/ency/article/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/106-frostbite-medical-encyclopedia.md](../../../../references/canon/106-frostbite-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/113-frostbite-medical-encyclopedia.md](../../../../references/canon/113-frostbite-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

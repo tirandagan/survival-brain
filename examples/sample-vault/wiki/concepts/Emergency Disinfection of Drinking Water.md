@@ -50,7 +50,7 @@ Source: [Emergency Disinfection of Drinking Water](https://www.epa.gov/ground-wa
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/201-emergency-disinfection-of-drinking-water.md](../../../../references/canon/201-emergency-disinfection-of-drinking-water.md)
+- Canon ledger entry: [references/canon/211-emergency-disinfection-of-drinking-water.md](../../../../references/canon/211-emergency-disinfection-of-drinking-water.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [How to make a splint](https://medlineplus.gov/ency/article/000040.htm);
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/111-how-to-make-a-splint.md](../../../../references/canon/111-how-to-make-a-splint.md)
+- Canon ledger entry: [references/canon/118-how-to-make-a-splint.md](../../../../references/canon/118-how-to-make-a-splint.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -48,7 +48,7 @@ Source: [Bleeding (Medical Encyclopedia)](https://medlineplus.gov/ency/article/0
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/085-bleeding-medical-encyclopedia.md](../../../../references/canon/085-bleeding-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/090-bleeding-medical-encyclopedia.md](../../../../references/canon/090-bleeding-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

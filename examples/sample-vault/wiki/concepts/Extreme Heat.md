@@ -48,7 +48,7 @@ Source: [Extreme Heat](https://www.ready.gov/heat); type official; retrieved 202
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/161-extreme-heat.md](../../../../references/canon/161-extreme-heat.md)
+- Canon ledger entry: [references/canon/169-extreme-heat.md](../../../../references/canon/169-extreme-heat.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

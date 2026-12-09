@@ -46,7 +46,7 @@ Source: [Penn State — Quick Reference Guide to Honey Bee Parasites, Pests, Pre
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/071-penn-state-quick-reference-guide-to-honey-bee-parasites-pests-pr.md](../../../../references/canon/071-penn-state-quick-reference-guide-to-honey-bee-parasites-pests-pr.md)
+- Canon ledger entry: [references/canon/073-penn-state-quick-reference-guide-to-honey-bee-parasites-pests-pr.md](../../../../references/canon/073-penn-state-quick-reference-guide-to-honey-bee-parasites-pests-pr.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

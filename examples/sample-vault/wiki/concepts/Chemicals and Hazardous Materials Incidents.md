@@ -48,7 +48,7 @@ Source: [Chemicals and Hazardous Materials Incidents](https://www.ready.gov/chem
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/158-chemicals-and-hazardous-materials-incidents.md](../../../../references/canon/158-chemicals-and-hazardous-materials-incidents.md)
+- Canon ledger entry: [references/canon/166-chemicals-and-hazardous-materials-incidents.md](../../../../references/canon/166-chemicals-and-hazardous-materials-incidents.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

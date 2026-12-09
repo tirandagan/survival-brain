@@ -48,7 +48,7 @@ Source: [Cuts and puncture wounds](https://medlineplus.gov/ency/article/000043.h
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/097-cuts-and-puncture-wounds.md](../../../../references/canon/097-cuts-and-puncture-wounds.md)
+- Canon ledger entry: [references/canon/102-cuts-and-puncture-wounds.md](../../../../references/canon/102-cuts-and-puncture-wounds.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

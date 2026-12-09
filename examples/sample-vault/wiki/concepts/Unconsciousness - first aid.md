@@ -45,7 +45,7 @@ Source: [Unconsciousness - first aid](https://medlineplus.gov/ency/article/00002
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/124-unconsciousness-first-aid.md](../../../../references/canon/124-unconsciousness-first-aid.md)
+- Canon ledger entry: [references/canon/130-unconsciousness-first-aid.md](../../../../references/canon/130-unconsciousness-first-aid.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

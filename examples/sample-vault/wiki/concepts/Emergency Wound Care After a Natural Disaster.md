@@ -48,7 +48,7 @@ Source: [Emergency Wound Care After a Natural Disaster](https://www.cdc.gov/disa
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/103-emergency-wound-care-after-a-natural-disaster.md](../../../../references/canon/103-emergency-wound-care-after-a-natural-disaster.md)
+- Canon ledger entry: [references/canon/108-emergency-wound-care-after-a-natural-disaster.md](../../../../references/canon/108-emergency-wound-care-after-a-natural-disaster.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -45,7 +45,7 @@ Source: [MSU Extension P4173 (PDF)](https://extension.msstate.edu/sites/default/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/044-msu-extension-p4173-pdf.md](../../../../references/canon/044-msu-extension-p4173-pdf.md)
+- Canon ledger entry: [references/canon/047-msu-extension-p4173-pdf.md](../../../../references/canon/047-msu-extension-p4173-pdf.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

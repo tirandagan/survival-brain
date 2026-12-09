@@ -46,7 +46,7 @@ Source: [Winter Weather Warnings, Watches and Advisories](https://www.weather.go
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/188-winter-weather-warnings-watches-and-advisories.md](../../../../references/canon/188-winter-weather-warnings-watches-and-advisories.md)
+- Canon ledger entry: [references/canon/197-winter-weather-warnings-watches-and-advisories.md](../../../../references/canon/197-winter-weather-warnings-watches-and-advisories.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

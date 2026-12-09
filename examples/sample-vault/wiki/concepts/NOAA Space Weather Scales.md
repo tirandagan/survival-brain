@@ -45,7 +45,7 @@ Source: [NOAA Space Weather Scales](https://www.swpc.noaa.gov/noaa-scales-explan
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/154-noaa-space-weather-scales.md](../../../../references/canon/154-noaa-space-weather-scales.md)
+- Canon ledger entry: [references/canon/162-noaa-space-weather-scales.md](../../../../references/canon/162-noaa-space-weather-scales.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -46,7 +46,7 @@ Source: [Meshtastic user configuration (licensed operator)](https://meshtastic.o
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/034-meshtastic-user-configuration-licensed-operator.md](../../../../references/canon/034-meshtastic-user-configuration-licensed-operator.md)
+- Canon ledger entry: [references/canon/035-meshtastic-user-configuration-licensed-operator.md](../../../../references/canon/035-meshtastic-user-configuration-licensed-operator.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

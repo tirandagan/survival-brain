@@ -50,7 +50,7 @@ Source: [Frequently Asked Questions on Potassium Iodide (KI)](https://www.fda.go
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/148-frequently-asked-questions-on-potassium-iodide-ki.md](../../../../references/canon/148-frequently-asked-questions-on-potassium-iodide-ki.md)
+- Canon ledger entry: [references/canon/156-frequently-asked-questions-on-potassium-iodide-ki.md](../../../../references/canon/156-frequently-asked-questions-on-potassium-iodide-ki.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -45,7 +45,7 @@ Source: [Penn State Extension — Love your chickens, but please don't kiss them
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/070-penn-state-extension-love-your-chickens-but-please-don-t-kiss-th.md](../../../../references/canon/070-penn-state-extension-love-your-chickens-but-please-don-t-kiss-th.md)
+- Canon ledger entry: [references/canon/072-penn-state-extension-love-your-chickens-but-please-don-t-kiss-th.md](../../../../references/canon/072-penn-state-extension-love-your-chickens-but-please-don-t-kiss-th.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

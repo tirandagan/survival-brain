@@ -45,7 +45,7 @@ Source: [Topographic Map fact sheet (FS 2001-0035)](https://pubs.usgs.gov/fs/200
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/141-topographic-map-fact-sheet-fs-2001-0035.md](../../../../references/canon/141-topographic-map-fact-sheet-fs-2001-0035.md)
+- Canon ledger entry: [references/canon/149-topographic-map-fact-sheet-fs-2001-0035.md](../../../../references/canon/149-topographic-map-fact-sheet-fs-2001-0035.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

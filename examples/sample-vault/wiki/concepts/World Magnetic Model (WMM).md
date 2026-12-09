@@ -45,7 +45,7 @@ Source: [World Magnetic Model (WMM)](https://www.ncei.noaa.gov/products/world-ma
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/144-world-magnetic-model-wmm.md](../../../../references/canon/144-world-magnetic-model-wmm.md)
+- Canon ledger entry: [references/canon/152-world-magnetic-model-wmm.md](../../../../references/canon/152-world-magnetic-model-wmm.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

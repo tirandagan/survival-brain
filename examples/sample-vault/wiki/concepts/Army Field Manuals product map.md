@@ -45,7 +45,7 @@ Source: [Army Field Manuals product map](https://armypubs.army.mil/ProductMaps/P
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/132-army-field-manuals-product-map.md](../../../../references/canon/132-army-field-manuals-product-map.md)
+- Canon ledger entry: [references/canon/140-army-field-manuals-product-map.md](../../../../references/canon/140-army-field-manuals-product-map.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

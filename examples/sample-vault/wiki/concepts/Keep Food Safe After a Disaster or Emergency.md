@@ -47,7 +47,7 @@ Source: [Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/165-keep-food-safe-after-a-disaster-or-emergency.md](../../../../references/canon/165-keep-food-safe-after-a-disaster-or-emergency.md)
+- Canon ledger entry: [references/canon/173-keep-food-safe-after-a-disaster-or-emergency.md](../../../../references/canon/173-keep-food-safe-after-a-disaster-or-emergency.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

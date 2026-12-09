@@ -45,7 +45,7 @@ Source: [Sprains](https://medlineplus.gov/ency/article/000041.htm); type governm
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/121-sprains.md](../../../../references/canon/121-sprains.md)
+- Canon ledger entry: [references/canon/127-sprains.md](../../../../references/canon/127-sprains.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

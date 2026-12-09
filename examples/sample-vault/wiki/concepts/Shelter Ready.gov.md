@@ -47,7 +47,7 @@ Source: [Shelter Ready.gov](https://www.ready.gov/shelter); type official; retri
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/198-shelter-ready-gov.md](../../../../references/canon/198-shelter-ready-gov.md)
+- Canon ledger entry: [references/canon/208-shelter-ready-gov.md](../../../../references/canon/208-shelter-ready-gov.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

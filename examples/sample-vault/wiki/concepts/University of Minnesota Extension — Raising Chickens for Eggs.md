@@ -47,7 +47,7 @@ Source: [University of Minnesota Extension — Raising Chickens for Eggs](https:
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/078-university-of-minnesota-extension-raising-chickens-for-eggs.md](../../../../references/canon/078-university-of-minnesota-extension-raising-chickens-for-eggs.md)
+- Canon ledger entry: [references/canon/081-university-of-minnesota-extension-raising-chickens-for-eggs.md](../../../../references/canon/081-university-of-minnesota-extension-raising-chickens-for-eggs.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

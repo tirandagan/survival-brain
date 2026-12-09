@@ -45,7 +45,7 @@ Source: [Dehydration (Medical Encyclopedia)](https://medlineplus.gov/ency/articl
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/098-dehydration-medical-encyclopedia.md](../../../../references/canon/098-dehydration-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/103-dehydration-medical-encyclopedia.md](../../../../references/canon/103-dehydration-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

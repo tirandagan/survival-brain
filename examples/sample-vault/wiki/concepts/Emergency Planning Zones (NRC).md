@@ -45,7 +45,7 @@ Source: [Emergency Planning Zones (NRC)](https://www.nrc.gov/about-nrc/emerg-pre
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/146-emergency-planning-zones-nrc.md](../../../../references/canon/146-emergency-planning-zones-nrc.md)
+- Canon ledger entry: [references/canon/154-emergency-planning-zones-nrc.md](../../../../references/canon/154-emergency-planning-zones-nrc.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

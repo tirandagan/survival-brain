@@ -47,7 +47,7 @@ Source: [About Heat and Your Health](https://www.cdc.gov/heat-health/about/index
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/155-about-heat-and-your-health.md](../../../../references/canon/155-about-heat-and-your-health.md)
+- Canon ledger entry: [references/canon/163-about-heat-and-your-health.md](../../../../references/canon/163-about-heat-and-your-health.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

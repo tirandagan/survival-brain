@@ -46,7 +46,7 @@ Source: [ACS Stop the Bleed - Get Trained](https://www.stopthebleed.org/training
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/081-acs-stop-the-bleed-get-trained.md](../../../../references/canon/081-acs-stop-the-bleed-get-trained.md)
+- Canon ledger entry: [references/canon/084-acs-stop-the-bleed-get-trained.md](../../../../references/canon/084-acs-stop-the-bleed-get-trained.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

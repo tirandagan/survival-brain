@@ -48,7 +48,7 @@ Source: [Meshtastic LoRa configuration](https://meshtastic.org/docs/configuratio
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/032-meshtastic-lora-configuration.md](../../../../references/canon/032-meshtastic-lora-configuration.md)
+- Canon ledger entry: [references/canon/033-meshtastic-lora-configuration.md](../../../../references/canon/033-meshtastic-lora-configuration.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

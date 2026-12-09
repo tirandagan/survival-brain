@@ -37,6 +37,9 @@ source_urls:
 
 - Never use a generator inside a home or garage, even with doors and windows open (CPSC)
 - Unvented kerosene and gas space heaters are CO sources; keep combustion appliances properly adjusted
+- Never use a portable generator inside homes, garages, crawlspaces or sheds; CO can linger for hours after shutdown
+- Unvented kerosene and gas space heaters and gas ranges are indoor CO sources; prefer vented heaters and proper kerosene fuel
+- CO symptoms include headache, dizziness, confusion, nausea and flu-like symptoms that clear after leaving home
 - Never use a portable generator in homes, garages, crawlspaces or sheds
 - Unvented kerosene/gas heaters and gas stoves are CO sources
 
@@ -48,7 +51,7 @@ Source: [Carbon Monoxide's Impact on Indoor Air Quality](https://www.epa.gov/ind
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/062-carbon-monoxide-s-impact-on-indoor-air-quality.md](../../../../references/canon/062-carbon-monoxide-s-impact-on-indoor-air-quality.md)
+- Canon ledger entry: [references/canon/045-carbon-monoxide-s-impact-on-indoor-air-quality.md](../../../../references/canon/045-carbon-monoxide-s-impact-on-indoor-air-quality.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

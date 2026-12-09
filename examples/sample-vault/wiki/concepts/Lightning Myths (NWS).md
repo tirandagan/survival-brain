@@ -45,7 +45,7 @@ Source: [Lightning Myths (NWS)](https://www.weather.gov/safety/lightning-myths);
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/042-lightning-myths-nws.md](../../../../references/canon/042-lightning-myths-nws.md)
+- Canon ledger entry: [references/canon/044-lightning-myths-nws.md](../../../../references/canon/044-lightning-myths-nws.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

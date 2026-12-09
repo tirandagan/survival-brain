@@ -47,7 +47,7 @@ Source: [Choking - adult or child over 1 year](https://medlineplus.gov/ency/arti
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/092-choking-adult-or-child-over-1-year.md](../../../../references/canon/092-choking-adult-or-child-over-1-year.md)
+- Canon ledger entry: [references/canon/097-choking-adult-or-child-over-1-year.md](../../../../references/canon/097-choking-adult-or-child-over-1-year.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

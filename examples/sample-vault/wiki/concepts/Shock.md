@@ -47,7 +47,7 @@ Source: [Shock](https://medlineplus.gov/ency/article/000039.htm); type governmen
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/119-shock.md](../../../../references/canon/119-shock.md)
+- Canon ledger entry: [references/canon/125-shock.md](../../../../references/canon/125-shock.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

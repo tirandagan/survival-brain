@@ -48,7 +48,7 @@ Source: [Prepare! Don't Let a Winter Storm Take You by Surprise](https://www.wea
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/168-prepare-don-t-let-a-winter-storm-take-you-by-surprise.md](../../../../references/canon/168-prepare-don-t-let-a-winter-storm-take-you-by-surprise.md)
+- Canon ledger entry: [references/canon/176-prepare-don-t-let-a-winter-storm-take-you-by-surprise.md](../../../../references/canon/176-prepare-don-t-let-a-winter-storm-take-you-by-surprise.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

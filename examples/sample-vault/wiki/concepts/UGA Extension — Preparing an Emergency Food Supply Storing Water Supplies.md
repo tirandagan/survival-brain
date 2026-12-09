@@ -48,7 +48,7 @@ Source: [UGA Extension — Preparing an Emergency Food Supply Storing Water Supp
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/206-uga-extension-preparing-an-emergency-food-supply-storing-water-s.md](../../../../references/canon/206-uga-extension-preparing-an-emergency-food-supply-storing-water-s.md)
+- Canon ledger entry: [references/canon/217-uga-extension-preparing-an-emergency-food-supply-storing-water-s.md](../../../../references/canon/217-uga-extension-preparing-an-emergency-food-supply-storing-water-s.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

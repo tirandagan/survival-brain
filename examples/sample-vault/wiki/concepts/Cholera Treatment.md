@@ -47,7 +47,7 @@ Source: [Cholera Treatment](https://www.cdc.gov/cholera/treatment/index.html); t
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/094-cholera-treatment.md](../../../../references/canon/094-cholera-treatment.md)
+- Canon ledger entry: [references/canon/099-cholera-treatment.md](../../../../references/canon/099-cholera-treatment.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

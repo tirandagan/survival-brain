@@ -47,7 +47,7 @@ Source: [Be Prepared Pet Safety in Emergencies](https://www.cdc.gov/healthy-pets
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/156-be-prepared-pet-safety-in-emergencies.md](../../../../references/canon/156-be-prepared-pet-safety-in-emergencies.md)
+- Canon ledger entry: [references/canon/164-be-prepared-pet-safety-in-emergencies.md](../../../../references/canon/164-be-prepared-pet-safety-in-emergencies.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

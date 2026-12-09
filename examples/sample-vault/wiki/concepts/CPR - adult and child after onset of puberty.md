@@ -47,7 +47,7 @@ Source: [CPR - adult and child after onset of puberty](https://medlineplus.gov/e
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/088-cpr-adult-and-child-after-onset-of-puberty.md](../../../../references/canon/088-cpr-adult-and-child-after-onset-of-puberty.md)
+- Canon ledger entry: [references/canon/093-cpr-adult-and-child-after-onset-of-puberty.md](../../../../references/canon/093-cpr-adult-and-child-after-onset-of-puberty.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

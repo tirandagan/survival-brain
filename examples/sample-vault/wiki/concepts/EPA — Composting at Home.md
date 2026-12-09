@@ -46,7 +46,7 @@ Source: [EPA — Composting at Home](https://www.epa.gov/recycle/composting-home
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/065-epa-composting-at-home.md](../../../../references/canon/065-epa-composting-at-home.md)
+- Canon ledger entry: [references/canon/067-epa-composting-at-home.md](../../../../references/canon/067-epa-composting-at-home.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

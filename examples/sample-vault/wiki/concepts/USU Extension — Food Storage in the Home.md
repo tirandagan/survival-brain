@@ -48,7 +48,7 @@ Source: [USU Extension — Food Storage in the Home](https://extension.usu.edu/p
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/064-usu-extension-food-storage-in-the-home.md](../../../../references/canon/064-usu-extension-food-storage-in-the-home.md)
+- Canon ledger entry: [references/canon/066-usu-extension-food-storage-in-the-home.md](../../../../references/canon/066-usu-extension-food-storage-in-the-home.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

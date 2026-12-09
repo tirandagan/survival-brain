@@ -48,7 +48,7 @@ Source: [Meshtastic FAQ](https://meshtastic.org/docs/faq/); type primary; retrie
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/030-meshtastic-faq.md](../../../../references/canon/030-meshtastic-faq.md)
+- Canon ledger entry: [references/canon/031-meshtastic-faq.md](../../../../references/canon/031-meshtastic-faq.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

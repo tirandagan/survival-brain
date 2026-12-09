@@ -46,7 +46,7 @@ Source: [Meshtastic channel configuration](https://meshtastic.org/docs/configura
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/033-meshtastic-channel-configuration.md](../../../../references/canon/033-meshtastic-channel-configuration.md)
+- Canon ledger entry: [references/canon/034-meshtastic-channel-configuration.md](../../../../references/canon/034-meshtastic-channel-configuration.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

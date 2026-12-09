@@ -48,7 +48,7 @@ Source: [What to Know About Portable Generators (CPSC 468, 2022)](https://www.cp
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/040-what-to-know-about-portable-generators-cpsc-468-2022.md](../../../../references/canon/040-what-to-know-about-portable-generators-cpsc-468-2022.md)
+- Canon ledger entry: [references/canon/042-what-to-know-about-portable-generators-cpsc-468-2022.md](../../../../references/canon/042-what-to-know-about-portable-generators-cpsc-468-2022.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -46,7 +46,7 @@ Source: [Penn State Extension — Beekeeping Basics](https://extension.psu.edu/b
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/069-penn-state-extension-beekeeping-basics.md](../../../../references/canon/069-penn-state-extension-beekeeping-basics.md)
+- Canon ledger entry: [references/canon/071-penn-state-extension-beekeeping-basics.md](../../../../references/canon/071-penn-state-extension-beekeeping-basics.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

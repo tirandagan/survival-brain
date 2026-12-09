@@ -45,7 +45,7 @@ Source: [University of Illinois Extension — How to Save Seeds](https://extensi
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/076-university-of-illinois-extension-how-to-save-seeds.md](../../../../references/canon/076-university-of-illinois-extension-how-to-save-seeds.md)
+- Canon ledger entry: [references/canon/079-university-of-illinois-extension-how-to-save-seeds.md](../../../../references/canon/079-university-of-illinois-extension-how-to-save-seeds.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

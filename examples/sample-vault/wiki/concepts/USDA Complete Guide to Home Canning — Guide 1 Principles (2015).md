@@ -50,7 +50,7 @@ Source: [USDA Complete Guide to Home Canning — Guide 1 Principles (2015)](http
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/052-usda-complete-guide-to-home-canning-guide-1-principles-2015.md](../../../../references/canon/052-usda-complete-guide-to-home-canning-guide-1-principles-2015.md)
+- Canon ledger entry: [references/canon/055-usda-complete-guide-to-home-canning-guide-1-principles-2015.md](../../../../references/canon/055-usda-complete-guide-to-home-canning-guide-1-principles-2015.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

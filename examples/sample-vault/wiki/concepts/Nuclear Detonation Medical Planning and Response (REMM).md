@@ -48,7 +48,7 @@ Source: [Nuclear Detonation Medical Planning and Response (REMM)](https://remm.h
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/149-nuclear-detonation-medical-planning-and-response-remm.md](../../../../references/canon/149-nuclear-detonation-medical-planning-and-response-remm.md)
+- Canon ledger entry: [references/canon/157-nuclear-detonation-medical-planning-and-response-remm.md](../../../../references/canon/157-nuclear-detonation-medical-planning-and-response-remm.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

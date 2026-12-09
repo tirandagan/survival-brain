@@ -46,7 +46,7 @@ Source: [Childbirth and Miscarriage in an Emergency](https://www.stjohn.org.nz/F
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/091-childbirth-and-miscarriage-in-an-emergency.md](../../../../references/canon/091-childbirth-and-miscarriage-in-an-emergency.md)
+- Canon ledger entry: [references/canon/096-childbirth-and-miscarriage-in-an-emergency.md](../../../../references/canon/096-childbirth-and-miscarriage-in-an-emergency.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

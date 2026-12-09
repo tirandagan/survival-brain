@@ -45,7 +45,7 @@ Source: [UAF Extension — Vegetable Storage in Root Cellars](https://www.uaf.ed
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/051-uaf-extension-vegetable-storage-in-root-cellars.md](../../../../references/canon/051-uaf-extension-vegetable-storage-in-root-cellars.md)
+- Canon ledger entry: [references/canon/054-uaf-extension-vegetable-storage-in-root-cellars.md](../../../../references/canon/054-uaf-extension-vegetable-storage-in-root-cellars.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

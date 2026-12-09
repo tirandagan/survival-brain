@@ -47,7 +47,7 @@ Source: [Don't Be Tempted to Use Expired Medicines](https://www.fda.gov/drugs/sp
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/129-don-t-be-tempted-to-use-expired-medicines.md](../../../../references/canon/129-don-t-be-tempted-to-use-expired-medicines.md)
+- Canon ledger entry: [references/canon/136-don-t-be-tempted-to-use-expired-medicines.md](../../../../references/canon/136-don-t-be-tempted-to-use-expired-medicines.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

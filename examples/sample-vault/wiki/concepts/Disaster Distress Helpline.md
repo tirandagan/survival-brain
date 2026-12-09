@@ -45,7 +45,7 @@ Source: [Disaster Distress Helpline](https://www.samhsa.gov/find-help/disaster-d
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/101-disaster-distress-helpline.md](../../../../references/canon/101-disaster-distress-helpline.md)
+- Canon ledger entry: [references/canon/106-disaster-distress-helpline.md](../../../../references/canon/106-disaster-distress-helpline.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

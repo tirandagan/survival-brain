@@ -45,7 +45,7 @@ Source: [Multi-Use Radio Service (MURS)](https://www.fcc.gov/wireless/bureau-div
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/035-multi-use-radio-service-murs.md](../../../../references/canon/035-multi-use-radio-service-murs.md)
+- Canon ledger entry: [references/canon/036-multi-use-radio-service-murs.md](../../../../references/canon/036-multi-use-radio-service-murs.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

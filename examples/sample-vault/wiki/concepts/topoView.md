@@ -45,7 +45,7 @@ Source: [topoView](https://ngmdb.usgs.gov/topoview/); type official; retrieved 2
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/145-topoview.md](../../../../references/canon/145-topoview.md)
+- Canon ledger entry: [references/canon/153-topoview.md](../../../../references/canon/153-topoview.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

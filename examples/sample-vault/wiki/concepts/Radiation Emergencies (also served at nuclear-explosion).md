@@ -49,7 +49,7 @@ Source: [Radiation Emergencies (also served at nuclear-explosion)](https://www.r
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/173-radiation-emergencies-also-served-at-nuclear-explosion.md](../../../../references/canon/173-radiation-emergencies-also-served-at-nuclear-explosion.md)
+- Canon ledger entry: [references/canon/181-radiation-emergencies-also-served-at-nuclear-explosion.md](../../../../references/canon/181-radiation-emergencies-also-served-at-nuclear-explosion.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

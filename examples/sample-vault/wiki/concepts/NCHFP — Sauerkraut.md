@@ -46,7 +46,7 @@ Source: [NCHFP — Sauerkraut](https://nchfp.uga.edu/how/ferment/sauerkraut); ty
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/049-nchfp-sauerkraut.md](../../../../references/canon/049-nchfp-sauerkraut.md)
+- Canon ledger entry: [references/canon/052-nchfp-sauerkraut.md](../../../../references/canon/052-nchfp-sauerkraut.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

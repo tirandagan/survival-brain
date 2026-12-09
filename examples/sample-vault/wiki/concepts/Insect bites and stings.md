@@ -45,7 +45,7 @@ Source: [Insect bites and stings](https://medlineplus.gov/ency/article/000033.ht
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/114-insect-bites-and-stings.md](../../../../references/canon/114-insect-bites-and-stings.md)
+- Canon ledger entry: [references/canon/120-insect-bites-and-stings.md](../../../../references/canon/120-insect-bites-and-stings.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

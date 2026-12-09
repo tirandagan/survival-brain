@@ -47,7 +47,7 @@ Source: [NCHFP — Jerky](https://nchfp.uga.edu/how/dry/jerky); type official; r
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/048-nchfp-jerky.md](../../../../references/canon/048-nchfp-jerky.md)
+- Canon ledger entry: [references/canon/051-nchfp-jerky.md](../../../../references/canon/051-nchfp-jerky.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

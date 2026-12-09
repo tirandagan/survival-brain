@@ -46,7 +46,7 @@ Source: [USU Extension — Food Storage Packaging](https://extension.usu.edu/pre
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/059-usu-extension-food-storage-packaging.md](../../../../references/canon/059-usu-extension-food-storage-packaging.md)
+- Canon ledger entry: [references/canon/062-usu-extension-food-storage-packaging.md](../../../../references/canon/062-usu-extension-food-storage-packaging.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

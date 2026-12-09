@@ -45,7 +45,7 @@ Source: [NCHFP — Curing and Smoking](https://nchfp.uga.edu/how/smoke); type of
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/046-nchfp-curing-and-smoking.md](../../../../references/canon/046-nchfp-curing-and-smoking.md)
+- Canon ledger entry: [references/canon/049-nchfp-curing-and-smoking.md](../../../../references/canon/049-nchfp-curing-and-smoking.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

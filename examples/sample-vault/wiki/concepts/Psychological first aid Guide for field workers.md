@@ -45,7 +45,7 @@ Source: [Psychological first aid Guide for field workers](https://www.who.int/pu
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/117-psychological-first-aid-guide-for-field-workers.md](../../../../references/canon/117-psychological-first-aid-guide-for-field-workers.md)
+- Canon ledger entry: [references/canon/123-psychological-first-aid-guide-for-field-workers.md](../../../../references/canon/123-psychological-first-aid-guide-for-field-workers.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

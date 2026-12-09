@@ -46,7 +46,7 @@ Source: [Heat Cramps, Exhaustion, Stroke](https://www.weather.gov/safety/heat-il
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/184-heat-cramps-exhaustion-stroke.md](../../../../references/canon/184-heat-cramps-exhaustion-stroke.md)
+- Canon ledger entry: [references/canon/193-heat-cramps-exhaustion-stroke.md](../../../../references/canon/193-heat-cramps-exhaustion-stroke.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

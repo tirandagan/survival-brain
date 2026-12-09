@@ -45,7 +45,7 @@ Source: [US Topo Maps for America](https://www.usgs.gov/programs/national-geospa
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/142-us-topo-maps-for-america.md](../../../../references/canon/142-us-topo-maps-for-america.md)
+- Canon ledger entry: [references/canon/150-us-topo-maps-for-america.md](../../../../references/canon/150-us-topo-maps-for-america.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

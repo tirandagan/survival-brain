@@ -46,7 +46,7 @@ Source: [Dental Emergencies](https://www.mouthhealthy.org/all-topics-a-z/dental-
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/099-dental-emergencies.md](../../../../references/canon/099-dental-emergencies.md)
+- Canon ledger entry: [references/canon/104-dental-emergencies.md](../../../../references/canon/104-dental-emergencies.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

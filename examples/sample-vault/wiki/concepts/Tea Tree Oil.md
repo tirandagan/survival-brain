@@ -45,7 +45,7 @@ Source: [Tea Tree Oil](https://www.nccih.nih.gov/health/tea-tree-oil); type gove
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/122-tea-tree-oil.md](../../../../references/canon/122-tea-tree-oil.md)
+- Canon ledger entry: [references/canon/128-tea-tree-oil.md](../../../../references/canon/128-tea-tree-oil.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

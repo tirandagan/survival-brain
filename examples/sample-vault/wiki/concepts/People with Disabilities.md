@@ -46,7 +46,7 @@ Source: [People with Disabilities](https://www.ready.gov/disability); type gover
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/116-people-with-disabilities.md](../../../../references/canon/116-people-with-disabilities.md)
+- Canon ledger entry: [references/canon/122-people-with-disabilities.md](../../../../references/canon/122-people-with-disabilities.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

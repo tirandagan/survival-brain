@@ -46,7 +46,7 @@ Source: [About Handwashing](https://www.cdc.gov/clean-hands/about/index.html); t
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/082-about-handwashing.md](../../../../references/canon/082-about-handwashing.md)
+- Canon ledger entry: [references/canon/085-about-handwashing.md](../../../../references/canon/085-about-handwashing.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

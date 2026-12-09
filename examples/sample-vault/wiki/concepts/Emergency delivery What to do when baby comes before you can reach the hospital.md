@@ -48,7 +48,7 @@ Source: [Emergency delivery What to do when baby comes before you can reach the 
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/104-emergency-delivery-what-to-do-when-baby-comes-before-you-can-rea.md](../../../../references/canon/104-emergency-delivery-what-to-do-when-baby-comes-before-you-can-rea.md)
+- Canon ledger entry: [references/canon/109-emergency-delivery-what-to-do-when-baby-comes-before-you-can-rea.md](../../../../references/canon/109-emergency-delivery-what-to-do-when-baby-comes-before-you-can-rea.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -48,7 +48,7 @@ Source: [Carbon Monoxide (CO) Poisoning Basics](https://www.cdc.gov/carbon-monox
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/157-carbon-monoxide-co-poisoning-basics.md](../../../../references/canon/157-carbon-monoxide-co-poisoning-basics.md)
+- Canon ledger entry: [references/canon/165-carbon-monoxide-co-poisoning-basics.md](../../../../references/canon/165-carbon-monoxide-co-poisoning-basics.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

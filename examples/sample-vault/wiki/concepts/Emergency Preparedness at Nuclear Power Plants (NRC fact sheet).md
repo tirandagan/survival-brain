@@ -46,7 +46,7 @@ Source: [Emergency Preparedness at Nuclear Power Plants (NRC fact sheet)](https:
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/147-emergency-preparedness-at-nuclear-power-plants-nrc-fact-sheet.md](../../../../references/canon/147-emergency-preparedness-at-nuclear-power-plants-nrc-fact-sheet.md)
+- Canon ledger entry: [references/canon/155-emergency-preparedness-at-nuclear-power-plants-nrc-fact-sheet.md](../../../../references/canon/155-emergency-preparedness-at-nuclear-power-plants-nrc-fact-sheet.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

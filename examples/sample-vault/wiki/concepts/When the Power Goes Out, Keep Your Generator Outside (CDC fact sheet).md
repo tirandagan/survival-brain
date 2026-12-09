@@ -47,7 +47,7 @@ Source: [When the Power Goes Out, Keep Your Generator Outside (CDC fact sheet)](
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/041-when-the-power-goes-out-keep-your-generator-outside-cdc-fact-she.md](../../../../references/canon/041-when-the-power-goes-out-keep-your-generator-outside-cdc-fact-she.md)
+- Canon ledger entry: [references/canon/043-when-the-power-goes-out-keep-your-generator-outside-cdc-fact-she.md](../../../../references/canon/043-when-the-power-goes-out-keep-your-generator-outside-cdc-fact-she.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -50,7 +50,7 @@ Source: [Preventing Hypothermia](https://www.cdc.gov/winter-weather/prevention/i
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/130-preventing-hypothermia.md](../../../../references/canon/130-preventing-hypothermia.md)
+- Canon ledger entry: [references/canon/138-preventing-hypothermia.md](../../../../references/canon/138-preventing-hypothermia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

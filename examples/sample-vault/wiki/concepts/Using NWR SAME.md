@@ -46,7 +46,7 @@ Source: [Using NWR SAME](https://www.weather.gov/nwr/usingsame); type government
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/038-using-nwr-same.md](../../../../references/canon/038-using-nwr-same.md)
+- Canon ledger entry: [references/canon/039-using-nwr-same.md](../../../../references/canon/039-using-nwr-same.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

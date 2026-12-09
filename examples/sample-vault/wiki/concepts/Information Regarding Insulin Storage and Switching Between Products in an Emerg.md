@@ -37,6 +37,8 @@ source_urls:
 
 - Insulin vials/cartridges may be kept at 59-86 F for up to 28 days
 - Do not use frozen insulin; keep cool and out of sunlight; replace heat-exposed insulin when possible
+- Insulin in manufacturer vials/cartridges may be unrefrigerated at 59–86°F for up to 28 days
+- Keep insulin as cool as possible; do not freeze; do not use frozen insulin
 
 ## Source
 
@@ -46,7 +48,7 @@ Source: [Information Regarding Insulin Storage and Switching Between Products in
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/113-information-regarding-insulin-storage-and-switching-between-prod.md](../../../../references/canon/113-information-regarding-insulin-storage-and-switching-between-prod.md)
+- Canon ledger entry: [references/canon/137-information-regarding-insulin-storage-and-switching-between-prod.md](../../../../references/canon/137-information-regarding-insulin-storage-and-switching-between-prod.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

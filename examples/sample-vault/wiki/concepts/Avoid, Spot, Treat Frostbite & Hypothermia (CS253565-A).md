@@ -46,7 +46,7 @@ Source: [Avoid, Spot, Treat Frostbite & Hypothermia (CS253565-A)](https://www.cd
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/084-avoid-spot-treat-frostbite-hypothermia-cs253565-a.md](../../../../references/canon/084-avoid-spot-treat-frostbite-hypothermia-cs253565-a.md)
+- Canon ledger entry: [references/canon/089-avoid-spot-treat-frostbite-hypothermia-cs253565-a.md](../../../../references/canon/089-avoid-spot-treat-frostbite-hypothermia-cs253565-a.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

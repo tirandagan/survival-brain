@@ -45,7 +45,7 @@ Source: [Oregon State Extension EC1655 — Raising Rabbits for Meat](https://ext
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/068-oregon-state-extension-ec1655-raising-rabbits-for-meat.md](../../../../references/canon/068-oregon-state-extension-ec1655-raising-rabbits-for-meat.md)
+- Canon ledger entry: [references/canon/070-oregon-state-extension-ec1655-raising-rabbits-for-meat.md](../../../../references/canon/070-oregon-state-extension-ec1655-raising-rabbits-for-meat.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

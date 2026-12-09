@@ -47,7 +47,7 @@ Source: [Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emerg
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/118-safe-drug-use-after-a-natural-disaster.md](../../../../references/canon/118-safe-drug-use-after-a-natural-disaster.md)
+- Canon ledger entry: [references/canon/124-safe-drug-use-after-a-natural-disaster.md](../../../../references/canon/124-safe-drug-use-after-a-natural-disaster.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

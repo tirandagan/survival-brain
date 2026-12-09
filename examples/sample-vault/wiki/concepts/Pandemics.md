@@ -48,7 +48,7 @@ Source: [Pandemics](https://www.ready.gov/pandemic); type official; retrieved 20
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/166-pandemics.md](../../../../references/canon/166-pandemics.md)
+- Canon ledger entry: [references/canon/174-pandemics.md](../../../../references/canon/174-pandemics.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

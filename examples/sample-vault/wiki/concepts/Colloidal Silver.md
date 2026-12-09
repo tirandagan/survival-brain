@@ -46,7 +46,7 @@ Source: [Colloidal Silver](https://www.nccih.nih.gov/health/colloidal-silver); t
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/095-colloidal-silver.md](../../../../references/canon/095-colloidal-silver.md)
+- Canon ledger entry: [references/canon/100-colloidal-silver.md](../../../../references/canon/100-colloidal-silver.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

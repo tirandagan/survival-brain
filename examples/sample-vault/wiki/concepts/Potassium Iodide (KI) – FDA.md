@@ -45,7 +45,7 @@ Source: [Potassium Iodide (KI) – FDA](https://www.fda.gov/drugs/bioterrorism-a
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/150-potassium-iodide-ki-fda.md](../../../../references/canon/150-potassium-iodide-ki-fda.md)
+- Canon ledger entry: [references/canon/158-potassium-iodide-ki-fda.md](../../../../references/canon/158-potassium-iodide-ki-fda.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

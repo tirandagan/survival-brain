@@ -46,7 +46,7 @@ Source: [Mass Gathering Incidents](https://www.ready.gov/public-spaces); type of
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/186-mass-gathering-incidents.md](../../../../references/canon/186-mass-gathering-incidents.md)
+- Canon ledger entry: [references/canon/195-mass-gathering-incidents.md](../../../../references/canon/195-mass-gathering-incidents.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

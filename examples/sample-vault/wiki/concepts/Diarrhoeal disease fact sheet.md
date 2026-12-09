@@ -45,7 +45,7 @@ Source: [Diarrhoeal disease fact sheet](https://www.who.int/news-room/fact-sheet
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/100-diarrhoeal-disease-fact-sheet.md](../../../../references/canon/100-diarrhoeal-disease-fact-sheet.md)
+- Canon ledger entry: [references/canon/105-diarrhoeal-disease-fact-sheet.md](../../../../references/canon/105-diarrhoeal-disease-fact-sheet.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

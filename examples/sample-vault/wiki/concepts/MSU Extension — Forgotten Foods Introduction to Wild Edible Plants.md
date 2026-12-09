@@ -45,7 +45,7 @@ Source: [MSU Extension — Forgotten Foods Introduction to Wild Edible Plants](h
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/045-msu-extension-forgotten-foods-introduction-to-wild-edible-plants.md](../../../../references/canon/045-msu-extension-forgotten-foods-introduction-to-wild-edible-plants.md)
+- Canon ledger entry: [references/canon/048-msu-extension-forgotten-foods-introduction-to-wild-edible-plants.md](../../../../references/canon/048-msu-extension-forgotten-foods-introduction-to-wild-edible-plants.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

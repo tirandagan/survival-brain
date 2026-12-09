@@ -47,7 +47,7 @@ Source: [Utah DEQ — Emergency Water Storage](https://deq.utah.gov/ddw/emergenc
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/207-utah-deq-emergency-water-storage.md](../../../../references/canon/207-utah-deq-emergency-water-storage.md)
+- Canon ledger entry: [references/canon/218-utah-deq-emergency-water-storage.md](../../../../references/canon/218-utah-deq-emergency-water-storage.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

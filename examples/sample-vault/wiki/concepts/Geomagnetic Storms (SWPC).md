@@ -46,7 +46,7 @@ Source: [Geomagnetic Storms (SWPC)](https://www.swpc.noaa.gov/phenomena/geomagne
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/153-geomagnetic-storms-swpc.md](../../../../references/canon/153-geomagnetic-storms-swpc.md)
+- Canon ledger entry: [references/canon/161-geomagnetic-storms-swpc.md](../../../../references/canon/161-geomagnetic-storms-swpc.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

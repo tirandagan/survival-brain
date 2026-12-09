@@ -45,7 +45,7 @@ Source: [Topographic Map Symbols](https://pubs.usgs.gov/gip/TopographicMapSymbol
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/140-topographic-map-symbols.md](../../../../references/canon/140-topographic-map-symbols.md)
+- Canon ledger entry: [references/canon/148-topographic-map-symbols.md](../../../../references/canon/148-topographic-map-symbols.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [Use of Potassium Iodide (NRC)](https://www.nrc.gov/about-nrc/emerg-prep
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/152-use-of-potassium-iodide-nrc.md](../../../../references/canon/152-use-of-potassium-iodide-nrc.md)
+- Canon ledger entry: [references/canon/160-use-of-potassium-iodide-nrc.md](../../../../references/canon/160-use-of-potassium-iodide-nrc.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

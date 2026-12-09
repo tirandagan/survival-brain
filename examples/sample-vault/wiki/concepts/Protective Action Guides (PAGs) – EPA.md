@@ -45,7 +45,7 @@ Source: [Protective Action Guides (PAGs) – EPA](https://www.epa.gov/radiation/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/151-protective-action-guides-pags-epa.md](../../../../references/canon/151-protective-action-guides-pags-epa.md)
+- Canon ledger entry: [references/canon/159-protective-action-guides-pags-epa.md](../../../../references/canon/159-protective-action-guides-pags-epa.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

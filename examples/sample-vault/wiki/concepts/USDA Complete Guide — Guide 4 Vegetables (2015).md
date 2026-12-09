@@ -45,7 +45,7 @@ Source: [USDA Complete Guide — Guide 4 Vegetables (2015)](https://nchfp.uga.ed
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/055-usda-complete-guide-guide-4-vegetables-2015.md](../../../../references/canon/055-usda-complete-guide-guide-4-vegetables-2015.md)
+- Canon ledger entry: [references/canon/058-usda-complete-guide-guide-4-vegetables-2015.md](../../../../references/canon/058-usda-complete-guide-guide-4-vegetables-2015.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

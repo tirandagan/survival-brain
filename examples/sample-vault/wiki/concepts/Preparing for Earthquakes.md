@@ -48,7 +48,7 @@ Source: [Preparing for Earthquakes](https://www.cdc.gov/earthquakes/safety/index
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/169-preparing-for-earthquakes.md](../../../../references/canon/169-preparing-for-earthquakes.md)
+- Canon ledger entry: [references/canon/177-preparing-for-earthquakes.md](../../../../references/canon/177-preparing-for-earthquakes.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

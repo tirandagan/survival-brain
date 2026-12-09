@@ -45,7 +45,7 @@ Source: [Using Dietary Supplements Wisely](https://www.nccih.nih.gov/health/usin
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/126-using-dietary-supplements-wisely.md](../../../../references/canon/126-using-dietary-supplements-wisely.md)
+- Canon ledger entry: [references/canon/132-using-dietary-supplements-wisely.md](../../../../references/canon/132-using-dietary-supplements-wisely.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

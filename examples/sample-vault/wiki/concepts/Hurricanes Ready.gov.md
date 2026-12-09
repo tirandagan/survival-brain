@@ -50,7 +50,7 @@ Source: [Hurricanes Ready.gov](https://www.ready.gov/hurricanes); type official;
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/180-hurricanes-ready-gov.md](../../../../references/canon/180-hurricanes-ready-gov.md)
+- Canon ledger entry: [references/canon/188-hurricanes-ready-gov.md](../../../../references/canon/188-hurricanes-ready-gov.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

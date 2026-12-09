@@ -46,7 +46,7 @@ Source: [Heat emergencies (Medical Encyclopedia)](https://medlineplus.gov/ency/a
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/108-heat-emergencies-medical-encyclopedia.md](../../../../references/canon/108-heat-emergencies-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/115-heat-emergencies-medical-encyclopedia.md](../../../../references/canon/115-heat-emergencies-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

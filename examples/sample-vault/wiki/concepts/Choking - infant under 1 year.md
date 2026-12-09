@@ -45,7 +45,7 @@ Source: [Choking - infant under 1 year](https://medlineplus.gov/ency/article/000
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/093-choking-infant-under-1-year.md](../../../../references/canon/093-choking-infant-under-1-year.md)
+- Canon ledger entry: [references/canon/098-choking-infant-under-1-year.md](../../../../references/canon/098-choking-infant-under-1-year.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

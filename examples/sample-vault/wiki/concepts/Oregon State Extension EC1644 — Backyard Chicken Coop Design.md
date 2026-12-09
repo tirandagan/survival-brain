@@ -45,7 +45,7 @@ Source: [Oregon State Extension EC1644 — Backyard Chicken Coop Design](https:/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/067-oregon-state-extension-ec1644-backyard-chicken-coop-design.md](../../../../references/canon/067-oregon-state-extension-ec1644-backyard-chicken-coop-design.md)
+- Canon ledger entry: [references/canon/069-oregon-state-extension-ec1644-backyard-chicken-coop-design.md](../../../../references/canon/069-oregon-state-extension-ec1644-backyard-chicken-coop-design.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

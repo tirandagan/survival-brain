@@ -45,7 +45,7 @@ Source: [USDA Complete Guide — Guide 3 Tomatoes (2015)](https://nchfp.uga.edu/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/054-usda-complete-guide-guide-3-tomatoes-2015.md](../../../../references/canon/054-usda-complete-guide-guide-3-tomatoes-2015.md)
+- Canon ledger entry: [references/canon/057-usda-complete-guide-guide-3-tomatoes-2015.md](../../../../references/canon/057-usda-complete-guide-guide-3-tomatoes-2015.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

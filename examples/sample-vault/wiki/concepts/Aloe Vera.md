@@ -45,7 +45,7 @@ Source: [Aloe Vera](https://www.nccih.nih.gov/health/aloe-vera); type government
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/083-aloe-vera.md](../../../../references/canon/083-aloe-vera.md)
+- Canon ledger entry: [references/canon/086-aloe-vera.md](../../../../references/canon/086-aloe-vera.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

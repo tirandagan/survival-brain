@@ -50,7 +50,7 @@ Source: [Wildfires Ready.gov](https://www.ready.gov/wildfires); type official; r
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/181-wildfires-ready-gov.md](../../../../references/canon/181-wildfires-ready-gov.md)
+- Canon ledger entry: [references/canon/189-wildfires-ready-gov.md](../../../../references/canon/189-wildfires-ready-gov.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

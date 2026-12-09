@@ -48,7 +48,7 @@ Source: [Winter Weather](https://www.ready.gov/winter-weather); type official; r
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/178-winter-weather.md](../../../../references/canon/178-winter-weather.md)
+- Canon ledger entry: [references/canon/186-winter-weather.md](../../../../references/canon/186-winter-weather.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

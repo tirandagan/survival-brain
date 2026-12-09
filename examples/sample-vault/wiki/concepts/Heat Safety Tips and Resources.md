@@ -46,7 +46,7 @@ Source: [Heat Safety Tips and Resources](https://www.weather.gov/safety/heat); t
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/185-heat-safety-tips-and-resources.md](../../../../references/canon/185-heat-safety-tips-and-resources.md)
+- Canon ledger entry: [references/canon/194-heat-safety-tips-and-resources.md](../../../../references/canon/194-heat-safety-tips-and-resources.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

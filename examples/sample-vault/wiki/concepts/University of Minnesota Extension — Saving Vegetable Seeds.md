@@ -47,7 +47,7 @@ Source: [University of Minnesota Extension — Saving Vegetable Seeds](https://e
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/079-university-of-minnesota-extension-saving-vegetable-seeds.md](../../../../references/canon/079-university-of-minnesota-extension-saving-vegetable-seeds.md)
+- Canon ledger entry: [references/canon/082-university-of-minnesota-extension-saving-vegetable-seeds.md](../../../../references/canon/082-university-of-minnesota-extension-saving-vegetable-seeds.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

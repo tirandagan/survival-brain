@@ -47,7 +47,7 @@ Source: [University of Arkansas Extension — Getting Started with Long-Term Foo
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/060-university-of-arkansas-extension-getting-started-with-long-term.md](../../../../references/canon/060-university-of-arkansas-extension-getting-started-with-long-term.md)
+- Canon ledger entry: [references/canon/063-university-of-arkansas-extension-getting-started-with-long-term.md](../../../../references/canon/063-university-of-arkansas-extension-getting-started-with-long-term.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [What to Do to Prevent Getting Hurt or Sick After a Disaster](https://ww
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/127-what-to-do-to-prevent-getting-hurt-or-sick-after-a-disaster.md](../../../../references/canon/127-what-to-do-to-prevent-getting-hurt-or-sick-after-a-disaster.md)
+- Canon ledger entry: [references/canon/134-what-to-do-to-prevent-getting-hurt-or-sick-after-a-disaster.md](../../../../references/canon/134-what-to-do-to-prevent-getting-hurt-or-sick-after-a-disaster.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

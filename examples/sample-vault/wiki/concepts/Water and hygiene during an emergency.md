@@ -47,7 +47,7 @@ Source: [Water and hygiene during an emergency](https://www.cdc.gov/water-emerge
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/131-water-and-hygiene-during-an-emergency.md](../../../../references/canon/131-water-and-hygiene-during-an-emergency.md)
+- Canon ledger entry: [references/canon/139-water-and-hygiene-during-an-emergency.md](../../../../references/canon/139-water-and-hygiene-during-an-emergency.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

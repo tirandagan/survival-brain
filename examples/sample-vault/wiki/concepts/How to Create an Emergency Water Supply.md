@@ -48,7 +48,7 @@ Source: [How to Create an Emergency Water Supply](https://www.cdc.gov/water-emer
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/164-how-to-create-an-emergency-water-supply.md](../../../../references/canon/164-how-to-create-an-emergency-water-supply.md)
+- Canon ledger entry: [references/canon/172-how-to-create-an-emergency-water-supply.md](../../../../references/canon/172-how-to-create-an-emergency-water-supply.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

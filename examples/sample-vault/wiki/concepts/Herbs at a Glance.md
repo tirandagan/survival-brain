@@ -45,7 +45,7 @@ Source: [Herbs at a Glance](https://www.nccih.nih.gov/health/herbsataglance); ty
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/110-herbs-at-a-glance.md](../../../../references/canon/110-herbs-at-a-glance.md)
+- Canon ledger entry: [references/canon/117-herbs-at-a-glance.md](../../../../references/canon/117-herbs-at-a-glance.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

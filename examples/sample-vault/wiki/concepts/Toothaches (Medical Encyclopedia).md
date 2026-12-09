@@ -45,7 +45,7 @@ Source: [Toothaches (Medical Encyclopedia)](https://medlineplus.gov/ency/article
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/123-toothaches-medical-encyclopedia.md](../../../../references/canon/123-toothaches-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/129-toothaches-medical-encyclopedia.md](../../../../references/canon/129-toothaches-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

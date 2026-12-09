@@ -46,7 +46,7 @@ Source: [Employee Vigilance - Power of Hello](https://www.cisa.gov/topics/physic
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/190-employee-vigilance-power-of-hello.md](../../../../references/canon/190-employee-vigilance-power-of-hello.md)
+- Canon ledger entry: [references/canon/200-employee-vigilance-power-of-hello.md](../../../../references/canon/200-employee-vigilance-power-of-hello.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

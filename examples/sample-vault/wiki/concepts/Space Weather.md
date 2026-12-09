@@ -48,7 +48,7 @@ Source: [Space Weather](https://www.ready.gov/space-weather); type official; ret
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/174-space-weather.md](../../../../references/canon/174-space-weather.md)
+- Canon ledger entry: [references/canon/182-space-weather.md](../../../../references/canon/182-space-weather.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [Winter Weather Safety - During](https://www.weather.gov/safety/winter-d
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/182-winter-weather-safety-during.md](../../../../references/canon/182-winter-weather-safety-during.md)
+- Canon ledger entry: [references/canon/190-winter-weather-safety-during.md](../../../../references/canon/190-winter-weather-safety-during.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

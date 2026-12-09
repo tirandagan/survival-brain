@@ -45,7 +45,7 @@ Source: [47 CFR Part 97 - Amateur Radio Service (eCFR)](https://www.ecfr.gov/cur
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/028-47-cfr-part-97-amateur-radio-service-ecfr.md](../../../../references/canon/028-47-cfr-part-97-amateur-radio-service-ecfr.md)
+- Canon ledger entry: [references/canon/029-47-cfr-part-97-amateur-radio-service-ecfr.md](../../../../references/canon/029-47-cfr-part-97-amateur-radio-service-ecfr.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

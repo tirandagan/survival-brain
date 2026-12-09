@@ -45,7 +45,7 @@ Source: [University of Missouri Extension MP562 — Storing Fruits and Vegetable
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/061-university-of-missouri-extension-mp562-storing-fruits-and-vegeta.md](../../../../references/canon/061-university-of-missouri-extension-mp562-storing-fruits-and-vegeta.md)
+- Canon ledger entry: [references/canon/064-university-of-missouri-extension-mp562-storing-fruits-and-vegeta.md](../../../../references/canon/064-university-of-missouri-extension-mp562-storing-fruits-and-vegeta.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

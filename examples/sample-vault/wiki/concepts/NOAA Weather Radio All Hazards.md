@@ -47,7 +47,7 @@ Source: [NOAA Weather Radio All Hazards](https://www.weather.gov/nwr/); type gov
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/036-noaa-weather-radio-all-hazards.md](../../../../references/canon/036-noaa-weather-radio-all-hazards.md)
+- Canon ledger entry: [references/canon/037-noaa-weather-radio-all-hazards.md](../../../../references/canon/037-noaa-weather-radio-all-hazards.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

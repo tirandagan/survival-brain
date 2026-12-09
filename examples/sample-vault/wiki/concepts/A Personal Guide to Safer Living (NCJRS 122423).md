@@ -49,7 +49,7 @@ Source: [A Personal Guide to Safer Living (NCJRS 122423)](https://www.ojp.gov/pd
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/189-a-personal-guide-to-safer-living-ncjrs-122423.md](../../../../references/canon/189-a-personal-guide-to-safer-living-ncjrs-122423.md)
+- Canon ledger entry: [references/canon/199-a-personal-guide-to-safer-living-ncjrs-122423.md](../../../../references/canon/199-a-personal-guide-to-safer-living-ncjrs-122423.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -46,7 +46,7 @@ Source: [NOAA Weather Radio brochure (NOAA PA 94062)](https://www.weather.gov/me
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/037-noaa-weather-radio-brochure-noaa-pa-94062.md](../../../../references/canon/037-noaa-weather-radio-brochure-noaa-pa-94062.md)
+- Canon ledger entry: [references/canon/038-noaa-weather-radio-brochure-noaa-pa-94062.md](../../../../references/canon/038-noaa-weather-radio-brochure-noaa-pa-94062.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

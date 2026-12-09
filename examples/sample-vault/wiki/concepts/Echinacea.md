@@ -45,7 +45,7 @@ Source: [Echinacea](https://www.nccih.nih.gov/health/echinacea); type government
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/102-echinacea.md](../../../../references/canon/102-echinacea.md)
+- Canon ledger entry: [references/canon/107-echinacea.md](../../../../references/canon/107-echinacea.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

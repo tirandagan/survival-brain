@@ -46,7 +46,7 @@ Source: [What to Do in Radiation Emergencies](https://www.cdc.gov/radiation-emer
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/187-what-to-do-in-radiation-emergencies.md](../../../../references/canon/187-what-to-do-in-radiation-emergencies.md)
+- Canon ledger entry: [references/canon/196-what-to-do-in-radiation-emergencies.md](../../../../references/canon/196-what-to-do-in-radiation-emergencies.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

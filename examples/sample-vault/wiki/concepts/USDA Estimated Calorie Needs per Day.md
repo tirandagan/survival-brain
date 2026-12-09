@@ -45,7 +45,7 @@ Source: [USDA Estimated Calorie Needs per Day](https://fns-prod.azureedge.us/sit
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/058-usda-estimated-calorie-needs-per-day.md](../../../../references/canon/058-usda-estimated-calorie-needs-per-day.md)
+- Canon ledger entry: [references/canon/061-usda-estimated-calorie-needs-per-day.md](../../../../references/canon/061-usda-estimated-calorie-needs-per-day.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

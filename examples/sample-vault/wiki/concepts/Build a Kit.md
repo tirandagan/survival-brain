@@ -46,7 +46,7 @@ Source: [Build a Kit](https://www.ready.gov/kit); type government; retrieved 202
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/128-build-a-kit.md](../../../../references/canon/128-build-a-kit.md)
+- Canon ledger entry: [references/canon/135-build-a-kit.md](../../../../references/canon/135-build-a-kit.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

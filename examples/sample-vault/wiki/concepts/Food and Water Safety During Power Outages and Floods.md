@@ -50,7 +50,7 @@ Source: [Food and Water Safety During Power Outages and Floods](https://www.fda.
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/063-food-and-water-safety-during-power-outages-and-floods.md](../../../../references/canon/063-food-and-water-safety-during-power-outages-and-floods.md)
+- Canon ledger entry: [references/canon/065-food-and-water-safety-during-power-outages-and-floods.md](../../../../references/canon/065-food-and-water-safety-during-power-outages-and-floods.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [Electric Power Transmission – space weather impacts (SWPC)](https://w
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/043-electric-power-transmission-space-weather-impacts-swpc.md](../../../../references/canon/043-electric-power-transmission-space-weather-impacts-swpc.md)
+- Canon ledger entry: [references/canon/046-electric-power-transmission-space-weather-impacts-swpc.md](../../../../references/canon/046-electric-power-transmission-space-weather-impacts-swpc.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

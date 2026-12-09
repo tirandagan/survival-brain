@@ -48,7 +48,7 @@ Source: [Updated CPR guidelines tackle choking response, opioid-related emergenc
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/125-updated-cpr-guidelines-tackle-choking-response-opioid-related-em.md](../../../../references/canon/125-updated-cpr-guidelines-tackle-choking-response-opioid-related-em.md)
+- Canon ledger entry: [references/canon/131-updated-cpr-guidelines-tackle-choking-response-opioid-related-em.md](../../../../references/canon/131-updated-cpr-guidelines-tackle-choking-response-opioid-related-em.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

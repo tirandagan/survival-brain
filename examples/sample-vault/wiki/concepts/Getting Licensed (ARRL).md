@@ -47,7 +47,7 @@ Source: [Getting Licensed (ARRL)](https://www.arrl.org/getting-licensed); type p
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/029-getting-licensed-arrl.md](../../../../references/canon/029-getting-licensed-arrl.md)
+- Canon ledger entry: [references/canon/030-getting-licensed-arrl.md](../../../../references/canon/030-getting-licensed-arrl.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

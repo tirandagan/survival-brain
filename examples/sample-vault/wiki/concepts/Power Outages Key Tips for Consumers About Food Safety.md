@@ -45,7 +45,7 @@ Source: [Power Outages Key Tips for Consumers About Food Safety](https://www.fda
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/050-power-outages-key-tips-for-consumers-about-food-safety.md](../../../../references/canon/050-power-outages-key-tips-for-consumers-about-food-safety.md)
+- Canon ledger entry: [references/canon/053-power-outages-key-tips-for-consumers-about-food-safety.md](../../../../references/canon/053-power-outages-key-tips-for-consumers-about-food-safety.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

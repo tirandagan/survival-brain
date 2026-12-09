@@ -47,7 +47,7 @@ Source: [Burns](https://medlineplus.gov/ency/article/000030.htm); type governmen
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/087-burns.md](../../../../references/canon/087-burns.md)
+- Canon ledger entry: [references/canon/092-burns.md](../../../../references/canon/092-burns.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

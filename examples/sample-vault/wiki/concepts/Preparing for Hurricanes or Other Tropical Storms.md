@@ -47,7 +47,7 @@ Source: [Preparing for Hurricanes or Other Tropical Storms](https://www.cdc.gov/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/171-preparing-for-hurricanes-or-other-tropical-storms.md](../../../../references/canon/171-preparing-for-hurricanes-or-other-tropical-storms.md)
+- Canon ledger entry: [references/canon/179-preparing-for-hurricanes-or-other-tropical-storms.md](../../../../references/canon/179-preparing-for-hurricanes-or-other-tropical-storms.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

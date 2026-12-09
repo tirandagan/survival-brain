@@ -45,7 +45,7 @@ Source: [MSU Extension — How to Collect a Soil Sample](https://extension.mssta
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/066-msu-extension-how-to-collect-a-soil-sample.md](../../../../references/canon/066-msu-extension-how-to-collect-a-soil-sample.md)
+- Canon ledger entry: [references/canon/068-msu-extension-how-to-collect-a-soil-sample.md](../../../../references/canon/068-msu-extension-how-to-collect-a-soil-sample.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

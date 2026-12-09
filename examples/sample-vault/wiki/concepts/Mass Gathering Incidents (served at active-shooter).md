@@ -45,7 +45,7 @@ Source: [Mass Gathering Incidents (served at active-shooter)](https://www.ready.
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/192-mass-gathering-incidents-served-at-active-shooter.md](../../../../references/canon/192-mass-gathering-incidents-served-at-active-shooter.md)
+- Canon ledger entry: [references/canon/202-mass-gathering-incidents-served-at-active-shooter.md](../../../../references/canon/202-mass-gathering-incidents-served-at-active-shooter.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

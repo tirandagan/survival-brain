@@ -45,7 +45,7 @@ Source: [Safe Room Publications and Resources](https://www.fema.gov/emergency-ma
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/196-safe-room-publications-and-resources.md](../../../../references/canon/196-safe-room-publications-and-resources.md)
+- Canon ledger entry: [references/canon/206-safe-room-publications-and-resources.md](../../../../references/canon/206-safe-room-publications-and-resources.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

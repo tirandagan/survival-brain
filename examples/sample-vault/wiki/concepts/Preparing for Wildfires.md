@@ -47,7 +47,7 @@ Source: [Preparing for Wildfires](https://www.cdc.gov/wildfires/safety/index.htm
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/172-preparing-for-wildfires.md](../../../../references/canon/172-preparing-for-wildfires.md)
+- Canon ledger entry: [references/canon/180-preparing-for-wildfires.md](../../../../references/canon/180-preparing-for-wildfires.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -45,7 +45,7 @@ Source: [Head injury - first aid](https://medlineplus.gov/ency/article/000028.ht
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/107-head-injury-first-aid.md](../../../../references/canon/107-head-injury-first-aid.md)
+- Canon ledger entry: [references/canon/114-head-injury-first-aid.md](../../../../references/canon/114-head-injury-first-aid.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

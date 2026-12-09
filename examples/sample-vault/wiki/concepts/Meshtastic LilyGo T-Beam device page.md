@@ -48,7 +48,7 @@ Source: [Meshtastic LilyGo T-Beam device page](https://meshtastic.org/docs/hardw
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/031-meshtastic-lilygo-t-beam-device-page.md](../../../../references/canon/031-meshtastic-lilygo-t-beam-device-page.md)
+- Canon ledger entry: [references/canon/032-meshtastic-lilygo-t-beam-device-page.md](../../../../references/canon/032-meshtastic-lilygo-t-beam-device-page.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -50,7 +50,7 @@ Source: [Earthquakes Ready.gov](https://www.ready.gov/earthquakes); type officia
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/179-earthquakes-ready-gov.md](../../../../references/canon/179-earthquakes-ready-gov.md)
+- Canon ledger entry: [references/canon/187-earthquakes-ready-gov.md](../../../../references/canon/187-earthquakes-ready-gov.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

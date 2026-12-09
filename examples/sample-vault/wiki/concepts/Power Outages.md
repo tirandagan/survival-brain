@@ -50,7 +50,7 @@ Source: [Power Outages](https://www.ready.gov/power-outages); type official; ret
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/167-power-outages.md](../../../../references/canon/167-power-outages.md)
+- Canon ledger entry: [references/canon/175-power-outages.md](../../../../references/canon/175-power-outages.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

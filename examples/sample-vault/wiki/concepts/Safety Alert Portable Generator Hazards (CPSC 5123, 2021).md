@@ -49,7 +49,7 @@ Source: [Safety Alert Portable Generator Hazards (CPSC 5123, 2021)](https://www.
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/039-safety-alert-portable-generator-hazards-cpsc-5123-2021.md](../../../../references/canon/039-safety-alert-portable-generator-hazards-cpsc-5123-2021.md)
+- Canon ledger entry: [references/canon/041-safety-alert-portable-generator-hazards-cpsc-5123-2021.md](../../../../references/canon/041-safety-alert-portable-generator-hazards-cpsc-5123-2021.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

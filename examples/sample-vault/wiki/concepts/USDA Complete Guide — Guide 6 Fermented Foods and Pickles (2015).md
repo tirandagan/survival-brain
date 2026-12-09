@@ -46,7 +46,7 @@ Source: [USDA Complete Guide — Guide 6 Fermented Foods and Pickles (2015)](htt
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/057-usda-complete-guide-guide-6-fermented-foods-and-pickles-2015.md](../../../../references/canon/057-usda-complete-guide-guide-6-fermented-foods-and-pickles-2015.md)
+- Canon ledger entry: [references/canon/060-usda-complete-guide-guide-6-fermented-foods-and-pickles-2015.md](../../../../references/canon/060-usda-complete-guide-guide-6-fermented-foods-and-pickles-2015.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

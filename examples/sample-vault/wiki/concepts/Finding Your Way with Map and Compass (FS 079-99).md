@@ -45,7 +45,7 @@ Source: [Finding Your Way with Map and Compass (FS 079-99)](https://pubs.usgs.go
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/138-finding-your-way-with-map-and-compass-fs-079-99.md](../../../../references/canon/138-finding-your-way-with-map-and-compass-fs-079-99.md)
+- Canon ledger entry: [references/canon/146-finding-your-way-with-map-and-compass-fs-079-99.md](../../../../references/canon/146-finding-your-way-with-map-and-compass-fs-079-99.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

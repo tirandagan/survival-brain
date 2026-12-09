@@ -45,7 +45,7 @@ Source: [USDA National Agroforestry Center — Soil Health](https://www.fs.usda.
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/074-usda-national-agroforestry-center-soil-health.md](../../../../references/canon/074-usda-national-agroforestry-center-soil-health.md)
+- Canon ledger entry: [references/canon/077-usda-national-agroforestry-center-soil-health.md](../../../../references/canon/077-usda-national-agroforestry-center-soil-health.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

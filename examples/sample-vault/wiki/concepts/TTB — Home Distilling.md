@@ -45,7 +45,7 @@ Source: [TTB — Home Distilling](https://www.ttb.gov/spirits/home-distilling.sh
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/072-ttb-home-distilling.md](../../../../references/canon/072-ttb-home-distilling.md)
+- Canon ledger entry: [references/canon/075-ttb-home-distilling.md](../../../../references/canon/075-ttb-home-distilling.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

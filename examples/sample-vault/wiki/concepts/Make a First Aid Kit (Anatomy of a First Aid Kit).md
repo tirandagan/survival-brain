@@ -46,7 +46,7 @@ Source: [Make a First Aid Kit (Anatomy of a First Aid Kit)](https://www.redcross
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/115-make-a-first-aid-kit-anatomy-of-a-first-aid-kit.md](../../../../references/canon/115-make-a-first-aid-kit-anatomy-of-a-first-aid-kit.md)
+- Canon ledger entry: [references/canon/121-make-a-first-aid-kit-anatomy-of-a-first-aid-kit.md](../../../../references/canon/121-make-a-first-aid-kit-anatomy-of-a-first-aid-kit.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

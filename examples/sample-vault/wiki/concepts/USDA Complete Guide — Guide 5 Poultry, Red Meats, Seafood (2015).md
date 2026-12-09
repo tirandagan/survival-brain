@@ -45,7 +45,7 @@ Source: [USDA Complete Guide — Guide 5 Poultry, Red Meats, Seafood (2015)](htt
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/056-usda-complete-guide-guide-5-poultry-red-meats-seafood-2015.md](../../../../references/canon/056-usda-complete-guide-guide-5-poultry-red-meats-seafood-2015.md)
+- Canon ledger entry: [references/canon/059-usda-complete-guide-guide-5-poultry-red-meats-seafood-2015.md](../../../../references/canon/059-usda-complete-guide-guide-5-poultry-red-meats-seafood-2015.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -46,4 +46,4 @@ Related: [[Hot]] | [[Index]] | [[Dashboard]]
 
 - 2026-12-09 - Survival Brain scaffolded.
 - 2026-12-09 - Ingested source [[sample-source]] from `.raw/sources/sample-source.md`.
-- 2026-12-09 - Synthesized source-cited starter deliverables. Folded 209 source-ledger canon entries.
+- 2026-12-09 - Synthesized source-cited starter deliverables. Folded 220 source-ledger canon entries.

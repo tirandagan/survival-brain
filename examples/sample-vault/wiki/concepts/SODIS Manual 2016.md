@@ -47,7 +47,7 @@ Source: [SODIS Manual 2016](https://www.eawag.ch/fileadmin/Domain1/Abteilungen/s
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/203-sodis-manual-2016.md](../../../../references/canon/203-sodis-manual-2016.md)
+- Canon ledger entry: [references/canon/214-sodis-manual-2016.md](../../../../references/canon/214-sodis-manual-2016.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

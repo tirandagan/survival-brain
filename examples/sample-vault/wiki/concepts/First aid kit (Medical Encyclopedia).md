@@ -45,7 +45,7 @@ Source: [First aid kit (Medical Encyclopedia)](https://medlineplus.gov/ency/arti
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/105-first-aid-kit-medical-encyclopedia.md](../../../../references/canon/105-first-aid-kit-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/110-first-aid-kit-medical-encyclopedia.md](../../../../references/canon/110-first-aid-kit-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

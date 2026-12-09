@@ -46,7 +46,7 @@ Source: [Heat-Related Illnesses (What to look for What to do)](https://www.cdc.g
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/109-heat-related-illnesses-what-to-look-for-what-to-do.md](../../../../references/canon/109-heat-related-illnesses-what-to-look-for-what-to-do.md)
+- Canon ledger entry: [references/canon/116-heat-related-illnesses-what-to-look-for-what-to-do.md](../../../../references/canon/116-heat-related-illnesses-what-to-look-for-what-to-do.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

@@ -47,7 +47,7 @@ Source: [NIJ crime-prevention booklet (NCJRS 103765, 1986)](https://www.ojp.gov/
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/193-nij-crime-prevention-booklet-ncjrs-103765-1986.md](../../../../references/canon/193-nij-crime-prevention-booklet-ncjrs-103765-1986.md)
+- Canon ledger entry: [references/canon/203-nij-crime-prevention-booklet-ncjrs-103765-1986.md](../../../../references/canon/203-nij-crime-prevention-booklet-ncjrs-103765-1986.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

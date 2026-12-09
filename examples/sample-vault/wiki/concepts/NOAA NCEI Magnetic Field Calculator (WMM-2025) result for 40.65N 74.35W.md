@@ -45,7 +45,7 @@ Source: [NOAA NCEI Magnetic Field Calculator (WMM-2025) result for 40.65N 74.35W
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/139-noaa-ncei-magnetic-field-calculator-wmm-2025-result-for-40-65n-7.md](../../../../references/canon/139-noaa-ncei-magnetic-field-calculator-wmm-2025-result-for-40-65n-7.md)
+- Canon ledger entry: [references/canon/147-noaa-ncei-magnetic-field-calculator-wmm-2025-result-for-40-65n-7.md](../../../../references/canon/147-noaa-ncei-magnetic-field-calculator-wmm-2025-result-for-40-65n-7.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

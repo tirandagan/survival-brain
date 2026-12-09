@@ -47,7 +47,7 @@ Source: [Hypothermia (Medical Encyclopedia)](https://medlineplus.gov/ency/articl
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/112-hypothermia-medical-encyclopedia.md](../../../../references/canon/112-hypothermia-medical-encyclopedia.md)
+- Canon ledger entry: [references/canon/119-hypothermia-medical-encyclopedia.md](../../../../references/canon/119-hypothermia-medical-encyclopedia.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

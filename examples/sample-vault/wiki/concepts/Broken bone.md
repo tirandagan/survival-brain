@@ -47,7 +47,7 @@ Source: [Broken bone](https://medlineplus.gov/ency/article/000001.htm); type gov
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/086-broken-bone.md](../../../../references/canon/086-broken-bone.md)
+- Canon ledger entry: [references/canon/091-broken-bone.md](../../../../references/canon/091-broken-bone.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

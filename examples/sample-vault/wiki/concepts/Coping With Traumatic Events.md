@@ -46,7 +46,7 @@ Source: [Coping With Traumatic Events](https://www.nimh.nih.gov/health/topics/co
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/096-coping-with-traumatic-events.md](../../../../references/canon/096-coping-with-traumatic-events.md)
+- Canon ledger entry: [references/canon/101-coping-with-traumatic-events.md](../../../../references/canon/101-coping-with-traumatic-events.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related

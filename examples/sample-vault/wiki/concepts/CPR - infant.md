@@ -45,7 +45,7 @@ Source: [CPR - infant](https://medlineplus.gov/ency/article/000011.htm); type go
 
 ## Canon Backlink
 
-- Canon ledger entry: [references/canon/089-cpr-infant.md](../../../../references/canon/089-cpr-infant.md)
+- Canon ledger entry: [references/canon/094-cpr-infant.md](../../../../references/canon/094-cpr-infant.md)
 - Source ledger: `references/source-ledger.json`
 
 ## Related
