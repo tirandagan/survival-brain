@@ -65,32 +65,32 @@ Source root: the Dropbox `Preperadness` folder (read-only; never modified). Path
 | [[Library – Knowledge - Homesteading & Farming]] | 111 | 572.8 MB | T1 | homesteading-farming |
 | [[Library – Knowledge - Military Manuals]] | 62 | 442.6 MB | T1 | military-manuals |
 | [[Library – Survival Books - Bush Medicine]] | 26 | 396.6 MB | T1 | medical |
-| [[Library – To Sort]] | 501 | 226.6 MB | T2-hit | bushcraft-wilderness |
+| [[Library – To Sort]] | 501 | 226.6 MB | T2-hit | library-reference |
 | [[Library – Books - Mathematics]] | 5 | 197.3 MB | T2-hit | library-reference |
-| [[Library – Presentations]] | 47 | 179.1 MB | T2-hit | bushcraft-wilderness |
+| [[Library – Presentations]] | 47 | 179.1 MB | T2-hit | library-reference |
 | [[Library – Personal Prep Inventory]] | 58 | 154.7 MB | PRIVATE | household |
 | [[Library – LoRa Communication Project]] | 172 | 148.4 MB | T1 | communications |
 | [[Library – Survival Books - Periodicals]] | 18 | 136.0 MB | T1 | bushcraft-wilderness |
 | [[Library – Books - Ancient history]] | 14 | 131.0 MB | T2-hit | library-reference |
 | [[Library – Knowledge - Security and Defense]] | 32 | 114.0 MB | T1 | security-defense |
 | [[Library – man_doc]] | 28 | 113.8 MB | T3 | library-reference |
-| [[Library – Misc]] | 3 | 110.9 MB | T3 | bushcraft-wilderness |
+| [[Library – Misc]] | 3 | 110.9 MB | T3 | library-reference |
 | [[Library – Survival Books - Images]] | 179 | 85.3 MB | T1 | bushcraft-wilderness |
 | [[Library – Books - STEM]] | 14 | 80.0 MB | T2-hit | library-reference |
-| [[Library – Datasheets]] | 20 | 69.7 MB | T2-hit | bushcraft-wilderness |
-| [[Library – Books - Fitness]] | 2 | 56.8 MB | T1 | bushcraft-wilderness |
+| [[Library – Datasheets]] | 20 | 69.7 MB | T2-hit | library-reference |
+| [[Library – Books - Fitness]] | 2 | 56.8 MB | T1 | library-reference |
 | [[Library – Knowledge - Alternative Energy]] | 36 | 47.9 MB | T1 | energy-electrical |
 | [[Library – Books - Politics]] | 9 | 42.6 MB | T2-hit | library-reference |
 | [[Library – Knowledge - Home and Shelter Construction]] | 27 | 38.2 MB | T1 | shelter-construction |
 | [[Library – Books - Mental health]] | 6 | 33.9 MB | T1 | medical |
 | [[Library – Knowledge - Communications]] | 14 | 32.7 MB | T1 | communications |
-| [[Library – Academia]] | 95 | 32.6 MB | T2-hit | bushcraft-wilderness |
-| [[Library – Reports]] | 10 | 31.3 MB | T2-hit | bushcraft-wilderness |
+| [[Library – Academia]] | 95 | 32.6 MB | T2-hit | library-reference |
+| [[Library – Reports]] | 10 | 31.3 MB | T2-hit | library-reference |
 | [[Library – Knowledge - Nuclear, Biological, and Chemical, EMP]] | 16 | 25.5 MB | T1 | nbc-emp |
 | [[Library – Knowledge - Electrical]] | 19 | 24.1 MB | T1 | energy-electrical |
-| [[Library – Articles]] | 15 | 16.6 MB | T2-hit | bushcraft-wilderness |
+| [[Library – Articles]] | 15 | 16.6 MB | T2-hit | library-reference |
 | [[Library – Knowledge - Tables & Lookups]] | 2 | 15.2 MB | T1 | planning-checklists |
-| [[Library – Books - SIGINT Memetic Warfare]] | 21 | 11.1 MB | T2-hit | bushcraft-wilderness |
+| [[Library – Books - SIGINT Memetic Warfare]] | 21 | 11.1 MB | T2-hit | library-reference |
 | [[Library – Crypto]] | 15 | 8.6 MB | T3 | library-reference |
 | [[Library – Knowledge - Maps]] | 1 | 6.8 MB | T1 | navigation-maps |
 | [[Library – Knowledge - 00 Checklists]] | 7 | 2.2 MB | T1 | planning-checklists |

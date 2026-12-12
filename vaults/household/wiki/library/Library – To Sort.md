@@ -6,14 +6,12 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
-  - homesteading
   - library
+  - homesteading
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
   - "[[Homesteading Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
@@ -26,10 +24,10 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 500 files
+- `uncategorized`: 500 files
 - `homesteading-farming`: 1 files
 
-Subject hubs: [[Bushcraft Hub]] · [[Homesteading Hub]]
+Subject hubs: [[Homesteading Hub]]
 
 ## File types
 html 486, pdf 4, jpg 4, png 3, zip 1, (none) 1, css 1, ds_store 1
@@ -51,4 +49,4 @@ html 486, pdf 4, jpg 4, png 3, zip 1, (none) 1, css 1, ds_store 1
 | ThePassingoftheGreatRace 10056133 | pdf | 4.2 MB | ok | `Survival Library (disorganized)/To Sort/Books/ThePassingoftheGreatRace_10056133.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]] · [[Homesteading Hub]]
+[[Library Map]] · [[Index]] · [[Homesteading Hub]]

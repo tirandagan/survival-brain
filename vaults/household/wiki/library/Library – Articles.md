@@ -6,13 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -24,12 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 12 files
-- `computing-tech`: 1 files
-- `security-defense`: 1 files
-- `energy-electrical`: 1 files
-
-Subject hubs: [[Bushcraft Hub]]
+- `reference-general`: 15 files
 
 ## File types
 pdf 15
@@ -55,4 +48,4 @@ pdf 15
 | Windows Assembly Programming Tutorial | pdf | 120.6 KB | ok | `Survival Library (disorganized)/Articles/⁄pdf⁄Articles⁄Tutorials⁄/Windows Assembly Programming Tutorial.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]]
+[[Library Map]] · [[Index]]

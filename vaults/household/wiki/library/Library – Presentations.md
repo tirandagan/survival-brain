@@ -6,13 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -24,13 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 28 files
-- `computing-tech`: 11 files
-- `security-defense`: 4 files
-- `energy-electrical`: 3 files
-- `food`: 1 files
-
-Subject hubs: [[Bushcraft Hub]]
+- `computing-tech`: 47 files
 
 ## File types
 pdf 47
@@ -88,4 +80,4 @@ pdf 47
 | SoundCloud's Story of Seeking Sustainable SRE - Björn Rabenstein (SoundCloud) | pdf | 1.1 MB | ok | `Survival Library (disorganized)/Presentations/⁄pdf⁄Presentations⁄Sysops⁄/SoundCloud's Story of Seeking Sustainable SRE - Björn Rabenstein (SoundCloud).pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]]
+[[Library Map]] · [[Index]]

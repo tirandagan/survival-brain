@@ -6,13 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -24,9 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Deep tier: extracted and synthesized into subject notes.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 2 files
-
-Subject hubs: [[Bushcraft Hub]]
+- `uncategorized`: 2 files
 
 ## File types
 pdf 2
@@ -39,4 +35,4 @@ pdf 2
 | Pavel Tsatsouline - Enter The Kettlebell! Strength Secret of The Soviet Supermen (2006, Dr | pdf | 21.3 MB | ok | `Survival Library (disorganized)/Books/⁄pdf⁄Books⁄Fitness⁄/Pavel Tsatsouline - Enter The Kettlebell! Strength Secret of The Soviet Supermen (2006, Dragon Door Publications).pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]]
+[[Library Map]] · [[Index]]

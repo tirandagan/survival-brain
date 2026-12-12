@@ -6,14 +6,12 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
-  - energy
   - library
+  - energy
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
   - "[[Energy Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
@@ -26,12 +24,13 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 7 files
+- `uncategorized`: 6 files
 - `energy-electrical`: 1 files
+- `bushcraft-wilderness`: 1 files
 - `security-defense`: 1 files
 - `communications`: 1 files
 
-Subject hubs: [[Bushcraft Hub]] · [[Energy Hub]]
+Subject hubs: [[Energy Hub]]
 
 ## File types
 pdf 10
@@ -52,4 +51,4 @@ pdf 10
 | The 9 11 Commission Report - National Commission on the Terrorist Attacks | pdf | 7.2 MB | ok | `Survival Library (disorganized)/Reports/The 9_11 Commission Report - National Commission on the Terrorist Attacks.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]] · [[Energy Hub]]
+[[Library Map]] · [[Index]] · [[Energy Hub]]

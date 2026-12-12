@@ -6,13 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -24,11 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 78 files
-- `computing-tech`: 16 files
-- `shelter-construction`: 1 files
-
-Subject hubs: [[Bushcraft Hub]]
+- `reference-general`: 95 files
 
 ## File types
 pdf 94, (none) 1
@@ -133,4 +127,4 @@ pdf 94, (none) 1
 | Improving Trust in Software through Diverse Double-Compiling and Reproducible Builds - Yrj | pdf | 358.9 KB | ok | `Survival Library (disorganized)/Academia/Thesis/Improving Trust in Software through Diverse Double-Compiling and Reproducible Builds - Yrjan Skrimstad.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]]
+[[Library Map]] · [[Index]]

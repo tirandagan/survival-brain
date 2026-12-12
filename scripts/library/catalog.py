@@ -120,6 +120,11 @@ FOLDER_DOMAIN_HINTS: list[tuple[str, str]] = [
     ("Knowledge Libraries/Tables & Lookups", "planning-checklists"),
     ("Personal Prep Inventory", "planning-checklists"),
     ("Training/", "planning-checklists"),
+    ("Survival Library (disorganized)/Datasheets", "computing-tech"),
+    ("Survival Library (disorganized)/Presentations", "computing-tech"),
+    ("SIGINT Memetic Warfare", "computing-tech"),
+    ("Survival Library (disorganized)/Academia", "reference-general"),
+    ("Survival Library (disorganized)/Articles", "reference-general"),
     ("Gentoomen Library", "computing-tech"),
     ("Computer science", "computing-tech"),
     ("man_doc", "computing-tech"),
@@ -164,7 +169,9 @@ def domain_for(rel: str) -> str:
     for needle, dom in FOLDER_DOMAIN_HINTS:
         if needle in rel:
             return dom
-    low = rel.lower()
+    # score keywords on the path below the generic top folders; "Survival Library (disorganized)"
+    # itself contains "survival", which wrongly pulled unrelated files into bushcraft
+    low = rel.lower().removeprefix("survival library (disorganized)/")
     best, score = "uncategorized", 0
     for dom, kws in DOMAIN_KEYWORDS.items():
         s = sum(1 for k in kws if k in low)

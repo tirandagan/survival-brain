@@ -6,15 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
-  - communications
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
-  - "[[Communications Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -26,11 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 18 files
-- `communications`: 1 files
-- `energy-electrical`: 1 files
-
-Subject hubs: [[Bushcraft Hub]] · [[Communications Hub]]
+- `computing-tech`: 20 files
 
 ## File types
 pdf 20
@@ -61,4 +53,4 @@ pdf 20
 | W25Q64FV | pdf | 1.2 MB | ok | `Survival Library (disorganized)/Datasheets/⁄pdf⁄Datasheets⁄Winbond⁄/W25Q64FV.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]] · [[Communications Hub]]
+[[Library Map]] · [[Index]]

@@ -6,15 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
-  - shelter
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
-  - "[[Shelter Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -26,10 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Triage tier: survival-relevant titles extracted.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 20 files
-- `shelter-construction`: 1 files
-
-Subject hubs: [[Bushcraft Hub]] · [[Shelter Hub]]
+- `computing-tech`: 21 files
 
 ## File types
 pdf 20, jpg 1
@@ -60,4 +53,4 @@ pdf 20, jpg 1
 | What's in a Meme | pdf | 946.3 KB | ok | `Survival Library (disorganized)/Books/⁄pdf⁄Books⁄SIGINT Memetic Warfare⁄/What's_in_a_Meme_.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]] · [[Shelter Hub]]
+[[Library Map]] · [[Index]]

@@ -6,13 +6,11 @@ status: "active"
 created: "2026-12-09"
 updated: "2026-12-09"
 tags:
-  - bushcraft
   - library
 confidence: "practitioner"
 related:
   - "[[Library Map]]"
   - "[[Index]]"
-  - "[[Bushcraft Hub]]"
 source_urls: []
 generated_by: "scripts/library/build_library_hubs.py"
 ---
@@ -24,9 +22,7 @@ generated_by: "scripts/library/build_library_hubs.py"
 - Catalog-only tier: indexed here for discovery, not synthesized.
 
 ## Subjects in this collection
-- `bushcraft-wilderness`: 3 files
-
-Subject hubs: [[Bushcraft Hub]]
+- `uncategorized`: 3 files
 
 ## File types
 pdf 3
@@ -40,4 +36,4 @@ pdf 3
 | AC-Manual-1-1a-V11 | pdf | 30.7 MB | — | `Survival Library (disorganized)/Misc/⁄pdf⁄Misc⁄Star Citizen⁄/AC-Manual-1-1a-V11.pdf` |
 
 ## Related
-[[Library Map]] · [[Index]] · [[Bushcraft Hub]]
+[[Library Map]] · [[Index]]
