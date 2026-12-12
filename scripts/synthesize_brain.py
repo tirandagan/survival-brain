@@ -9,6 +9,13 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+def _today() -> "date":
+    """Today's date, or BRAIN_REFERENCE_DATE (YYYY-MM-DD) for deterministic demo builds."""
+    import os
+    value = os.environ.get("BRAIN_REFERENCE_DATE")
+    return date.fromisoformat(value) if value else date.today()
+
+
 
 REPO = Path(__file__).resolve().parent.parent
 DOMAIN = "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
@@ -58,8 +65,8 @@ type: "deliverable"
 title: "Health Scorecard"
 domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
 status: "draft"
-created: "{date.today().isoformat()}"
-updated: "{date.today().isoformat()}"
+created: "{_today().isoformat()}"
+updated: "{_today().isoformat()}"
 tags:
   - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
   - "#type/deliverable"
@@ -93,8 +100,8 @@ type: "deliverable"
 title: "Action Roadmap"
 domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
 status: "draft"
-created: "{date.today().isoformat()}"
-updated: "{date.today().isoformat()}"
+created: "{_today().isoformat()}"
+updated: "{_today().isoformat()}"
 tags:
   - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
   - "#type/deliverable"
@@ -127,8 +134,8 @@ type: "report"
 title: "Weekly Report"
 domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
 status: "draft"
-created: "{date.today().isoformat()}"
-updated: "{date.today().isoformat()}"
+created: "{_today().isoformat()}"
+updated: "{_today().isoformat()}"
 tags:
   - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
   - "#type/report"
@@ -274,8 +281,8 @@ def canon_source_index(rows: list[str]) -> str:
     return f"""---
 type: "reference"
 title: "Canon Reference Layer"
-created: "{date.today().isoformat()}"
-updated: "{date.today().isoformat()}"
+created: "{_today().isoformat()}"
+updated: "{_today().isoformat()}"
 status: "active"
 ---
 
@@ -484,8 +491,8 @@ def note_frontmatter(
         f"title: {yaml_scalar(title)}",
         f"domain: {yaml_scalar(DOMAIN)}",
         f"status: {yaml_scalar(status)}",
-        f"created: {yaml_scalar(date.today().isoformat())}",
-        f"updated: {yaml_scalar(date.today().isoformat())}",
+        f"created: {yaml_scalar(_today().isoformat())}",
+        f"updated: {yaml_scalar(_today().isoformat())}",
         yaml_list("tags", tags),
         f"confidence: {yaml_scalar(level)}",
         yaml_list("related", links),
@@ -544,7 +551,7 @@ def write(path: Path, text: str) -> None:
 def append_log(vault: Path, message: str) -> None:
     log = vault / "wiki" / "log.md"
     if log.exists():
-        log.write_text(log.read_text(encoding="utf-8").rstrip() + f"\n- {date.today().isoformat()} - {message}\n", encoding="utf-8")
+        log.write_text(log.read_text(encoding="utf-8").rstrip() + f"\n- {_today().isoformat()} - {message}\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

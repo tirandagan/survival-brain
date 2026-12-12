@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
@@ -11,8 +12,13 @@ REPO = Path(__file__).resolve().parent.parent
 PY = sys.executable
 
 
+# Pin dates so the committed demo vault does not change every day the tests run.
+DEMO_REFERENCE_DATE = "2026-12-09"
+
+
 def run(args: list[str]) -> None:
-    subprocess.run([PY, *args], cwd=REPO, check=True)
+    env = {**os.environ, "BRAIN_REFERENCE_DATE": os.environ.get("BRAIN_REFERENCE_DATE", DEMO_REFERENCE_DATE)}
+    subprocess.run([PY, *args], cwd=REPO, check=True, env=env)
 
 
 def main() -> int:

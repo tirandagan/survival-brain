@@ -10,6 +10,13 @@ import sys
 from datetime import date
 from pathlib import Path
 
+def _today() -> "date":
+    """Today's date, or BRAIN_REFERENCE_DATE (YYYY-MM-DD) for deterministic demo builds."""
+    import os
+    value = os.environ.get("BRAIN_REFERENCE_DATE")
+    return date.fromisoformat(value) if value else date.today()
+
+
 
 REPO = Path(__file__).resolve().parent.parent
 TEMPLATE = REPO / "assets" / "template-brain"
@@ -35,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     if vault.exists():
         shutil.rmtree(vault)
     copy_template(TEMPLATE, vault, {
-        "{{date}}": date.today().isoformat(),
+        "{{date}}": _today().isoformat(),
         "{{client_slug}}": slug,
         "{{client_name}}": args.client_name or slug,
         "{{owner}}": args.owner,
@@ -47,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
             "client": slug,
             "client_name": args.client_name or slug,
             "owner": args.owner,
-            "created": date.today().isoformat(),
+            "created": _today().isoformat(),
         }],
         "sources": [],
     }, indent=2) + "\n", encoding="utf-8")

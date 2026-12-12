@@ -10,6 +10,13 @@ import sys
 from datetime import date
 from pathlib import Path
 
+def _today() -> "date":
+    """Today's date, or BRAIN_REFERENCE_DATE (YYYY-MM-DD) for deterministic demo builds."""
+    import os
+    value = os.environ.get("BRAIN_REFERENCE_DATE")
+    return date.fromisoformat(value) if value else date.today()
+
+
 
 MAX_BYTES = 10 * 1024 * 1024
 
@@ -45,8 +52,8 @@ type: "source"
 title: "{source.stem}"
 domain: "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience"
 status: "active"
-created: "{date.today().isoformat()}"
-updated: "{date.today().isoformat()}"
+created: "{_today().isoformat()}"
+updated: "{_today().isoformat()}"
 tags:
   - "#domain/survival-skills-emergency-preparedness-disaster-response-self-re"
   - "#type/source"
@@ -67,7 +74,7 @@ sources:
 
 - Path: `{target.relative_to(vault).as_posix()}`
 - Hash: `{digest}`
-- Retrieved: {date.today().isoformat()}
+- Retrieved: {_today().isoformat()}
 - Type: {args.source_type}
 
 ## Compiled Truth
@@ -126,7 +133,7 @@ def update_manifest(vault: Path, rel: str, digest: str, source_type: str) -> Non
     data.setdefault("sources", []).append({
         "path": rel,
         "sha256": digest,
-        "retrieved": date.today().isoformat(),
+        "retrieved": _today().isoformat(),
         "source_type": source_type,
     })
     path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
@@ -141,7 +148,7 @@ def safe_title(value: str) -> str:
 def append_log(vault: Path, message: str) -> None:
     log = vault / "wiki" / "log.md"
     if log.exists():
-        text = log.read_text(encoding="utf-8").rstrip() + f"\n- {date.today().isoformat()} - {message}\n"
+        text = log.read_text(encoding="utf-8").rstrip() + f"\n- {_today().isoformat()} - {message}\n"
         log.write_text(text, encoding="utf-8")
 
 
