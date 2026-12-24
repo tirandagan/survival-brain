@@ -20,7 +20,6 @@ related:
 source_urls:
   - "https://usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/"
 ---
-
 # Energy – Low-Voltage DC Wiring and Wire Sizing
 
 **Answer first:** In 12/24/48 V DC systems the main design problem is **voltage drop**, not just ampacity: size wire for about **2–3% drop at typical load** (≤5% on battery-charging circuits), keep high-current runs short (inverter right next to the battery), and **fuse every circuit at the battery** — a battery short can make wiring red-hot within seconds.

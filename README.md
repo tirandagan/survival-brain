@@ -192,7 +192,7 @@ Built with [Brainstein](https://github.com/AgriciDaniel/Brainstein), which grade
 ```bash
 python3 tests/test_pipeline.py                     # pipeline tests
 python3 -I scripts/lint_vault.py --vault vaults/household
-brainstein audit . --json                          # maturity + 51-item rubric
+knows audit . --json                               # maturity + 51-item rubric
 ```
 
 | Gate | Status (2026-12-09) |
