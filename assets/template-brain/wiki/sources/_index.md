@@ -110,3 +110,4 @@ Add generated notes here and keep this hub linked both ways.
 - [[CONVENTIONS]] because it owns the required note contract.
 - [[Tag Taxonomy]] because graph colors and Dataview filters depend on tags.
 - [[Claim Verification Flow]] because unsupported claims should become gaps, questions, or experiments.
+- [[research-pack-2026-12-26]]
