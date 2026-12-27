@@ -34,6 +34,7 @@ def run_cmd(args: list[str], *, env: dict[str, str] | None = None) -> subprocess
 def main() -> int:
     run(["-m", "compileall", "scripts", "survival_brain", "tests"])
     run(["scripts/lint_vault.py", "--vault", "assets/template-brain", "--template"])
+    run(["tests/test_domain_adapters.py"])
     with tempfile.TemporaryDirectory(prefix="survival-brain-test-") as tmp:
         out_dir = Path(tmp) / "vaults"
         run(["scripts/scaffold_vault.py", "--client", "acme", "--client-name", "Acme Co", "--owner", "Test Owner", "--out-dir", str(out_dir)])

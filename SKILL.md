@@ -5,7 +5,7 @@ description: >
   Use when the user says "survival-brain", "Survival Brain", "create a survival skills, emergency preparedness, disaster response, self-reliance, and household resilience brain",
   "import sources", "synthesize plan", "render report", or wants a persistent
   vault-backed operating system for survival skills, emergency preparedness, disaster response, self-reliance, and household resilience.
-argument-hint: "new | ingest | synthesize | report | visuals | lint | next"
+argument-hint: "new | ingest | synthesize | report | visuals | lint | next | inventory | gaps | readiness"
 license: Private - personal use
 ---
 
@@ -40,6 +40,9 @@ survival-brain new <client-slug> --owner <name>
 survival-brain ingest --vault <path> --file <source>
 survival-brain synthesize --vault <path>
 survival-brain report --vault <path> --html-only
+survival-brain inventory --vault <path> --file inventory.csv --household-size 4
+survival-brain gaps --vault <path>
+survival-brain readiness --vault <path>
 ```
 
 ## Required Operating Rules
@@ -63,6 +66,9 @@ survival-brain report --vault <path> --html-only
 - `visuals` -> `python scripts/generate_vault_visuals.py`
 - `lint` -> `python scripts/lint_vault.py`
 - `next` -> `python scripts/guide_next_action.py`
+- `inventory` -> `python scripts/import_prep_inventory.py`
+- `gaps` -> `python scripts/synthesize_supply_gaps.py`
+- `readiness` -> `python scripts/render_readiness_report.py`
 
 ## Quality Gates
 

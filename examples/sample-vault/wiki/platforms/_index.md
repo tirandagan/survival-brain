@@ -110,3 +110,10 @@ Add generated notes here and keep this hub linked both ways.
 - [[CONVENTIONS]] because it owns the required note contract.
 - [[Tag Taxonomy]] because graph colors and Dataview filters depend on tags.
 - [[Claim Verification Flow]] because unsupported claims should become gaps, questions, or experiments.
+
+## Adapter Manifest Notes
+
+These vault notes were folded from `references/adapter-manifest.json`.
+
+- [[wiki/platforms/Importer import_prep_inventory|Importer import_prep_inventory]]
+- [[wiki/platforms/Input Schema prep-inventory|Input Schema prep-inventory]]

@@ -20,7 +20,7 @@ related:
   - "[[Medical Hub]]"
 source_urls:
   - "https://usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/"
-  - "https://www.cpsc.gov/Warnings/2025/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Aeiusny-Power-Stations-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Sold-on-Amazon"
+  - "https://www.cpsc.gov/Warnings/2025/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Aeiusny-Power-Stations-Due-to-Ri%73k-of-Serious-Injury-or-Death-from-Fire-Sold-on-Amazon"
   - "https://www.ready.gov/power-outages"
 ---
 
@@ -65,7 +65,7 @@ If someone depends on powered medical equipment, plan a battery runtime of sever
 ## Current official guidance
 
 - U.S. Fire Administration – Lithium-ion battery safety: https://usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/
-- CPSC – example stop-use warning for portable power stations (2025): https://www.cpsc.gov/Warnings/2025/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Aeiusny-Power-Stations-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Sold-on-Amazon
+- CPSC – example stop-use warning for portable power stations (2025): https://www.cpsc.gov/Warnings/2025/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Aeiusny-Power-Stations-Due-to-Ri%73k-of-Serious-Injury-or-Death-from-Fire-Sold-on-Amazon
 - Ready.gov – Power Outages (medical devices, backup power): https://www.ready.gov/power-outages
 
 ## Related

@@ -32,3 +32,6 @@ tools/obsidian-graph-glyphs/main.js
 # Plugin build outputs in tools/ (installed copies live in vaults/.obsidian/plugins/).
 tools/*/main.js
 
+
+# Knows.md improve lock (transient)
+.brainstein-improve.lock

@@ -38,8 +38,30 @@ def main(argv: list[str] | None = None) -> int:
     p_lint.add_argument("--template", action="store_true")
     p_next = sub.add_parser("next")
     p_next.add_argument("--vault", required=True)
+    p_inv = sub.add_parser("inventory", help="Import a prep-inventory CSV export")
+    p_inv.add_argument("--vault", required=True)
+    p_inv.add_argument("--file", required=True)
+    p_inv.add_argument("--household-size", type=int, default=1)
+    p_inv.add_argument("--require-sync-token", action="store_true")
+    p_gaps = sub.add_parser("gaps", help="Write the Supply Gap Report")
+    p_gaps.add_argument("--vault", required=True)
+    p_gaps.add_argument("--json", action="store_true")
+    p_ready = sub.add_parser("readiness", help="Render the readiness report as HTML")
+    p_ready.add_argument("--vault", required=True)
+    p_ready.add_argument("--out", default="")
     sub.add_parser("demo")
     args = parser.parse_args(argv)
+    if args.command == "inventory":
+        call = ["--vault", args.vault, "--file", args.file, "--household-size", str(args.household_size)]
+        if args.require_sync_token:
+            call.append("--require-sync-token")
+        return run_script("import_prep_inventory.py", call)
+    if args.command == "gaps":
+        call = ["--vault", args.vault] + (["--json"] if args.json else [])
+        return run_script("synthesize_supply_gaps.py", call)
+    if args.command == "readiness":
+        call = ["--vault", args.vault] + (["--out", args.out] if args.out else [])
+        return run_script("render_readiness_report.py", call)
     if args.command == "new":
         call = ["--client", args.client, "--client-name", args.client_name or args.client, "--owner", args.owner, "--out-dir", args.out_dir]
         return run_script("scaffold_vault.py", call)

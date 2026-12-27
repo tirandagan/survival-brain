@@ -24,6 +24,8 @@ jobs:
         run: survival-brain --help
       - name: Template vault lint
         run: python scripts/lint_vault.py --vault assets/template-brain --template
+      - name: Domain adapter tests
+        run: python tests/test_domain_adapters.py
       - name: Pipeline tests
         run: python tests/test_pipeline.py
       - name: Demo vault drift

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "status": "scaffold",
+  "status": "domain-adapted",
   "domain": "survival skills, emergency preparedness, disaster response, self-reliance, and household resilience",
-  "generic_only": true,
+  "generic_only": false,
   "raw_input_types": [
     "Offline Preparedness library on Dropbox (Knowledge Libraries, Survival Library, Military Manuals, Maps, Training, Software) referenced by path via references/library-catalog, never copied",
     "Personal Prep Inventory spreadsheets, Access DB, and box-content reports (private)",
@@ -18,10 +18,56 @@
       "tests for importer, synthesis, rendering, malformed input, and missing credentials"
     ]
   },
-  "input_schemas": [],
-  "importers": [],
-  "synthesis_modules": [],
-  "report_renderers": [],
-  "fixtures": [],
-  "tests": []
+  "input_schemas": [
+    {
+      "name": "prep-inventory",
+      "path": "references/schemas/prep-inventory.schema.json",
+      "description": "Schema for household prep-inventory CSV exports (item, category, quantity, unit, location, expires, notes) with unit conversion tables"
+    }
+  ],
+  "importers": [
+    {
+      "name": "import_prep_inventory",
+      "path": "scripts/import_prep_inventory.py",
+      "description": "Validates an inventory export against the schema, hashes it into .raw/sources/, records household size in .raw/.manifest.json and writes the local-only Prep Inventory Snapshot note"
+    }
+  ],
+  "synthesis_modules": [
+    {
+      "name": "synthesize_supply_gaps",
+      "path": "scripts/synthesize_supply_gaps.py",
+      "description": "Rolls inventory up against the 72-hour and 2-week tiers (CDC, Ready.gov) and the 3-month practitioner tier, flags expired and six-month rotation items, writes the cited Supply Gap Report"
+    }
+  ],
+  "report_renderers": [
+    {
+      "name": "render_readiness_report",
+      "path": "scripts/render_readiness_report.py",
+      "description": "Renders the Supply Gap Report as printable HTML with local paths redacted"
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "sample-prep-inventory",
+      "path": "tests/fixtures/sample-prep-inventory.csv"
+    },
+    {
+      "name": "sample-malformed-inventory",
+      "path": "tests/fixtures/sample-malformed-inventory.csv"
+    },
+    {
+      "name": "sample-source",
+      "path": "tests/fixtures/sample-source.md"
+    }
+  ],
+  "tests": [
+    {
+      "name": "domain-adapter-tests",
+      "path": "tests/test_domain_adapters.py"
+    },
+    {
+      "name": "pipeline-tests",
+      "path": "tests/test_pipeline.py"
+    }
+  ]
 }

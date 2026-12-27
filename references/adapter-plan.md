@@ -1,6 +1,7 @@
 # Survival Brain Adapter Plan
 
-Status: required before domain-adapted maturity.
+Status: domain-adapted (first adapter shipped 2026-12-26). The audit reads
+`references/adapter-manifest.json` for the authoritative list.
 
 ## Raw Input Types
 
@@ -9,13 +10,25 @@ Status: required before domain-adapted maturity.
 - Family emergency planning and training decks (private)
 - LoRa / Meshtastic communication project technical data
 
-## Required Implementation
+## Implemented: Prep Inventory adapter
 
-- Define one schema per raw input type.
-- Build at least one real domain importer or ingestion path.
-- Build one domain-specific synthesis module.
-- Build one report renderer with source citations.
-- Add sanitized fixtures and tests for every supported input type.
+| Role | Path | What it does |
+|---|---|---|
+| Input schema | `references/schemas/prep-inventory.schema.json` | CSV columns, category enum, expiry format, unit conversion tables |
+| Importer | `scripts/import_prep_inventory.py` | Validates the export, copies it into `.raw/sources/`, records household size in the raw manifest, writes `wiki/entities/Prep Inventory Snapshot.md`; refuses cleanly on malformed rows and on a missing `SURVIVAL_BRAIN_SYNC_TOKEN` when `--require-sync-token` is set |
+| Synthesis | `scripts/synthesize_supply_gaps.py` | Compares water, food, light and prescription supply with the 72-hour and 2-week tiers (CDC water guidance, CDC kit checklist, Ready.gov power outages) and the 3-month practitioner tier; lists expired items and items due in the six-month rotation window; writes `wiki/reports/Supply Gap Report.md` with URLs and the raw-file sha256 |
+| Renderer | `scripts/render_readiness_report.py` | Prints the report as sanitized HTML (`readiness-report.html`), local paths redacted |
+| Fixtures | `tests/fixtures/sample-prep-inventory.csv`, `tests/fixtures/sample-malformed-inventory.csv` | Sanitized two-person household; one malformed export |
+| Tests | `tests/test_domain_adapters.py` | Import, malformed rejection, missing credential, synthesis arithmetic, render without path leaks, vault lint |
+
+Library intake (catalog, text extraction, OCR, ledger merge, research refs)
+lives in `scripts/library/` and feeds the household vault; it is documented in
+the README and is not part of the audited adapter manifest yet.
+
+## Next adapters
+
+- Family emergency plan deck importer (contacts, rally points, routes) with a redaction pass before any note is written.
+- Meshtastic / LoRa node export importer feeding the Communications hub.
 
 ## Safety Refusals
 
@@ -28,5 +41,5 @@ Status: required before domain-adapted maturity.
 
 ## Completion Gate
 
-This plan is complete only when domain-specific importer, synthesis, report,
-fixtures, and tests replace the generic scaffold.
+Each new adapter ships with a schema, an importer, a synthesis step, a cited
+report, sanitized fixtures and tests before it is added to the manifest.

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Survival Brain Prep Inventory Row",
+  "description": "One row of a household preparedness inventory export (CSV). Column names equal the property names below. Private: inventories stay in the local vault and never ship in sample vaults or packages.",
+  "type": "object",
+  "required": ["item", "category", "quantity", "unit"],
+  "properties": {
+    "item": { "type": "string", "minLength": 1, "description": "What the supply is, for example 'Bottled water (1 gal jugs)'." },
+    "category": {
+      "type": "string",
+      "enum": ["water", "food", "medical", "light", "sanitation", "energy", "communications", "documents", "shelter", "other"],
+      "description": "Supply domain used to roll quantities up against the 72-hour, 2-week and 3-month tiers."
+    },
+    "quantity": { "type": "number", "minimum": 0, "description": "Amount on hand, in the unit given." },
+    "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Recognised units: gal, L (water); person-days, meals (food); days (medicines); each, count (items). Other units are kept but reported as unquantified."
+    },
+    "location": { "type": "string", "description": "Where it is stored (pantry, garage, go-bag). Optional." },
+    "expires": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Earliest expiry or fill date to rotate by, ISO date, or blank when the item does not expire."
+    },
+    "notes": { "type": "string", "description": "Free text. Optional." }
+  },
+  "x-csv-columns": ["item", "category", "quantity", "unit", "location", "expires", "notes"],
+  "x-units": {
+    "water": { "gal": 1.0, "gallon": 1.0, "gallons": 1.0, "l": 0.264172, "liter": 0.264172, "liters": 0.264172, "litre": 0.264172, "litres": 0.264172 },
+    "food": { "person-days": 1.0, "person-day": 1.0, "meals": 0.3333333333, "meal": 0.3333333333 },
+    "medical": { "days": 1.0, "day": 1.0 },
+    "light": { "each": 1.0, "count": 1.0, "unit": 1.0, "units": 1.0 }
+  }
+}

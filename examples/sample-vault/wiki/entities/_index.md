@@ -110,3 +110,15 @@ Add generated notes here and keep this hub linked both ways.
 - [[CONVENTIONS]] because it owns the required note contract.
 - [[Tag Taxonomy]] because graph colors and Dataview filters depend on tags.
 - [[Claim Verification Flow]] because unsupported claims should become gaps, questions, or experiments.
+
+## Adapter Manifest Notes
+
+These vault notes were folded from `references/adapter-manifest.json`.
+
+- [[wiki/entities/Fixture sample-malformed-inventory|Fixture sample-malformed-inventory]]
+- [[wiki/entities/Fixture sample-prep-inventory|Fixture sample-prep-inventory]]
+- [[wiki/entities/Fixture sample-source|Fixture sample-source]]
+- [[wiki/entities/Report Renderer render_readiness_report|Report Renderer render_readiness_report]]
+- [[wiki/entities/Synthesis Module synthesize_supply_gaps|Synthesis Module synthesize_supply_gaps]]
+- [[wiki/entities/Test domain-adapter-tests|Test domain-adapter-tests]]
+- [[wiki/entities/Test pipeline-tests|Test pipeline-tests]]

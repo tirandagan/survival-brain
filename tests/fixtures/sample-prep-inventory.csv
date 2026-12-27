@@ -1,0 +1,11 @@
+item,category,quantity,unit,location,expires,notes
+Bottled water (1 gal jugs),water,6,gal,pantry,2027-09-01,commercial; rotate by label date
+Water bricks,water,15,L,garage,2027-03-01,self-filled; refill every 6 months
+Canned meals,food,18,meals,pantry,2026-06-01,chili and soup
+Rice and beans (sealed),food,6,person-days,pantry,2030-01-01,needs cooking water
+Prescription - sample daily medicine,medical,7,days,go-bag,2027-05-15,ask prescriber about a 90-day fill
+First aid kit,medical,1,each,hall closet,,restock after use
+LED flashlight,light,1,each,kitchen drawer,,
+AA batteries (pack of 24),energy,1,pack,kitchen drawer,2029-01-01,
+Toilet paper (rolls),sanitation,12,each,bathroom,,
+Copies of documents (USB),documents,1,each,go-bag,,encrypted

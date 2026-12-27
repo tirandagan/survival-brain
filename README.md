@@ -20,6 +20,22 @@
 
 ---
 
+## Who it is for and what it outputs
+
+**Buyer:** a household preparedness lead (and their family) who needs source-cited, offline-capable answers, checklists and plans for emergencies, grid-down scenarios, evacuation, sheltering in place and long-term self-reliance.
+
+**Outputs:** a readiness scorecard by domain, kit and supply checklists with shelf-life tracking, twelve scenario playbooks, a family emergency plan template, a guidance conflict register (legacy book vs. current official guidance), and the **Supply Gap Report**: import a prep-inventory CSV and the brain compares it with the 72-hour, 2-week and 3-month tiers, flags expired items and renders a printable readiness report.
+
+```bash
+python3 scripts/import_prep_inventory.py --vault <vault> --file inventory.csv --household-size 4
+python3 scripts/synthesize_supply_gaps.py --vault <vault>
+python3 scripts/render_readiness_report.py --vault <vault>
+```
+
+The CSV columns are documented in `references/schemas/prep-inventory.schema.json`; a sanitized example is `tests/fixtures/sample-prep-inventory.csv`.
+
+---
+
 ## Why this exists
 
 Preparedness libraries are huge, unsorted and often out of date. A 1990s bleach dose, a "cut and suck" snakebite
@@ -191,6 +207,7 @@ Built with [Brainstein](https://github.com/AgriciDaniel/Brainstein), which grade
 
 ```bash
 python3 tests/test_pipeline.py                     # pipeline tests
+python3 tests/test_domain_adapters.py              # prep-inventory adapter tests
 python3 -I scripts/lint_vault.py --vault vaults/household
 knows audit . --json                               # maturity + 51-item rubric
 ```
